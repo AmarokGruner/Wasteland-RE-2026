@@ -1,0 +1,289 @@
+[
+  {
+    "id": 1,
+    "name": "",
+    "produktionswert": 4800.0,
+    "landtransport_kosten": 50.0,
+    "wassertransport_kosten": 50.0
+  },
+  {
+    "id": 2,
+    "name": "",
+    "produktionswert": 21.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 4,
+    "name": "",
+    "produktionswert": 290.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 5,
+    "name": "",
+    "produktionswert": 940.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 6,
+    "name": "",
+    "produktionswert": 300.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 13,
+    "name": "",
+    "produktionswert": 62.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 15,
+    "name": "",
+    "produktionswert": 90.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 18,
+    "name": "",
+    "produktionswert": 30.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 19,
+    "name": "",
+    "produktionswert": 80.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 21,
+    "name": "",
+    "produktionswert": 40.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 22,
+    "name": "",
+    "produktionswert": 70.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 24,
+    "name": "",
+    "produktionswert": 45.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 26,
+    "name": "",
+    "produktionswert": 100.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 29,
+    "name": "",
+    "produktionswert": 580.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 31,
+    "name": "",
+    "produktionswert": 125.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 36,
+    "name": "",
+    "produktionswert": 230.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 37,
+    "name": "",
+    "produktionswert": 200.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 38,
+    "name": "",
+    "produktionswert": 100.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 44,
+    "name": "",
+    "produktionswert": 480.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 45,
+    "name": "",
+    "produktionswert": 550.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 53,
+    "name": "",
+    "produktionswert": 125.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 59,
+    "name": "",
+    "produktionswert": 290.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 67,
+    "name": "",
+    "produktionswert": 140.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 68,
+    "name": "",
+    "produktionswert": 170.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 78,
+    "name": "",
+    "produktionswert": 250.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 79,
+    "name": "",
+    "produktionswert": 2400.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 83,
+    "name": "",
+    "produktionswert": 1200.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 97,
+    "name": "",
+    "produktionswert": 140.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 106,
+    "name": "",
+    "produktionswert": 1500.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 119,
+    "name": "",
+    "produktionswert": 560.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 123,
+    "name": "",
+    "produktionswert": 650.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 131,
+    "name": "",
+    "produktionswert": 62.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 132,
+    "name": "",
+    "produktionswert": 100.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 133,
+    "name": "",
+    "produktionswert": 50.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 135,
+    "name": "",
+    "produktionswert": 305.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 136,
+    "name": "",
+    "produktionswert": 2750.0,
+    "landtransport_kosten": 15.0,
+    "wassertransport_kosten": 15.0
+  },
+  {
+    "id": 183,
+    "name": "",
+    "produktionswert": 1600.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 233,
+    "name": "",
+    "produktionswert": 75.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 234,
+    "name": "",
+    "produktionswert": 88.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 235,
+    "name": "",
+    "produktionswert": 100.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  },
+  {
+    "id": 286,
+    "name": "",
+    "produktionswert": 210.0,
+    "landtransport_kosten": 1.0,
+    "wassertransport_kosten": 1.0
+  }
+]
