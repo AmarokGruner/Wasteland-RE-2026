@@ -1,0 +1,48 @@
+{
+  "player": "DargoAmarok",
+  "password": "katerfelix",
+  "game_world": "Rebirth",
+  "member_status": "Nonmember (all features active)",
+  "loeschlevel": {
+    "current": 10,
+    "max": 11,
+    "deadline": "13.01.2027 um 19:53 Uhr"
+  },
+  "provinces": [
+    {
+      "name": "Dachsgrund",
+      "coords": "35/19",
+      "resources_count": 25,
+      "buildings_count": 21,
+      "key_buildings": [
+        "Bunker",
+        "Blockhaus",
+        "Ausbildungscamp",
+        "Flachswebstube"
+      ]
+    },
+    {
+      "name": "Marderhof",
+      "coords": "35/20",
+      "resources_count": 13,
+      "buildings_count": 10,
+      "key_buildings": [
+        "Marktplatz",
+        "Feuerstelle",
+        "Tempel",
+        "Ziegenfarm"
+      ]
+    },
+    {
+      "name": "Weinberg",
+      "coords": "36/22",
+      "resources_count": 13,
+      "buildings_count": 7,
+      "key_buildings": [
+        "Außenposten I",
+        "Marktplatz",
+        "Weinberg"
+      ]
+    }
+  ]
+}
