@@ -1,0 +1,32 @@
+{
+  "messung_start": "2026-12-01T17:30:00Z",
+  "lager_stand": {
+    "apfel": {"id": 22, "menge": 54, "typ": "Nahrung", "produktion": ".4"},
+    "bauholz": {"id": 67, "menge": 49, "typ": "Baustoff", "produktion": null},
+    "beeren": {"id": 15, "menge": 32, "typ": "Nahrung", "produktion": ".4"},
+    "eisen": {"id": 5, "menge": 4, "typ": "Baustoff", "produktion": null},
+    "flachs": {"id": 119, "menge": 1, "typ": "Industriegut", "produktion": null},
+    "handelsgueter": {"id": 6, "menge": 49, "typ": "Verbrauchsgut", "produktion": ".24742"},
+    "handelskarren": {"id": 1, "menge": 2, "typ": "Transport", "produktion": null},
+    "kartoffeln": {"id": 13, "menge": 47, "typ": "Nahrung", "produktion": ".4"},
+    "krauter": {"id": 31, "menge": 68, "typ": "Verbrauchsgut", "produktion": ".288"},
+    "kupfer": {"id": 83, "menge": 1, "typ": "Baustoff", "produktion": null},
+    "mais": {"id": 24, "menge": 119, "typ": "Nahrung", "produktion": ".40000000000001"},
+    "notrationen": {"id": 53, "menge": 77, "typ": "Nahrung", "produktion": ".40000000000001"},
+    "stein": {"id": 4, "menge": 49, "typ": "Baustoff", "produktion": null},
+    "wasser": {"id": 2, "menge": 187, "typ": "Getränk", "produktion": null}
+  },
+  "gebäude": {
+    "bunker": {"id": 1, "level": 1},
+    "apfelplantage": {"id": 11, "level": 1},
+    "feldweg": {"id": 45, "level": 0},
+    "feldwegkreuzung": {"id": 46, "level": 1},
+    "auffangbecken": {"id": 93, "level": 0}
+  },
+  "messung_plan": {
+    "intervall_minuten": 10,
+    "anzahl_messungen": 6,
+    "dauer_gesamt_stunden": 1,
+    "notiz": "Produktionsraten = (letzte_menge - erste_menge) / zeit_dauer"
+  }
+}

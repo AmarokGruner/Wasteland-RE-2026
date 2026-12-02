@@ -1,0 +1,43 @@
+{
+  "handelspreise": {
+    "apfel": {"id": 22, "verkaufspreis": 94, "ankauf": "70", "max_ankauf": 934},
+    "beeren": {"id": 15, "verkaufspreis": 132, "ankauf": "95", "max_ankauf": 2595},
+    "kartoffeln": {"id": 13, "verkaufspreis": 86, "ankauf": "65", "max_ankauf": 3441},
+    "mais": {"id": 24, "verkaufspreis": 40, "ankauf": "45", "max_ankauf": 19838},
+    "wasser": {"id": 2, "verkaufspreis": 25, "ankauf": "60", "max_ankauf": 24291},
+    "notrationen": {"id": 53, "verkaufspreis": 193, "ankauf": "130", "max_ankauf": 500},
+    "krauter": {"id": 31, "verkaufspreis": 108, "ankauf": "125", "max_ankauf": 4100},
+    "bauholz": {"id": 67, "verkaufspreis": 134, "ankauf": "130", "max_ankauf": 6586},
+    "stein": {"id": 4, "verkaufspreis": 298, "ankauf": "290", "max_ankauf": 21000},
+    "flachs": {"id": 119, "verkaufspreis": 560, "ankauf": "560", "max_ankauf": 24},
+    "kupfer": {"id": 83, "verkaufspreis": 1100, "ankauf": "1100", "max_ankauf": 3908},
+    "zuckerruebe": {"id": 26, "verkaufspreis": null, "ankauf": null, "max_ankauf": null},
+    "eisen": {"id": 5, "verkaufspreis": 925, "ankauf": "940", "max_ankauf": 3045},
+    "handelsgueter": {"id": 6, "verkaufspreis": 191, "ankauf": "180", "max_ankauf": 3058}
+  },
+  "spieler_lager": {
+    "wasser": 187.0,
+    "mais": 119.0,
+    "notrationen": 77.0,
+    "krauter": 68.0,
+    "apfel": 54.0,
+    "bauholz": 49.0,
+    "handelsgueter": 49.0,
+    "stein": 49.0,
+    "kartoffeln": 47.0,
+    "beeren": 32.0,
+    "eisen": 4.0,
+    "handelskarren": 2.0,
+    "flachs": 1.0,
+    "kupfer": 1.0,
+    "zuckerruebe": 1.0
+  },
+  "empfohlene_verkaeufe": [
+    {"ware": "beeren", "menge": 32, "erlös_pro_stueck": 132, "gesamterloes": 4224},
+    {"ware": "apfel", "menge": 54, "erloes_pro_stueck": 94, "gesamterloes": 5076},
+    {"ware": "kartoffeln", "menge": 47, "erloes_pro_stueck": 86, "gesamterloes": 4042},
+    {"ware": "stein", "menge": 49, "erloes_pro_stueck": 298, "gesamterloes": 14602},
+    {"ware": "bauholz", "menge": 49, "erloes_pro_stueck": 134, "gesamterloes": 6566}
+  ],
+  "total_verkaufswert_alle": 34510
+}

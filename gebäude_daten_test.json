@@ -1,0 +1,512 @@
+[
+  {
+    "id": 1,
+    "name": "Bunker",
+    "produktion": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 2,
+        "name": "Wasser",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 2,
+    "name": "Kartoffelfarm",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 13,
+        "name": "Kartoffeln",
+        "quantity": ""
+      },
+      {
+        "resource_id": 13,
+        "name": "Kartoffeln",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 4,
+    "name": "Sojafarm",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 5,
+    "name": "Imkerei",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 37,
+        "name": "H\ufffdute",
+        "quantity": ""
+      },
+      {
+        "resource_id": 132,
+        "name": "Honig",
+        "quantity": ""
+      },
+      {
+        "resource_id": 133,
+        "name": "Wachs",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 7,
+    "name": "Dattelnplantage",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 19,
+        "name": "Datteln",
+        "quantity": ""
+      },
+      {
+        "resource_id": 19,
+        "name": "Datteln",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 9,
+    "name": "Orangenplantage",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 131,
+        "name": "Orangen",
+        "quantity": ""
+      },
+      {
+        "resource_id": 131,
+        "name": "Orangen",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 11,
+    "name": "Apfelplantage",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 22,
+        "name": "\ufffdpfel",
+        "quantity": ""
+      },
+      {
+        "resource_id": 22,
+        "name": "\ufffdpfel",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 15,
+    "name": "Holzf\ufffdller",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 16,
+    "name": "Steinmetz",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 37,
+        "name": "H\ufffdute",
+        "quantity": ""
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "quantity": ""
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 59,
+        "name": "Kies",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 22,
+    "name": "Tabakplantage",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 29,
+        "name": "Tabak",
+        "quantity": ""
+      },
+      {
+        "resource_id": 29,
+        "name": "Tabak",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 23,
+    "name": "Hanfplantage",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 24,
+    "name": "Kr\ufffdutergarten",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 31,
+        "name": "Kr\ufffduter",
+        "quantity": ""
+      },
+      {
+        "resource_id": 31,
+        "name": "Kr\ufffduter",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 27,
+    "name": "Ziegenfarm",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 37,
+        "name": "H\ufffdute",
+        "quantity": ""
+      },
+      {
+        "resource_id": 2,
+        "name": "Wasser",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 28,
+    "name": "Wollspinnenzucht",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 136,
+        "name": "Wollspinnen",
+        "quantity": ""
+      },
+      {
+        "resource_id": 78,
+        "name": "Nuggrets",
+        "quantity": ""
+      },
+      {
+        "resource_id": 136,
+        "name": "Wollspinnen",
+        "quantity": ""
+      },
+      {
+        "resource_id": 36,
+        "name": "Wolle",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 29,
+    "name": "kleine Getreidefarm",
+    "produktion": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 37,
+        "name": "H\ufffdute",
+        "quantity": ""
+      },
+      {
+        "resource_id": 18,
+        "name": "Getreide",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 32,
+    "name": "Ruine-Tempel",
+    "produktion": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 83,
+        "name": "Kupfer",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 33,
+    "name": "Brunnen",
+    "produktion": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 2,
+        "name": "Wasser",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 42,
+    "name": "Webstube",
+    "produktion": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 36,
+        "name": "Wolle",
+        "quantity": ""
+      },
+      {
+        "resource_id": 44,
+        "name": "Stoffe",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 43,
+    "name": "Gerberei",
+    "produktion": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "quantity": ""
+      },
+      {
+        "resource_id": 37,
+        "name": "H\ufffdute",
+        "quantity": ""
+      },
+      {
+        "resource_id": 45,
+        "name": "Leder",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  },
+  {
+    "id": 44,
+    "name": "Waffenschnitzerei",
+    "produktion": [
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "quantity": ""
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "quantity": ""
+      },
+      {
+        "resource_id": 183,
+        "name": "Holzspeer",
+        "quantity": ""
+      }
+    ],
+    "energie": "",
+    "baukosten_mips": ""
+  }
+]

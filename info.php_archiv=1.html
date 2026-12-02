@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+<LINK REL='Stylesheet' HREF='./style/style1.css'>
+<LINK REL='Stylesheet' HREF='./style/map.css'>
+<LINK REL='icon' HREF='favicon.png' TYPE='image/png'>
+<LINK REL='SHORTCUT ICON' HREF='favicon.ico'>
+<meta http-equiv='cache-control' content='no-cache'>
+<meta http-equiv='pragma' content='no-cache'>
+<meta http-equiv='content-language' content='de'>
+<TITLE>Verbrannte Zone 3 - Body</TITLE>
+</HEAD>
+<BODY lang='' class='  '><script type="text/javascript">
+<!--
+function openDirectHelp() {
+    F1 = window.open("directhelp.php?site=info", "helpbox", "width=600,height=400,left=150,top=100,dependent=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,status=no,toolbar=no");
+    F1.focus();
+}
+function openInfoBox(URL) {
+    F1 = window.open(URL+'&popup=1', "infobox", "width=800,height=600,left=150,top=50,dependent=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,status=no,toolbar=no");
+    F1.focus();
+}
+function openHelpBox(URL) {
+    F1 = window.open(URL+'&popup=1', "helpbox", "width=600,height=400,left=150,top=100,dependent=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,status=no,toolbar=no");
+    F1.focus();
+}
+function openDynaBox(URL, TARGET, width, height, left, top) {
+    F1 = window.open(URL+'&popup=1', TARGET, "width=" + width + ",height=" + height + ",left=" + left + ",top=" + top + ",dependent=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,status=no,toolbar=no");
+    F1.focus();
+}
+
+var objDrag = null;       // Element, über dem Maus bewegt wurde
+var mouseX   = 0;         // X-Koordinate der Maus
+var mouseY   = 0;         // Y-Koordinate der Maus
+var offX = 0;             // X-Offset des Elements, das geschoben werden soll
+var offY = 0;             // Y-Offset des Elements, das geschoben werden soll
+var resize = 0;			  // 0 = verschieben, 1 = grösse ändern
+var objWidth = 0;         // Zwischenspeicherung der Objektbreite
+var objHeight = 0;         // Zwischenspeicherung der ObjektHöhe
+var fixed = false;        // Fenster ist angegeftet
+
+IE = document.all&&!window.opera;
+DOM = document.getElementById&&!IE;
+
+function init(){
+    // Initialisierung der Überwachung der Events
+    document.onmousemove = doDrag;
+    document.onmouseup = stopDrag;
+}
+// Wird aufgerufen, wenn die Maus über einer Box gedrückt wird
+
+// Wird ausgeführt, wenn die Maus bewegt wird
+function doDrag(ereignis) {
+    // Aktuelle Mauskoordinaten bei Mausbewegung ermitteln
+    mouseX = (IE) ? window.event.clientX : ereignis.pageX;
+    mouseY = (IE) ? window.event.clientY : ereignis.pageY;
+
+	var tempX = 0;
+	var tempY = 0;
+	var bez = "";
+
+    // Wurde die Maus über einem Element gedrück, erfolgt eine Bewegung
+    if (objDrag != null) {
+
+    	if(resize == 0){
+
+            //objDrag.style.width = "600px";
+            //objDrag.width = "600px";
+            //bez = objDrag.id;
+            //objWidth = document.getElementById(bez + "-content").clientWidth;
+
+            // Element neue Koordinaten zuweisen
+            tempX = mouseX - offX;
+            if(tempX < 0){tempX = 0;}
+            if(tempX > document.body.scrollWidth - objDrag.clientWidth){tempX = document.body.scrollWidth - objDrag.clientWidth;}
+            objDrag.style.left = (tempX) + "px";
+
+            tempY = mouseY - offY;
+            if(tempY < 0){tempY = 0;}
+            if(tempY > document.body.scrollHeight - objDrag.clientHeight){tempY = document.body.scrollHeight - objDrag.clientHeight;}
+            objDrag.style.top = (tempY) + "px";
+        }
+        else if(resize >= 1){
+            bez = objDrag.id;
+            if(resize == 1 || resize == 3){
+                tempX = objWidth - parseInt(objDrag.style.left) + mouseX - offX;
+                if(tempX < 75){tempX = 75;}
+                document.getElementById(bez + "-content").style.width = tempX + "px";
+                document.getElementById(bez + "-title").style.width = tempX + "px";
+            }
+            if(resize == 2 || resize == 3){
+                tempY = objHeight - parseInt(objDrag.style.top) + mouseY - offY;
+                if(tempY < 75){tempY = 75;}
+                document.getElementById(bez + "-content").style.height = tempY + "px";
+			}
+			
+			autoScroll(bez);
+        }
+
+
+    	// Position in Statusleiste ausgeben
+    	//window.status = "Box-Position: " + objDrag.style.left + ", " + objDrag.style.top + " / " + objDrag.clientWidth + ", " + objDrag.clientHeight;
+    	//window.status = "Debug: " + document.body.offsetHeight + " / " + document.body.clientHeight + " / " + document.body.scrollHeight + " / " + tempY;
+    }
+
+    if(document.getElementById('hoverwindow')){
+    	autoSize('hoverwindow');
+    }
+}
+// Wird ausgeführt, wenn die Maustaste losgelassen wird
+function stopDrag(ereignis) {
+    // Objekt löschen -> beim Bewegen der Maus wird Element nicht mehr verschoben
+    objDrag = null;
+}
+function setPosition(objname, left, top) {
+	if(!fixed){
+		document.getElementById(objname).style.top = top + "px";
+		document.getElementById(objname).style.left = left + "px";
+	}
+}
+
+if(self==top){
+	document.body.className = document.body.className + ' popup';
+}
+function closeWindows(objname) {
+	document.getElementById(objname).style.display = "none";
+}
+function startDrag(objElem) {
+
+    // Objekt der globalen Variabel zuweisen -> hierdurch wird Bewegung möglich
+    objDrag = objElem;
+
+    // Offsets im zu bewegenden Element ermitteln
+    offX = mouseX - objDrag.offsetLeft;
+    offY = mouseY - objDrag.offsetTop;
+    resize = 0;
+}
+function rePosition(objname) {
+	//autoSize(objname);
+	
+	fixed = !fixed;
+	Pfeilover();	
+	
+	
+	if(fixed){
+		document.getElementById(objname).style.position='fixed';
+		
+		var tmptop = parseInt(document.getElementById(objname).style.top) - parseInt(document.documentElement.scrollTop) ;
+		var tmpleft = parseInt(document.getElementById(objname).style.left) - parseInt(document.documentElement.scrollLeft);
+		document.getElementById(objname).style.top = tmptop	+ "px";
+		document.getElementById(objname).style.left = tmpleft + "px";
+	}
+	else{
+		document.getElementById(objname).style.position='absolute';
+			
+		var tmptop = parseInt(document.getElementById(objname).style.top) + parseInt(document.documentElement.scrollTop) ;
+		var tmpleft = parseInt(document.getElementById(objname).style.left) + parseInt(document.documentElement.scrollLeft);
+		document.getElementById(objname).style.top = tmptop	+ "px";
+		document.getElementById(objname).style.left = tmpleft + "px";
+	}
+}
+function Pfeilover() {
+	if(fixed)
+		document.getElementById('pfeil').src='design/fr-ol-pfeilb2.png';
+	else
+		document.getElementById('pfeil').src='design/fr-ol-pfeil2.png';
+}
+function Pfeilout() {
+	if(fixed)
+		document.getElementById('pfeil').src='design/fr-ol-pfeilb1.png';
+	else
+		document.getElementById('pfeil').src='design/fr-ol-pfeil1.png';
+}
+function startResize(objElem, resizetyp) {
+	var bez = "";
+
+    // Objekt der globalen Variabel zuweisen -> hierdurch wird Bewegung möglich
+    objDrag = objElem;
+
+    // Offsets im zu bewegenden Element ermitteln
+    offX = mouseX - objDrag.offsetLeft;
+    offY = mouseY - objDrag.offsetTop;
+    resize = resizetyp;
+
+	bez = objElem.id;
+    objWidth = document.getElementById(bez + "-content").offsetWidth;
+	objHeight = document.getElementById(bez + "-content").offsetHeight;
+	
+}function autoSize(objname) {
+	document.getElementById(objname + "-content").style.width = 50 + "px";
+	document.getElementById(objname + "-content").style.height = 50 + "px";
+	document.getElementById(objname + "-content").style.width = document.getElementById(objname + "-content").scrollWidth + "px";
+	document.getElementById(objname + "-title").style.width = document.getElementById(objname + "-content").scrollWidth + "px";
+	document.getElementById(objname + "-content").style.height = document.getElementById(objname + "-content").scrollHeight + "px";
+	autoPosition(objname);
+	autoScroll(objname);
+}
+function autoScroll(objname) {
+	document.getElementById(objname + "-content").style.overflow = "hidden";
+
+	if(document.getElementById(objname + "-content").scrollWidth > document.getElementById(objname + "-content").clientWidth + 10){
+		document.getElementById(objname + "-content").style.overflow = "scroll";
+	}
+	else if(document.getElementById(objname + "-content").scrollHeight > document.getElementById(objname + "-content").clientHeight + 10){
+		document.getElementById(objname + "-content").style.overflow = "scroll";
+	}
+}
+function autoPosition(objname) {
+	var rechts = 0;
+	var unten = 0;
+	var posX = 0;
+	var posY = 0;
+	
+	
+	if (mouseX * 2 > document.body.scrollWidth){
+		rechts = 0;
+	}
+	else {
+		rechts = 1;
+	}
+	if (mouseY * 2 > document.body.scrollHeight){
+		unten = 0;
+	}
+	else {
+		unten = 1;
+	}
+	if(rechts == 1 && unten == 1){
+		posX = mouseX + 10;
+		posY = mouseY + 10;
+	}
+	else if(rechts == 0 && unten == 1){
+		posX = mouseX - document.getElementById(objname).clientWidth - 10;
+		posY = mouseY + 10;
+	}
+	else if(rechts == 0 && unten == 0){
+		posX = mouseX - document.getElementById(objname).clientWidth - 10;
+		posY = mouseY - document.getElementById(objname).clientHeight - 10;
+	}
+	else if(rechts == 1 && unten == 0){
+		posX = mouseX + 10;
+		posY = mouseY - document.getElementById(objname).clientHeight - 10;
+	}
+	if(posX < 0){posX = 0;}	if(posY < 0){posY = 0;}	setPosition(objname, posX, posY);
+	
+	
+	//window.status = "Box-Position: " + mouseX + ", " + mouseY + " / " + document.getElementById(objname).clientWidth + ", " + document.getElementById(objname).clientHeight;
+}
+init();
+//-->
+</script>
+<table cellspacing='1' cellpadding='0' align='right' style='position:absolute; z-index:1000; top:0px; right:0px;'><tr><td bgcolor='#777777'><table cellspacing='1' cellpadding='0' align='right'><tr><td bgcolor='#2c2c2c' class='inboxhright'><nobr><i><a href="javascript:openDirectHelp()">Direkthilfe</a></i></nobr></td></tr></table></td></tr></table><div class='title'>Infoseite</div><div class='text'>Neu hier?<br>Hier findest Du den richtigen Einstieg ins Spiel: <a href='first.php' target='infoseite'>erste Schritte</a></div><br><div class='text'><b>aktuelle Spielwelt:</b> Rebirth</div><div class='text'><b>Status:</b> Du wohnst zur Zeit in <a href='open.php?provinz=23/7&vw=1' target='nav'>Bunker 0064(23/7)</a>.<br><br></div><div class='text'>Die Spielregeln sind wichtig! Bitte liest diese durch. Nicht wissen schützt auch hier vor Strafe nicht. <a href='spielregeln.php' target='_blank'>Spielregeln</a></div><br><div class='text'>Löschlevel 3 von 11 (2 Tage):<br>Damit dieser Account nicht als inaktiv gewertet wird, musst du dich bis zum 04.12.2026 um 18:09 Uhr erneut einloggen.</div><br><div class='text'>Du bist Nonmember. Wenn Du Member werden möchtest um die Vorteile der Memberschaft zu geniessen. Unter "Spielhilfe/Memberinfo" findest Du genaue Informationen dazu.</div><br><div class='text'>Es sind keine neuen Nachrichten für dich eingegangen.<br>Es gibt keine neuen Missionen.<br>Es sind keine neuen Berichte eingetroffen.<br>Es sind keine neuen Kampfberichte vorhanden.<br><br><div class='textgross'>Spielneuigkeiten:<br><br><table cellspacing='1' cellpadding='0' border='0' width='100%'><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.05.26</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Happy Birthday VZ, alles gute zum 25!<br />
+<br />
+Kaum zu glauben. VZ ist nun ein viertel Jahrhundert alt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2685'>5 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>04.11.25</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Da Memberschaft derzeit deaktiviert ist sind nun &quot;alle&quot; Memberfunktionen für alle aktiviert.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2629'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.05.25</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Happy Birthday VZ, alles gute zum 24!<br />
+<br />
+Lang ist es her. Am 13.05.2001 ging die erste Version von der Verbrannte Zone online. Der erste Code für das Spiel wurde am 08.05.2001 geschrieben.<br />
+<br />
+Verbrannte Zone 2 ging am 20.11.2001 an den Start.<br />
+Das Remake von Version 1 am 04.02.2006 <br />
+Und Verbrannte Zone 3 am 13.04.2012</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2570'>6 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>12.03.25</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>[h1]PS: Der Bug wurde behoben.[/h1]<br />
+<br />
+Es wurde ein BUG in der Routenverschiebung entdeckt:<br />
+<br />
+BEIM TRANSFER VON EINHEITEN zwischen Routen mithilfe der Routenverschiebung, kann es dazu kommen, dass Einheiten verschwinden.<br />
+<br />
+Bitte dieses Feature nicht verwenden, bis es repariert wurde. Dies wird vorraussichtlich am 27.03 passieren.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2545'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>23.02.25</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Um die Vorzüge einer Memberschaft nutzen zu können, haben heute alle Spieler, nach Absprache mit dem Admin 2000 Credits erhalten.<br />
+Unter Optionen / Credits kann für 2000 Credits 1 Jahr Memberschaft freigeschaltet werden.<br />
+<br />
+Das Adminteam dankt allen Spielern, dass sie trotz langer Flaute zur Verbrannten Zone zurückgekehrt sind. Natürlich hoffen wir neben<br />
+weiteren Spielern auf ein angeregtes aktives spielen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2538'>2 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Judge</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.02.25</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Ab sofort ist der Start auf der neuen Karte &quot;Rebirth&quot; freigegeben.<br />
+<br />
+<br />
+Änderungen zu vorigen Karten:<br />
+<br />
+Die Regenmenge wurde erhöht, damit auch die trockenen Terrains spielbarer sind.<br />
+Auf- und Abwertung ist deaktiviert, damit nicht das perfekte Land erschaffen werden kann.<br />
+Die Kosten der Stadtausbauten (Stadtvergrößerung) sind reduziert.<br />
+<br />
+Noch nicht umgesetzt ist die Reduzierung der Artikel (Waffen und Rüstungsteile) auf ein übersichtliches maß.<br />
+<br />
+<br />
+Wer Fehler entdeckt, bitte schnellst möglich bei mir melden.<br />
+<br />
+<br />
+Ich hoffe, dass es noch einmal Möglich wird, ein kleine Spielergemeinschaft hier in VZ aufzubauen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2533'>82 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Judge</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.09.24</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Hallo zusammen,<br />
+<br />
+ich bin nach langer Abwesenheit zurück und muss feststellen, das hier alles mehr oder weniger Tot ist. Ich sehe noch 4-5 Spieler, welche noch am Anfang stehen, bzw. neu angefangen haben.<br />
+<br />
+Habt ihr Interesse an eine neue Karte und ein paar Veränderungen?<br />
+<br />
+Verändern kann ich alles  was der Editor hergibt. Terrains, Gebäude, Rohstoffe, Waffen usw.<br />
+<br />
+Auf letzt genanntes wird ich gern verzichten, bzw stark reduzieren. Ohne funktionsfähigen Kampf brauchts auch keine 1000 verschiedenen Einheiten.<br />
+Ohne Militär finde ich Expansion ungünstig.<br />
+<br />
+Meine Idee währe die Anzahl der verschiedenen Terrains zu reduzieren, damit es für jedes einzelne Terrain mehr Möglichkeiten gibt.<br />
+Ich würde VZ gern in ein Aufbauspiel verwandeln in dem jeder Spieler seine Stadt führt. An stelle von Allianzen könnte man sich einem Land anschließen, bzw. gründen.<br />
+Hauptaugenmerk ist nochmal mehr der Handel.<br />
+<br />
+Für den Start, sehr lange oder gar für immer, soll jeder nur die eine Stadt besitzen.<br />
+Vorstellen könnte ich mir zusätzlich, das man die 4 Nachbarfelder zu Vororten seiner Stadt machen kann. <br />
+Dort gibt es dann wenig oder keine Stadtfelder und sollen die Landwirtschaft oder Forstwirtschaft der Stadt darstellen.<br />
+In der Stadt sollen die Ausbauten billiger werden, damit man schneller zu Stadtfelder bekommt und damit auch z.B. schneller Techen kann.<br />
+<br />
+Ebenfalls bin ich für endlos Wasser. Auf und Abwerten sollen Geschichte sein.<br />
+<br />
+so. nun ihr.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2530'>41 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.05.19</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Endlich erwachsen, heute vor 18 Jahren ging die Verbrannte Zone online.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2424'>8 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.04.19</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Moin alle zusammen. Das letzte Mal ist schon eine Weile her, deswegen eine kurze Info was ich gedenke in der näheren Zukunft zu erledigen:<br />
+ - Routenverschiebung fertig testen<br />
+ - Kampfsystem reparieren<br />
+ + vlt. noch die &quot;Automatischen&quot; Routen<br />
+<br />
+Im Anschluss werde ich einen Newsletter absenden um alle noch immer interessierten alten Spieler zu einer Diskussion einzuladen, wie es mit VZ weitergehen soll. Immerhin kann ich mir die tollsten Gedanken machen, das wichtigste sind und bleiben jedoch die Spieler. Einige Eckpunkte, die ich gerne besprechen würde:<br />
+ - NPC-Stadtstaaten als kleine Versorger<br />
+ - mögliche Spielziele (Mutanten, Armageddon, Forschung/Wirtschaft, Herrschaft/Föderation)<br />
+ - Regierungsformen/Außenposten<br />
+<br />
+Bis dahin,<br />
+Sral</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2417'>77 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.05.18</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Happy Birthday VZ<br />
+<br />
+Es jährt sich mal wieder der Jahrestag von VZ. Heute auf den Tag genau vor 17 Jahren ging die Verbrannte Zone online.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2405'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>11.05.18</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Aufgrund eines kleinen Serverproblems müssen die &quot;automatischen&quot; Handelsrouten kurz warten.<br />
+<br />
+Stattdessen wurde die Handelsübersicht verbessert. Nun werden die angezeigten maximalen Ankaufmengen auf das gesammte Warenangebot bezogen, nicht nur das Handelskonto. <br />
+<br />
+kleines Beispiel: Oxtorner kaufte laut Handelsübersicht nur 12 Bananen für 60, da sein Handelskonto 767 betrug. Nun werden die vollen 100.000 angezeigt, da er ein genügend großes Waren-Angebot hat.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2404'>23 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>04.03.18</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Es hat sich herrausgestellt, dass im Late-Game die Wegpunkte vorne und hinten nicht ausreichen. Deshalb werden die Wegpunkte der einzelnen Wege ein wenig nach oben skaliert. Dadurch bleibt die Verhältnismäßigkeit jedoch gewahrt, also jeder Weg höherer Stufe kostet mehr pro Punkt als der vorherige.<br />
+<br />
+Des weiteren werden diese Woche Metrostationen eingeführt. Diese können auf Kreuzungen gebaut werden, benötigen einen Arbeiter und 2 Strom, geben dafür jedoch ein vielfaches an Strassennetz, dass ein Asphaltweg bietet.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2401'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>21.11.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>TECHNOLOGISCHER DURCHBRUCH !!!<br />
+<br />
+Die Wissenschaft hat eine neue Stufe erreicht. Von nun an werden die Herrscher mit zunehmenden Techpunkten direkt über Durchbrüche bei Gebäuden und Rohstoffen von ihren Forschern informiert. Dies erfolgt direkt über das Vorschau-Interface nach dem Spulen.<br />
+Diese neue Evolutionsstufe der Technik hat zur Folge, dass durch das Erforschen neuer Gebäude auch sämtliche damit in Verbindung stehenden Rohstoffe entdeckt werden.<br />
+Dadurch wird die Anzahl unbekannter Rohstoffe deutlich reduziert und der Bau neuer fortschrittlicher Gebäude erleichtert. Dieses neue Feature wirkt selbstverständlich auch rückwirkend, d.h. beim ersten Spulen wird der technologische Durchbruch dementsprechend groß sein.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2385'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Julius</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>19.11.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Kleine Anpassungen an den Kraftwerken.<br />
+<br />
+Das Kohlekraftwerk benötigt nun nur noch 30 Arbeiter.<br />
+Im Gaskraftwerk wurden die Arbeiter auf 15 reduziert und die Energieproduktion auf 70 erhöht.<br />
+Bei den Windkrafträdern wurde die Produktion erhöht und die Produktivität gesenkt. Dadurch ergab sich keine Veränderung.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2383'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.11.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Richtig!<br />
+<br />
+Heute vor einem Jahr öffneten die ersten Bunker und die Überlebenden besiedelten langsam Pangaea. Während vor einem Jahr, oder besser gesagt vor knapp 1900 Jahren der Großteil der Arbeiter noch im Bunker nächtigten schlafen nun nach einem Jahr die ersten Bewohner der Großstädte bereits in großen Wohngebäuden.<br />
+<br />
+Vielen Dank an alle die so lange durchgehalten haben und vielen Dank auch an alle die im laufenden Spiel zugestoßen sind.<br />
+<br />
+Vielen Dank!<br />
+von mir und dem gesamten Adminteam.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2374'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>12.11.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Gebäudeänderungen 12.11.2017<br />
+<br />
+Kerzenfabrik<br />
+Arbeiter von 30 auf 50 erhöht<br />
+Verbrauch von 60 auf 40 Paraffin gesenkt<br />
+Produktion von 32 auf 36 Kerzen erhöht<br />
+<br />
+Schreibwarenfabrik<br />
+26 Arbeiter<br />
+Verbrauch: 4 Kunststoff, 8 Holz, 5 Farbe ( Federn wurden durch Kunststoff ersetzt )<br />
+Produktion: 60 Federkiele und 120 Tinte<br />
+<br />
+Metallfabrik<br />
+Verbrauch. 2 Brennstoff durch 8 Koks ersetzen<br />
+Arbeiter von 78 auf 52 reduziert<br />
+Energie von 70 auf 50 reduziert<br />
+Produktion: Alu von 15 auf 16, Blech von 22 auf 25<br />
+<br />
+Teeplantage heist ab sofort Teehain<br />
+<br />
+Einige Gebäude im Hohem Techbereich sind etwas kostengünstiger im Bau geworden.<br />
+<br />
+<br />
+Neue Gebäude:<br />
+<br />
+Teeplantage<br />
+4200 Tech<br />
+20 Arbeiter<br />
+Produktion: 45 Tee<br />
+<br />
+Frackingbohrturm<br />
+27.000 Tech<br />
+100 Stahl, 25 Werkzeug, 50 Bretter<br />
+Baukosten 150.000 Mips<br />
+48 Arbeiter<br />
+Verbrauch: 2 Chemie, 2 Aluminium, 25 Sand, 80 Wasser<br />
+Produktion: 500 Öl, 75 Gas<br />
+Produktivität: Wüste 80%, Ödland/Brachland 60%, Steppe/Savanne/Pampa 40%, ab Grünland/Grasland 20%<br />
+Durch die Sprengungen wird Strahlung aus dem Boden freigesetzt bis ein Strahlungswert von 5 Strahlung je Turm erreicht wurde.<br />
+<br />
+Chemikalienwerk<br />
+23.000 Tech<br />
+15 Arbeiter, ausbaubar, Stadt<br />
+Verbrauch: 2 Schwefel, 2 Salpeter<br />
+Produktion: 3 Chemikalien, 1 Abfall<br />
+<br />
+Biogasanlage<br />
+22.000 Tech<br />
+14 Arbeiter, ausbaubar, Stadt<br />
+Verbrauch: 50 Mais, 50 Getreide, 25 Orangen, 1 Chemie, 4 Energie<br />
+Produktion: 40 Erdgas, 4 Brennstoff, 4 Abfall<br />
+Produktivität: 75%<br />
+<br />
+Hochseefischerei<br />
+20.000 Tech<br />
+8 Arbeiter<br />
+Verbrauch: 0,5 Segelboote, 4 Seile<br />
+Produktion: 150 Fisch</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2371'>2 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>14.10.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Alle Stadtwohnhäuser wurden überarbeitet und in den Preisen reduziert.<br />
+<br />
+Lehmhaus 10/5<br />
+30 Tech<br />
+3000 / 1000 Mips<br />
+10 Lehm, 0,4 Möbel<br />
+<br />
+Blockhaus 12/ 6<br />
+40 Tech<br />
+5000 / 2000 Mips<br />
+20 Holz, 4 Stein, 0,5 Möbel<br />
+<br />
+Brettehrhaus 16 / 8<br />
+100 Tech<br />
+8000 / 4000 Mips<br />
+20 Bretter, 5 Stein, 1 Möbel<br />
+<br />
+Steinhaus 20 / 10<br />
+120 Tech<br />
+14.000 / 7.000 Mips<br />
+20 Stein, 5 Ziegel, 1 Möbel<br />
+<br />
+Fachwerkhaus 25/15<br />
+400 Tech<br />
+25.000 / 15.000 Mips<br />
+20 Stein, 30 Bretter, 3 Keramik, 1,2 Möbel<br />
+<br />
+Wohnblock 35/25<br />
+1.500 Tech<br />
+50.000 / 40.000 Mips<br />
+20 Stein, 40 Beton, 5 Glas, 5 Keramik, 2 Möbel<br />
+<br />
+Wohnanlage 40/30<br />
+3.000 Tech<br />
+80.000 / 60.000 Mips<br />
+60 Stein, 30 Ziegel, 20 Eisen, 10 Glas, 10 Keramik, 5 Möbel<br />
+<br />
+Hochhaus 40/40<br />
+8.000 Tech<br />
+100.000 / 100.000 Mips<br />
+80 Beton, 100 Stein, 20 Eisen, 10 Kupfer, 20 Glas, 10 Keramik, 5 Möbel<br />
+<br />
+Wolkenkratzer 80/80<br />
+40.000 Tech<br />
+400.000 / 400.000 Mips<br />
+300 Beton, 100 Stahl, 100 Glas, 30 Kunststoff, 20 Aluminium, 30 Keramik, 20 Möbel<br />
+<br />
+<br />
+<br />
+Weitere Veränderungen wurden vorgenommen um die Preise bei zwei oder mehreren Produktionsstätten anzupassen.<br />
+<br />
+Rohrzuckerfabrik: +1 Zucker<br />
+<br />
+Bukatrafinerie: -1 Arbeiter / Die Produktion wurde verdoppelt, allerdings arbeitet das Gebäude nun nur noch wie in der Gebäudeinfo zu erkennen ist mit 50% Produktivität. Damit ist für jeden zu erkennen das dieses Gebäude unwirtschaftlich ist.<br />
+<br />
+Papiermacher: Die Produktion wurde verdoppelt, allerdings arbeitet das Gebäude nun nur noch wie in der Gebäudeinfo zu erkennen ist mit 50% Produktivität. Damit ist für jeden zu erkennen das dieses Gebäude unwirtschaftlich ist.<br />
+<br />
+Recyclinganlage verbraucht nun nur noch 20 Abfall (Der Tech wurde auf 42.000 reduziert.)<br />
+Durch die Reduzierung des Verbrauchs wurden die preise neu gestaltet.<br />
+Altglas 730 Mips<br />
+Altpapier 365 Mips<br />
+Altmetall 455 Mips<br />
+<br />
+Glasfabrik: +1 Arbeiter / Die Produktion wurde von 12 auf 18 Glas erhöht (Tech auf 46.000 reduziert)<br />
+Papierfabrik: Produktion von 16 auf 32 verdoppelt (Tech auf 42.000 reduziert)<br />
+Metallfabrik: -2 Arbeiter / Aluminiumproduktion von 17 auf 15 reduziert, Blechproduktion von 26 auf 22 reduziert (Tech weiterhin 65.000)<br />
+<br />
+Sedimenttagebau: +2 Arbeiter / Die Produktion wurde verdoppelt, allerdings arbeitet das Gebäude nun nur noch wie in der Gebäudeinfo zu erkennen ist mit 50% Produktivität. Damit ist für jeden zu erkennen das dieses Gebäude unwirtschaftlich ist.<br />
+<br />
+Kunststoffwerk auf 57 Arbeiter reduziert ( um Chemiepreis anzupassen )<br />
+Kunstfasern: Produktionswert wurde von 725 auf 700 reduziert.<br />
+<br />
+Textilfabrik +4 Arbeiter<br />
+<br />
+Stickerei -1 Arbeiter -1 Fell verbrauch<br />
+<br />
+<br />
+<br />
+Strahlung<br />
+Die durch die Strahlung auftretende Verringerung des Wachstums wurde reduziert.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2356'>4 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>30.06.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Es wurden die automatischen Transportaufträge eingespielt.<br />
+<br />
+Im Transportfenster könnt ihr nun einsehen wie viele Transportaufträge ihr maximal einstellen könnt. Diese haben verschiedene Betriebsmodi:<br />
+<br />
+ - Transport, normal wie bisher<br />
+<br />
+ - Füllen bis, füllt das Lager der Provinz ( bis zum angegebenen Level )<br />
+ - Fülle Ziel bis, füllt das Lager des angegebenen Zieles ( bis zum angegebenen Level )<br />
+<br />
+ - Leeren bis, leert das Lager der Provinz ( bis zum angegebenen Level )<br />
+ - Leere Ziel bis, leert das Lager des angegebenen Zieles ( bis zum angegebenen Level )<br />
+<br />
+In der Vorschau seht ihr bei eingestellten transportaufträgen nun wie viele Arbeitspunkte diese kosten und in der Rohstoff-Tabelle wie viele Rohstoffe transportiert werden.<br />
+Wichtig hierbei: [b]Anlieferungen[/b] geschehen [b]VOR[/b] dem Verbrauch von Gebäuden, [b]Auslieferungen[/b] geschehen [b]NACH[/b] jeglichem Verbrauch durch Gebäude/Markt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2317'>9 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>25.06.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Änderungen an Transportpunkten und Lagerkapazität:<br />
+<br />
+Lagerhütte kostet nun nur noch 18 Lehm und bietet 3000 statt 2000 Lagerraum.<br />
+<br />
+Lagerhaus:<br />
+20.000 Lagerraum, 2 Transportpunkte<br />
+<br />
+Lageranlage:<br />
+40.000 Lagerraum, 3 Transportpunkte<br />
+<br />
+Großlager:<br />
+250.000 Lagerraum, 4 Transportpunkte<br />
+Das Großlager ist nun nicht mehr ausbaubar.<br />
+<br />
+Zwischenlager:<br />
+40.000 Lagerraum, 2 Transportpunkte<br />
+Baukostensenkung<br />
+<br />
+Flughafen:<br />
+10.000 Lagerraum, 4 Transportpunkte<br />
+Baukostensenkung<br />
+<br />
+Provinzbahnhof:<br />
+8 Transportpunkte<br />
+<br />
+Hauptbahnhof<br />
+12 Transportpunkte<br />
+<br />
+<br />
+<br />
+Seeeinheiten<br />
+<br />
+Die Ladekapazität aller Schiffstypen wurde verdoppelt.<br />
+Der Platzbedarf aller Module wurde verdoppelt.<br />
+Das Frachtmodul benötigt nun 2 Seeleute.<br />
+<br />
+Damit hat sich die netto Ladekapazität aller Schiffe verdoppelt.<br />
+<br />
+Segelboot:<br />
+Ladekapazität 200 (vorher 100)<br />
+<br />
+<br />
+<br />
+Lufteinheiten<br />
+<br />
+Heißluftballon:<br />
+12 Stoff, 4 Seile, 10 Bauholz, 8 Brennholz<br />
+Tempo 1,5<br />
+Lagerkapazität: 25<br />
+Erdgas wurde aus den Baukosten komplett entfernt.<br />
+<br />
+<br />
+<br />
+Federkielhärter:<br />
+5 Arbeiter<br />
+8 Federn &gt; 8 Federkiele<br />
+Preis bleibt unverändert<br />
+<br />
+Kerzenzieherei<br />
+3 Arbeiter<br />
+12 Wachs &gt; 4 Kerzen<br />
+Preis bleibt unverändert<br />
+<br />
+Zuckerrohrplantage nun auch im Regenwald möglich.<br />
+<br />
+<br />
+<br />
+Es ist nun möglich einzelne Stufen eines Gebäudes abzureißen.<br />
+<br />
+<br />
+<br />
+<br />
+Automatischer Transport <br />
+<br />
+Es ist nun möglich den Transport zwischen eigenen Provinzen mittels Transportpunkten und Arbeitspunkten zu automatisieren. <br />
+Beim spulen der Provinz werden die ausgewählten Waren und Mengen verschoben.<br />
+<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2315'>5 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>09.06.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Einige Spieler konnten nach dem Serverwechsel und dem Wechsel auf https nicht mehr verbinden, da ihre Browser teilweise zu alt waren. Dies wurde nun dadurch korrigiert, dass diese Leute nicht auf https gezwungen werden. <br />
+ - Falls euch solche Spieler bekannt sind, welche dadurch am Spielen gehindert wurden, gebt ihnen wenn möglich bitte Bescheid. <br />
+ - Wenn ihr ein Spieler seid, der dadurch am Spielen gehindert wurde, [url=&quot;schreiben.php?an=Sral93&quot;]schreibt mir bitte eine PN[/url].<br />
+<br />
+<br />
+Gleichzeitig wurde der Moralbonus für Luxusgüter überarbeitet.<br />
+<br />
+Luxusgüter geben nun immer +1 Moral, wenn sie angeboten, aber nicht gefordert werden.<br />
+Wenn Luxusgüter gefordert und angeboten werden, geben sie +2 Moral.<br />
+Wenn Luxusgüterforderungen nicht erfüllt werden, erhöht sich die Korruption um 1% für jedes fehlende Luxusgut.<br />
+<br />
+Dies hat den Nebeneffekt, dass nun das Pro-Kopf-Volksvermögen VOR dem Spulen für die Forderung berücksichtigt wird, wodurch der Moralbonus nicht mehr verloren geht, wenn das Volk während des Spulens ärmer wird.<br />
+<br />
+Bei freiem Marktzugriff  werden Luxusgüter nun nicht mehr gefordert und geben immer +2 Moral.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2295'>10 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>26.05.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Für den manuellen Transport wurde das neue Transportsystem umgesetzt. Dazu werden die Transportpunkte der gebauten Gebäude in Sende- und Zielprovinz zusammengezählt. Für jeden Transportpunkt kann eine Ware mehr pro AP umtransportiert werden. Gleichzeitig steigt der AP-Bedarf mit der Entfernung und der Größe der Ware. <br />
+<br />
+Also AP/Ware = Größe * Entfernung / (Transportpunkte + 1)<br />
+<br />
+Ein Beispiel:<br />
+ - Sendeprovinz besitzt einen Kontor (1 TP) und eine Anlegestelle (1 TP), dadurch benötigt man für das Senden in die Nachbarprovinz für jeweils drei Waren einen Arbeitspunkt. Für das Nächstnachbarfeld sind es dann jeweils 3 Waren für 2 Arbeitspunkte. <br />
+ - Bei größeren Waren, wie z.B. einer Ballista mit einem Platzbedarf von 300 werden 100 Arbeitspunkte für einen Transport in die Nachbarprovinz benötigt.<br />
+<br />
+<br />
+<br />
+Zusätzlich wird am oberen Bildschirmrand eine Liste der transportierten Waren angezeigt.<br />
+<br />
+<br />
+<br />
+Damit ihr euch darauf einstellen könnt, wird bis zum nächsten Sonntag den 06.04 im Falle, dass das neue System teurer ist, noch das vergünstigte alte System verwendet. Ihr bekommt dabei in rot eine Nachricht über die bald benötigten Mehrkosten.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2273'>9 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>10.05.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Spiel ist nun auf einen neuen Server umgezogen. Solltet ihr ein Problem feststellen bitte informiert den Admin.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2253'>24 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>02.05.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Die Verbannte Zone zieht auf einen neuen Server um, daher kann es diese Tage zu kurzzeitigen Unterbrechungen kommen.<br />
+<br />
+Der Umzug erfolgt in der Nacht vom 09.05.17 auf den 10.05.17. Es kann daher zu Unterbrechungen kommen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2240'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>26.04.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Server wieder Online. Leider wurde der Server gestern Abend kurz nach 18.30 der Server vom Hoster erneut durch einen Mitarbeiterfehler von Netz genommen und erst heute morgen kurz vor 09.30 Uhr wieder verfügbar gestellt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2232'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>18.04.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>So wie es aussieht werden wir kurzfristig auf einen neuen Server umziehen müssen. Daher kann es ab Morgen zu längeren Serverausfällen kommen.<br />
+<br />
+Leider weiss ich auch noch nicht mehr, da die Info vom Hoster gerade eben eingetroffen ist.<br />
+<br />
+Edit<br />
+<br />
+Bitte entschuldigt den heutigen Ausfall, leider konnte ich nicht verhindert, dass der Hoster den Server sperrt. Das Ganze geht ganz und klar auf die Kappe des Hosters, welcher unmögliches in kürzester Zeit verlangte. </div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2221'>2 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>02.04.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das heutige Update betrifft die Handhabung der Handels- und Routenansichten. Eine zusätzliche Navigationsleiste holt die wichtigsten Befehle an den oberen Bildschirmbereich. Das bedeutet weniger klicken und weniger scrollen. Zudem gibt es ein Notizfeld als Gedächnisstütze für die Handelsrouten. Damit man nach 12h Anreise noch weiß, was man eigentlich kaufen wollte.<br />
+<br />
+Hier nochmal kurz die wichtigsten Änderungen:<br />
+<br />
+Warentransfer Route/Provinz überarbeitet<br />
+- obere Navigationsleiste + Notizfeld<br />
+- Mit Waren abladen kann man alle Waren außer den Mips abladen<br />
+- Mit Provinz verlassen kann man direkt zur Routenplanung wechseln<br />
+- Der &quot;speichern und transportieren&quot; Button hinter dem Notizfeld speichert nicht nur die Notiz, sondern führt auch den Transport durch. Man kann ihn alternativ zum &quot;transport durchführen&quot; Button am Seitenende nutzen.<br />
+- Man kann die Ansicht nun auch ohne Tastatur bedienen. Über die Transport-Buttons, die inzwischen aus der Transportansicht bekannt sind. Ich habe die Anordnung der Tabellenspalten dafür geändert. Wir schauen mal, ob sich diese Navigation bewährt.<br />
+<br />
+Handelsansicht<br />
+- obere Navigationsleiste + Notizfeld<br />
+- Verkürzte Handelsliste. Es wird nur noch angezeigt was tatsächlich gekauft oder verkauft werden kann. Die ursprüngliche, lange Liste kann durch einen Klick auf &quot;Alle Waren anzeigen&quot; de/aktiviert werden.<br />
+- Der &quot;speichern und handeln&quot; Button hinter dem Notizfeld speichert nicht nur die Notiz, sondern führt auch den Handel durch. Man kann ihn alternativ zum &quot;einkauf / verkauf durchführen&quot; Button am Seitenende nutzen.<br />
+<br />
+Routenplanung<br />
+- obere Navigationsleiste + Notizfeld<br />
+- Übersicht- und Detailkarte nebeneinander (weniger scrollen)<br />
+- Detailkarte immer 5x5 Felder groß<br />
+- Alle Befehle, die unten unter Aktionen und Bewegungen gelistet werden sind auch in der oberen Navigation erreichbar. Je nach Routenoption variieren die Links in der Navi.<br />
+<br />
+Viele der Änderungen sind experimentell. Feedback und Verbesserungsvorschläge sind daher ausdrücklich erwünscht.<br />
+<br />
+Und wieder der HINWEIS:<br />
+Falls die Darstellung bei jemand nicht passt, könnte das an einem individuellen Layout liegen. Bitte dann einmal unter &quot;Optionen -&gt; VZ Oberfläche ändern&quot;, ganz unten auf &quot;Darstellung übernehmen&quot; klicken. Gegebenenfalls danach mit Strg + F5 die Seite neu laden. Das ist notwendig, weil der Browser die Angaben zur Darstellung gerne aus dem Cache lädt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2186'>30 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Baltimore</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>26.03.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Neurerungen und Änderungen 26.03.2017<br />
+<br />
+Baumwollplantage:<br />
+Die Produktion wurde im Savannenfelsland und im Savannenhügel von 50 auf 75% erhöht.<br />
+<br />
+Glasbläser:<br />
+Der Verbrauch von Kohle und Sand wurde von 4 auf 3 reduziert.<br />
+<br />
+Ruine Springerlabor:<br />
+Die Anzahl der Arbeiter wurde von 5 auf 15 erhöht. Die Produktion wurde von 32 auf 24 reduziert.<br />
+<br />
+Handelsübersicht:<br />
+Das Warengruppenmenü wurde überarbeitet<br />
+<br />
+Kulturverträge:<br />
+Ein Bug wurde entfernt. Kulturverträge sollten nun den Malus wieder deutlich verringern.<br />
+<br />
+Routen:<br />
+Routenansicht und Routenmenü wurden überarbeitet. Man kann jetzt alle Routenfunktionen über die Routenansicht erreichen. Beim Anlegen der Einheitenvorlagen wird nicht mehr der Warenbestand der gewählten Provinz berücksichtigt sondern alle bekannten Rohstoffe. In Klammern wird provinzübergreifend die verfügbare Anzahl aller Rohstoffe angezeigt. Die bisherigen Links zur Routenverwaltung in der Provinzverwaltung entfallen, wenn das Menüupdate fertig ist.<br />
+<br />
+<br />
+Nochmal der HINWEIS:<br />
+Falls die Darstellung bei jemand nicht passt, könnte das an einem individuellen Layout liegen. Bitte dann einmal unter &quot;Optionen -&gt; VZ Oberfläche ändern&quot;, ganz unten auf &quot;Darstellung übernehmen&quot; klicken. Gegebenenfalls danach mit Strg + F5 die Seite neu laden. Das ist notwendig, weil der Browser die Angaben zur Darstellung gerne aus dem Cache lädt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2162'>33 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>12.03.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Die Transportansicht verfügt nun auch über eine Filteroption. Zudem testen wir ein Navigation, bei der man die Transporte komplett mit der Maus einstellen kann. Tastatureingabe ist natürlich auch weiterhin möglich.<br />
+<br />
+In der Vorschau sollte dann auch ein Effekt sichtbar sein, wenn man mit der Maus über die Zeilen fährt. Das soll die Lesbarkeit bei aufgeklappter Zufriedenheits- und Gesundheitsliste verbessern.<br />
+<br />
+HINWEIS:<br />
+Falls die Darstellung bei jemand nicht passt, könnte das an einem individuellen Layout liegen. Bitte dann einmal unter &quot;Optionen -&gt; VZ Oberfläche ändern&quot;, ganz unten auf &quot;Darstellung übernehmen&quot; klicken. Gegebenenfalls danach mit Strg + F5 die Seite neu laden.<br />
+Der Effekt in der Vorschau ist nur dann sichtbar, wenn die Tabellenhintergrund nicht komplett schwarz eingestellt ist.<br />
+<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2114'>24 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Baltimore</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>07.03.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Etwas später als angekündigt, wurde der doppelte Wasserverbrauch im Falle einer Dürre aktiviert.<br />
+<br />
+Bei normaler Wasserversorgung sterben hierdurch keine Einwohner, man verliert nur den Lebensmittelbonus der Getränke.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2103'>2 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>23.02.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Beim Versuch einen Farbfehler zu beheben, wurde der Grund gefunden, warum manche Terrains in der Provinzansicht noch nicht die neue Hintergrundfarbe angenommen haben. Beim Laden der folgenden Terrains kann es deshalb momentan zu Verzögerungen kommen:<br />
+ - Tropensumpf<br />
+ - Ödland<br />
+ - Sanddünen<br />
+ - Grasland<br />
+<br />
+Falls euch Farbfehler in euren Provinzen auffallen, gebt bitte Bescheid.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2064'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>19.02.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Neurerungen und Änderungen<br />
+<br />
+<br />
+Das Spielfeld ist nun unique.<br />
+<br />
+Ein Sportforum wurde für Pangaea erstellt.<br />
+<br />
+Neue Staatsform Republik integriert.<br />
+<br />
+Die Baukosten der Reptilienzucht werden auf 10 Glas reduziert.<br />
+<br />
+Pferd und Bukht erhalten 1 DEF Nahkampf und 2 DEF Fernkampf.<br />
+<br />
+Die Scorpione haben neue Stärkewerte passend zu den anderen Einheiten erhalten. Um sie nicht zu schwach werden zu lassen wurde die Produktion erschwert und damit der Wert der Tiere erhöht. Der neue Wert aller Scorpione beträgt 8000 Mips.<br />
+<br />
+Der Malus bei fehlender Größe des Regierungssitzes wird wie angekündigt aktiviert.<br />
+<br />
+Es wird eine Legende für die Karte erstellt.<br />
+<br />
+<br />
+[b]Dürren:[/b]<br />
+Dürren wurden nachvollziehbarer gestaltet wodurch man ihre negativen Effekte nun teilweise abwenden kann. Der Ernteausfall beträgt nun nicht mehr 100% sondern 75%. Zudem sterben keine Einwohner direkt von der Dürre und auch Gesundheit und Moral sinken nicht mehr direkt. Dafür wird im Falle einer Dürre die doppelte Menge Wasser verbraucht. Wenn diese nicht zur Verfügung gestellt wird, verdursten Bewohner.<br />
+<br />
+Damit alle Spieler genügend Zeit haben sich auf diese Änderung einzustellen, wird der doppelte Wasserverbrauch erst am So den 26.02.2017 ( in einer Woche ) eingeführt.<br />
+<br />
+[b]Verdurstete/Verhungerte[/b]<br />
+Bisher kostete es weniger Moral einen Teil seiner Bevölkerung verdursten zu lassen, als Obdachlose zu besitzen, oder kein Rentengeld zu zahlen. Zudem starben hierbei fast ausschließlich Rentner. Aus diesem Grund wird der Moralmalus für Verdurstete Bewohner angehoben, wodurch ein Verlust von 100% der Einwohner 50 Moral kostet. Gleichzeitig werden die Toten nun gleichmäßiger verteilt, sodass nun nicht mehr ausschließlich Rentner sterben.<br />
+<br />
+<br />
+Nachtrag:<br />
+<br />
+Reptilienzucht:<br />
+Neue Baukosten: 18.000 Mips (vorher 25.000), 10 Glas (vorher 25)<br />
+<br />
+Schuppenechse bringt beim Schlachten nun 10 statt 4 Fleisch. Damit steigt der Wert der Schuppenechse auf 6000 Mips. Eine Produktion von 3000 Mips für 0,5 Schuppenechsen sollte die hohen Kosten der Zucht rechtfertigen.<br />
+<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=2046'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>05.02.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Weinberg:<br />
+Der Preis wird von 32.000 auf 18.000 Mips gesenkt.<br />
+<br />
+<br />
+Sedimenttageabbau:<br />
+Der Preis wird auf 40.000 Mips halbiert.<br />
+Bei den Rohstoffen werden die Bretter von 70 auf 40 reduziert.<br />
+<br />
+<br />
+Reptilienzucht:<br />
+Neue Baukosten: 25.000 Mips (vorher 0), 10 Eisen (vorher 25) 25 Glas (vorher 40)<br />
+<br />
+Schuppenechse bringt beim Schlachten 9 statt 6 Leder.<br />
+<br />
+<br />
+Schaffarm:<br />
+zusätzlich: 100% in Steppe, Steppfelsland und Stepphügel.<br />
+<br />
+<br />
+Provinzübergabe:<br />
+Zusätzlich zu den bisherigen Bedingungen ist die Übergabe einer Provinz an einen anderen Spieler nur möglich wenn in der Provinz kein Gründungsgebäude steht.<br />
+Die Provinz kann nur an Spieler übergeben werden die in der Provinz mindestens 1 Kulturpunkt besitzen.<br />
+<br />
+Sollte eine Bedingung nicht erfüllt sein, kann ein Admin informiert werden. Das Adminteam kann dann über eine Übergabe entscheiden. (z.B. Übergabe einer eroberten Provinz)<br />
+<br />
+<br />
+Provinzaufgabe:<br />
+Bei der Aufgabe einer Provinz müssen ebenfalls einige Bedingungen erfüllt sein.<br />
+Provinzen mit verschuldeten Bürgern können nicht aufgegeben werden. Es soll verhindert werden das durch Grünung und Aufgabe Geld erwirtschaftet wird.<br />
+Das Adminteam ist in diesem Fall bereit das Volkskonto anzugleichen und auf die anderen Provinzen aufzuteilen.<br />
+<br />
+<br />
+Die Hauptstadtposition auf der Karte ist nun über die Spielerübersicht im Diplomatiemenue zu erreichen.<br />
+<br />
+Geheime Allianzen werden in der Spielerinfo nicht mehr angezeigt.<br />
+<br />
+Kategorien in der Handelsübersicht können ausgeblendet werden.<br />
+<br />
+Im Baumenue werden vorhandene Mips angezeigt.<br />
+<br />
+<br />
+Regierungssitz:<br />
+Der Regierungssitz ist nun Pflicht. Damit der Regierungssitz nach der Wahl einer neuen Regierung nicht abgerissen wird, wird eine Strafe für fehlende Stufen des Regierungssitzes eingeführt.<br />
+Für jede Stufe des Regierungssitzes die für die jeweilige Staatsform fehlt wird ein Moralmalus von 1 und 1% Korruption eingeführt.<br />
+<br />
+Damit eventuell abgerissene Regierungssitze wieder gebaut werden können tritt die Strafe erst ab dem kommenden Wochenende in kraft.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1990'>60 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>17.01.17</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Die Felsenbeißerzucht ist nun auch in den südlichen Felsländern baubar.<br />
+<br />
+<br />
+Da der Außenposten I und später der Außenposten II einmalige Gebäude darstellen die Umsetzung jedoch noch nicht erfolgt ist werden die Außenposten mit zusätzlichem Text in der Gebäudeinfo erweitert.<br />
+<br />
+Der Außenposten I ist ein einmaliges Gebäude. Dies bedeutet dieser darf nur einmal je Reich gebaut werden. Selbst wenn nach Abriss kein Außenposten I existiert darf kein neuer gebaut werden. Bis zur Umsetzung dieser Gebäudefähigkeit ist jeder Spieler selbst dafür verantwortlich keinen zweiten Außenposten I zu bauen. Sollte ein zweiter bewusst oder unbewusst gebaut werden muss die Provinz mit dem zweiten Außenposten I ohne Erstattung der Baukosten entfernt werden.<br />
+<br />
+gleiches gilt für den Außenposten II<br />
+<br />
+<br />
+Das Gebäude Bank wird um 2 Arbeiter auf 22 erweitert und produziert nun zusätzlich 1500 Mips neues Geld.<br />
+Die Silbermünzerei und die Goldmünzerei werden im späteren Spielverlauf weniger Geld produzieren. Die Produktion wurde nun den Produktionskosten angepasst.<br />
+<br />
+<br />
+Der Außenposten I bringt nun 30 Sicherheit<br />
+Die Festungsruine bringt nun 30 Sicherheit<br />
+Das Fort bringt nun 15 Sicherheit<br />
+<br />
+<br />
+Der Außenposten und alle weiteren Auslandsgründungsgebäude erschaffen bei Gründung einige wenige Kulturpunkte die den Start erleichtern und verhindern sollen, dass man seinen Außenposten durch kleine Mengen Fremdkultur gleich wieder verliert.<br />
+<br />
+<br />
+Das Laborgeld richtet sich nun nach der realen Menge an Techfortschritt und wird dementsprechend während der Anarchie ebenfalls auf 0% reduziert. Gleichzeitig führen auch Techboni wie den der Theokratie und der Techbonus durch Bildung zu einer entsprechenden Erhöhung des Laborgeldes.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1903'>15 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>30.12.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Da unser Bug-Finder Meatball es letztens geschafft hat die Anarchie-Phase zu überspringen, wurde eine &quot;Reparatur&quot; am Wechsel von Regierungsformen durchgeführt. <br />
+<br />
+Wenn eure Vorschau einen unerwarteten bzw. falschen Wechsel der Regierungsform anzeigt, bitte ich darum dies sofort hier im Forum und per PN an &quot;Sral93&quot; und &quot;Admin&quot; mitzuteilen und vorerst nicht zu spulen.<br />
+<br />
+Des weiteren ist es nun nicht mehr möglich den Regierungssitz zu deaktivieren.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1807'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>17.12.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Luxusgüter geben zumeist nur unwesentlich viel mehr Geld als normale Verbrauchsgüter, sind jedoch viel schwerer zu produzieren und zu beschaffen. Aus diesem Grunde wird der Moralbonus den [b]geforderte[/b] Luxusgüter geben auf 2 angehoben. <br />
+<br />
+Luxusgüter, welche von der Bevölkerung nicht gefordert werden, können weiter verkauft werden, geben jedoch keine Moral. Analog geben geforderte Luxusgüter welche nicht angeboten werden, keinen Malus. Die Anzahl der geforderten Luxusgütern ist an das PKV in der Provinz gebunden, wobei die Grenze für das erste Luxusgut bei 100 MIPS liegt.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1748'>28 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>09.12.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Um ein Preisliches Gleichgewicht zwischen den 4 Gründungsgebäuden zu schaffen wurden einige Änderungen vorgenommen.<br />
+<br />
+Das Rathaus benötigt nun 20 Steine und 20 Bretter zusätzlich.<br />
+Der Handelsposten benötigt nun etwas weniger Bauholz.<br />
+Der Preis des Tempels wurde um 5000 Mips reduziert.<br />
+Das Fort, das fast nie gebaut wurde, kostet nun 10.000 Mips weniger und benötigt keine Ziegel mehr.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1686'>55 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>07.12.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Liebe VZ Spielgemeinde.<br />
+<br />
+Der Neustart von VZ hat leider auch dazu beigetragen dass zugestimmten Spielregeln von den Spielern bewusst bzw. unbewusst gebrochen wurden.<br />
+Hierzu verweise ich auf Regel 3.2 und Regel 3.5.<br />
+<br />
+Entweder habt ihr vergessen dass alle Handelsaktionen geloggt werden bzw. denkt dies sei nur ein Bluff, dass diese Logfiles in Wirklichkeit gar nicht existieren. Tja zu eurem bedauern existieren sie doch und werden nun auch wieder fleissig kontrolliert. Das Adminteam beobachtet nun schon einige Tage vereinzelte Spieler und gaben ihnen damit die Chance ihre Konten wieder auszugleichen.<br />
+<br />
+Glücklerweise bekommt ihr in den Genuss als Ersttäter nicht ganz so hart angefasst zu werden. Allerdings nur wenn sich die betroffenen Spieler durch eine Selbstanzeige bei einem der Admins eine Strafmilderung abholen. Also wer sich selbst meldet wird nicht ganz so hart bestraft.<br />
+<br />
+Wenn du jetzt unsicher geworden bist ob alle deine Handelsaktionen noch als Legal durchgehen besser melden als nicht. Je nach Höhe des zuunrecht erhaltenen Materials oder Mips kann man dann eventuell sogar eine Rückzahlung an entsprechende Spieler durchführen. Diese Option wird aber garantiert den Spielern verweigert die sich nicht gemeldet haben.<br />
+<br />
+Ihr habt ab heute bis und mit Samstag 10.12.16 Zeit sich an einen unsere Admins zu wenden.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1675'>23 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>30.11.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Anlässlich der Tatsache, dass viele Spieler nur noch Fahrende Deckungen und Festungen zur Befriedigung des Bedürfnisses nach inneren SIcherheit verwendet haben, wurde die Fernkampfdefensive aus dem Bewaffnungswert gestrichen. Gleichzeitig wurden einige Artikel wie z.B. besagte Deckung und Schiffsrümpfe überarbeitet.<br />
+<br />
+Dadurch liefern alle Waffen wieder entsprechend vergleichbar viel Sicherheit pro Rekrut, mit nachvollziehbaren Unterschieden, zum Beispiel:<br />
+Bessere Waffen, die erst bei höherem Tech freigeschaltet werden bringen im Allgemeinen mehr Sicherheit. Analog verhällt es sich mit höheren Produktionskosten. Belagerungswaffen, wie Ballista und Fahrende Deckung bringen eine gute Menge an Sicherheit pro Rekrut, jedoch weniger als ein gut ausgerüsteter Soldat.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1629'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin Sral</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>28.11.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Die Beißerwerkstatt verbraucht nun keinen Felsenbeißer mehr sondern den neuen Rohstoff Mandibel den man bei der jagt oder beim schlachten eines Felsenbeißers erhält.<br />
+Damit ist die Beute 5 mal höher als vor ein paar Tagen da sie nicht mehr Lebend gefangen werden müssen. Dies sollte es ermöglichen das man frühzeitig auf Werkzeug aus Felsenbeißern zurückgreifen kann. Die Produktion in der Beißerwerkstatt wurde jedoch halbiert.<br />
+Beißerwerkstatt, 35 Tech, ausbaubar = 0,5 Werkzeug.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1606'>3 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>25.11.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Jagdsystem überarbeitet<br />
+<br />
+<br />
+Es wurde an der Spielbalance des Jägers gedreht. So sind Kleinlebewesen nun einfacher zu jagen als grössere.<br />
+<br />
+Auch kann man nun in der Jagdhütte frei entscheiden was gejagt, gefangen oder in ruhe gelassen werden soll.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1578'>11 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>22.11.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Reset Regel:<br />
+<br />
+<br />
+Ab sofort ist nach einem Accountreset die Reset Funktion für 72 Stunden (also 3 Tage) für diesen Account gesperrt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1553'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>18.11.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Per sofort steht Allianzen wieder ein Spielinternes Forum zur Verfügung.<br />
+<br />
+Es handelt sich dabei um einen eigenen Bereich im Spiel internen Forum. Dort können nur Allianzmitglieder lesen und schreiben.<br />
+<br />
+Damit eure Allianz ein eigenes Forum eröffnen kann müssen folgende Bedingungen erfüllt sein:<br />
+<br />
+- Mindestens ein Mitglied ist Member <br />
+- Die Allianz hat mindestens 2 Mitglieder.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1515'>3 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>06.11.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Liebe noch verbliebenen Spieler.<br />
+<br />
+Ab heute beginnen die Chaostage auf der Weltkarte!<br />
+<br />
+Wir beginnen heute die restlichen Veränderungen einzuarbeiten. Das kann einige Zeit in Anspruch nehmen. Dabei wird es vermutlich Veränderungen in den Einnahmen, den Produktionen und bei der Zufriedenheit geben. Da die neuen Staatsformen weniger Provinzen zulassen und der Entfernungsmalus angezogen wird könnte es in einigen Fällen sehr schwer werden einige Provinzen zu spulen.<br />
+<br />
+Sollte alles gut funktionieren und wir auf keine unvorhersehbaren Probleme stoßen, gehen wir von einem Neustart auf einer etwas kleineren Karte am kommenden Sonntag aus. Wir hoffen das jeder Spieler dann dort wieder dabei sein wird. Als kleines Dankeschön für das durchhalten auf der Weltkarte und die Geduld die hier jeder aufgebracht hat wird von Sonntag an eine Woche lang die freie Startplatzwahl freigegeben.<br />
+<br />
+Euer VZ Team</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1466'>10 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>10.10.16</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Es wurden einige Veränderungen an den Gebäuden vorgenommen.<br />
+<br />
+Weitere Veränderungen werden folgen. Diese Änderungen sind erste Schritte für einen Neustart.<br />
+Mehr dazu findet ihr im Forum unter Informationen und Neuerungen. (sehr weit unten im Forum zu finden)<br />
+<br />
+Wer durch Änderungen erhebliche Probleme bekommen hat, meldet sich bitte bei mir.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1437'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.05.15</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Happy Birthday VZ<br />
+<br />
+<br />
+Heute ist es auf den Tag genau 14 Jahre her als die Verbrannte Zone das erste mal online ging.<br />
+<br />
+Zur Feier wird in Verbrannte Zone 1 heute eine Jubiläumsphase gestartet.<br />
+<br />
+Gleichzeitig wird in VZ1 ein redesign getestet welches VZ1 an die heutigen Auflösungen anpasst. Das neue Design funktioniert aber nur in modernen Firefox, Chrome und IE korrekt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1393'>5 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>12.05.15</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Hallo Leute<br />
+<br />
+Zum morgigen 14. Jubiläum (13.5.) starten wir in der Verbrannten Zone 1 um 21 Uhr eine Jubiläums-Phase.<br />
+Es haben sich bereits ein paar grosse Namen angekündigt welche mitspielen werden. <br />
+<br />
+Hiermit laden wir auch Dich dazu ein.<br />
+<br />
+Wir freuen uns wenn auch Du dabei bist.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1391'>3 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>11.07.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Kurz Info.<br />
+<br />
+<br />
+Leider wurde von einem älteren Mailaccount auf dem Server offenbar das Passwort herausgefunden. Fazit. Seit gestern wurden Tausende von Spammails über diesen Account versendet.<br />
+Ich hab nun den Account gelöscht und all 47K Mails die noch im Postausgang des Mailserver lagen gelöscht.<br />
+Leider können darunter auch Mails vom Spiel gewesen sein. </div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1237'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>14.05.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Willkommen im 13. Jahr der Verbrannten Zone. <br />
+Am 13.05.2001 ging es damals los mit der aller ersten Spielbaren Version.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1206'>15 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>15.04.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Leider gibt es im Moment ein Problem im Kampfsystem. <br />
+<br />
+Einem Verteidiger ist es nicht Möglich Truppen zur Verteidigung einer Provinz von Ausserhalb dieser aufzustellen. Angreifer können dagegen problemlos Verstärkung schicken.<br />
+<br />
+Leider ist das Problem erst jetzt aufgefallen da es bis jetzt noch keine aktiven Verteidiger gegeben hat.<br />
+<br />
+Der Fairness wegen wurde daher die Kämpfe eingefroren bis eine Lösung für das Problem gefunden wurde.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1169'>35 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>29.03.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Spiel wieder online<br />
+<br />
+<br />
+Gestern kam es vereinzelt zu Unterbrüchen, da der Spielserver einige Male abgestürzt war.<br />
+Die Probleme scheinen nun aber nun gelöst zu sein.<br />
+<br />
+Die beiden beschädigten Datensätze aus der Datenbank konnten mit dem Backup erfolgreich rekonstruiert werden.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1142'>7 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>18.03.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Neu könnt ihr unter Optionen / Kampfmissionen Übungskämpfe in Form von Missionen durchführen.<br />
+<br />
+Es soll den friedlichen Spielern auch mal ermöglichen das Kampfsystem zu erlernen.<br />
+<br />
+<br />
+Ziel ist es den Gegner möglichst schnell zu bezwingen.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1125'>7 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>05.02.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Heute Abend wird gegen 20 Uhr die Karte auf Australien und Ost Asien bis und mit Neuseeland und Japan erweitert.<br />
+<br />
+Bitte beachtet die neuen Schutzzonen, in denen etablierte Spieler keine Kolonien errichten dürfen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=1000'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>04.02.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Per sofort können im Spiel Regionen oder Zonen bestimmt werden. Dies sind Teile der Karte welche bestimmte Eigenschaften aufweisen können.<br />
+Unter anderem gibt es neu Startregionen und Sperrregionen.<br />
+<br />
+Startregionen sind Gebiete in denen neue Spielerinnen und Spieler vorzugsweise starten können.<br />
+Sperregionen sind Gebiete in denen Spieler welche schon länger dabei sind, nicht siedeln dürfen. Ein Aussenposten kann dort nur errichtet werden bei einem Techlevel unter 1500.<br />
+Startregion und Sperrregion können sich überschneiden.<br />
+<br />
+Eine Übersicht über die Regionen gibt es in den Statistiken unter Regionen der Karte.<br />
+<br />
+<br />
+Dies sind erste Vorbereitungen für die Vergrösserung der Spielkarte. Es wird noch bekanntgegeben wann diese vergrössert wird.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=996'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.01.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Per sofort gibt es eine Beta für ein VZ Design für Smartphones.<br />
+<br />
+Grund. rund jeder 20. Hit im Spiel erfolgt bereits über ein solches.<br />
+<br />
+<br />
+Damit sich euer Smartphone aber nicht mit euren Desktopeinstellungen beisst, gibt es pro Account ein extra Design für Smartphones.<br />
+<br />
+Ihr könnt also beim Smartphone bedenkenlos die Darstellungen ändern ohne euer Desktop Design zu verhauen.<br />
+<br />
+Wem das neue Smartphone Design nicht gefällt kann unter Optionen dies entsprechend wieder auf eines der Desktop Designs umstellen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=954'>9 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.01.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Folgende gebäude wurden überarbeitet.<br />
+<br />
+Schneeschmelzer ist nun deutlich schwächer aber noch gut genug. benötigt 6 Brennholz und macht 40 wasser<br />
+<br />
+Ziegelhauer benötigt 3 Steine und 0,2 Werkzeug und produziert 1 Ziegel<br />
+<br />
+Der Flughafen besitzt nun einen Kontor<br />
+<br />
+Die Schreibwarenfabrik verarbeitet nun KEIN Edelholz mehr. Benötigt stattdessen Bauholz.<br />
+Derzeit überlege ich jedoch Bauholz durch Kunststoff zu ersetzen.<br />
+Besitzt jemand eine Schreibwarenfabrik aber kein Kunststoff?</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=952'>7 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Michael</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>10.01.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Ich hab das alte Bewertungssystem von Beiträgen im Forum reaktiviert. Optisch wurde es etwas aufgebessert.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=925'>29 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>09.01.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Der Übergang von Regierungen wird nun in jeder Provinz unabhängig voneinander durchgeführt.<br />
+Damit aber nicht durch die Spulzeit geschummelt wird, wird nun als Referenz die Spulzeit der Provinz genommen.<br />
+Wenn ihr als einen Regierungswechsel vollzieht wird der Wechsel erst dann gestartet wenn die ganze Zeit abgespult wurde, bzw. die Provinz die Zeit erreicht hat an dem Ihr den Regierungswechsel vollzogen habt.<br />
+Zusätzlich kann man die Regierungsart erst nach 5 Tagen erneut ändern. Man sollte sich also vorher gut überlegen welche Regierung man einsetzen will.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=920'>5 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>07.01.13</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Kleines Update in der Vorschau. Nun sieht ihr die Staatsform immer und nicht nur wenn diese wechselt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=909'>2 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>22.11.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Morgen Abend dem 23.11.12 wird die Spielkarte gegen Osten erweitert.<br />
+<br />
+Es steht noch nicht fest wie weit die Karte erweitert wird.<br />
+<br />
+Ich nehme Vorschläge im Forum gerne entgegen.<br />
+<br />
+Update:<br />
+Die Erweiterung wird heute Abend Montag. 26.11.12 durchgeführt.<br />
+Es wird bis und mit Reihe 48 freigegeben.<br />
+Leider hatte ich am Freitag ein Technisches Problem mit meinem Netzwerk, und anschliessend habe ich es dann schlicht vergessen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=840'>11 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>10.11.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Per sofort sind freie Provinzen in der Lage sich im Kampf zu verteidigen. <br />
+Ein einfaches niedermetzeln mit Fernkampfeinheiten ist daher nicht mehr möglich.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=818'>8 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>09.09.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Heute wurden einige Zuchten/Farmen und Preise der Tiere verändert.<br />
+Damit passen die Preise der Tiere auch zu den Rohstoffen die ihr beim Schlachten erhaltet.<br />
+<br />
+Hühnerfarm: 2 Hühner, 3 Federn (vorher 3 und 4)<br />
+Schafzucht: 4 Schafe, 8 Wolle (vorher 5 und 10)<br />
+Doppelhörnerzucht: 2 statt 4 Doppelhörner<br />
+<br />
+Beim Schlachten wurden nun Fleisch mit 100 Mips und Häute mit 200 Mips berechnet.<br />
+<br />
+Ziege 1000 Mips macht nun NEU 6 Fleisch und 2 Häute<br />
+Schaf 620 Mips bringt nun 4 Fleisch, 1 Häute, 2 Wolle<br />
+Doppelhorn 1600 Mips bringt nun 8 Fleisch, 2 Häute, 4 DHorn<br />
+Huhn 200 Mips bringt 2 Fleisch und 3 Federn<br />
+Wollspinne 2900 Mips bringt 20 Fleisch, 2 Häute, 5 Wolle<br />
+<br />
+Nugretfarm benötigt nun 3  Arbeiter. Der Preis des Nugrets stieg auf 160 Mips</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=698'>16 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Judge</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>08.09.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Durch einen Serverabsturz wurde die Datenbank beschädigt.<br />
+<br />
+Leider habe ich dies erst jetzt mitbekommen. Ich entschuldige mich für die lange Reaktionszeit. Diesbezüglich muss ich mir noch was überlegen um dies zukünftig zu vermeiden.<br />
+<br />
+<br />
+Zum Problem:<br />
+<br />
+Es waren gesamt  2 Tabellen betroffen.<br />
+<br />
+Die Tabelle Routen war beschädigt. <br />
+<br />
+Keine Angst da sind keine wichtigen Infos gespeichert. Da steht nur welche Art von Route es ist wo diese gerade ist und wem die gehört. Der Routeninhalt ist woanders gespeichert.<br />
+Im Notfall ist dies also wieder rekonstruierbar.<br />
+<br />
+Trotzdem waren hier 7 Datensätze beschädigt. In wie weit diese rekonstruiert werden konnten kann ich daher nicht sagen.<br />
+Wer also eine korrupte Route hat oder sogar eine vermisst bitte IGM an mich deswegen.<br />
+<br />
+Die 2. beschädigte Tabelle ist die Task Tabelle deren Funktion es ist E-Mails zu verwalten und zu versenden.<br />
+Es kann also sein dass einige E-Mail Weiterleitungen erst jetzt eintreffen oder verschwunden sind.<br />
+Es handelt sich hierbei nicht um IGMs sondern um die Weiterleitungen per E-Mail.<br />
+Es gibt einen Controller der verhindert dass alle Mails auf einmal versendet werden. Damit der Server nicht als Spamserver klassifiziert wird. In der Regel aber wird dieses Maximale aufkommen nur beim versandt von Newsletter erreicht. Mails von User werden also umgehend versendet es sei den es wird noch eine Newsletter abgearbeitet.<br />
+<br />
+Ansonsten habe ich keine weitere defekte Tabelle gefunden. Ich lasse aber gerade noch ein Diagnose Tool über die DB laufen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=695'>8 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>30.07.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>VZ3 sucht die schönsten Provinzen<br />
+<br />
+Wer das Gefühl hat eine besonders schöne Provinz zu haben, kann dies hier in den Kommentaren des Forums nominieren.<br />
+<br />
+Die 3 schönsten Provinzen werden mit Credits belohnt.<br />
+<br />
+<br />
+Für Nomination benötige ich Koordinaten der Provinz sowie der gewählte Ansichtswinkel. (Standard ist Südansicht)<br />
+<br />
+<br />
+Wer interessiert ist. Im Forum findet sich mehr Informationen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=600'>37 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>10.07.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Trainieren von Einheiten beim Vorspulen wurde überarbeitet.<br />
+<br />
+Neu werden nicht nur die Provinzwachen trainiert sondern auch aller Armeen welche gerade in der Provinz stationiert sind.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=554'>5 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.06.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Stadion hat ein neues Update erhalten.<br />
+Ab sofort besteht ein Club wirklich aus Spielern.<br />
+Man kann neue aus dem Volk erwerben oder auf dem Transfermarkt kaufen oder verkaufen.<br />
+Auch können einzelne Spieler verletzungsbedingt ausfallen, daher sollte man mindestens einen Reservespieler organisieren.<br />
+Das Alter der Spieler hat direkt mit ihrer Lernfähigkeit zu tun. Ab 25 lernen sie langsamer und ab 35 verlieren sie sogar Stärke.<br />
+Der Stärkewert des Team ist nun direkt von den aufgestellten Spieler abhängig. Wenn man bessere Spieler durch schwächere austauscht hat dies direkte Auswirkung auf den Club.<br />
+Nicht Aufgestellte Spieler haben übrigens nur die halbe Lernfähigkeit durchs die Trainingskosten.<br />
+Achtung die Trainingskosten werden auf alle Spieler verteilt. Wenn man also einen Haufen Reservespieler sein eigen hat, fehlt ein wenig des Trainingswertes bei allen Spielern.<br />
+Auch sieht man nun welche Spieler Tore bzw. Punkte erzielen und die Anzahl an den Teilgenommenen Spielen.<br />
+<br />
+<br />
+Update:<br />
+<br />
+Das Editieren von Spielernamen sollte nun auch im IE9 und Opera funktionieren. Einfach in der eigenen Spielerliste auf den Namen des Spielers klicken und diesen direkt bearbeiten.<br />
+Wichtig. Nur Spieler welchen Ihr einen Namen gegeben habt dürft ihr auf dem Transfermarkt anbieten.<br />
+Auch kann man nur die Namen von Spielern aus der eignen Provinz editieren. Zugekaufte aus anderen Provinzen behalten ihren Namen. Damit kann man auch die Karriere eines verkaufen Spielers weiter verfolgen.<br />
+<br />
+<br />
+Update 2:<br />
+<br />
+Per sofort können auch Spieler entlassen werden. Aber Achtung, dies ist nicht billig. Die wollen eine Entschädigung.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=489'>8 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>07.06.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Per sofort sind die inaktiven Spieler nicht mehr vor Löschung bewahrt. Ausnahme wie immer natürlich die Member.<br />
+Allerdings gibt es eine neue Regelung, sodass kein Spieler mehr vom Löschsystem entfernt wird.<br />
+Damit ein Inaktiver Spieler tatsächlich auch entfernt wird muss ein Mitspieler oder Admin dies in der Inaktiven Statistik beantragen.<br />
+Dann erhält der inaktive Spieler eine Mail und eine letzte Frist von 7 Tagen.<br />
+Allerdings können alle Mitspieler gegen die Löschung Einspruch einlegen und diese weiter hinauszögern. Eventuell wisst ihr ja etwas was dies auch begründet. Z.B: Prüfungsstress oder Urlaub des Inaktiven.<br />
+<br />
+Wenn keiner Einspruch einlegt und der Spieler sich nicht doch noch einmal anmeldet wird dieser dann nach 7 Tagen von allen Spielkarten entfernt.<br />
+Alle Provinzen werden zu freien Provinzen. <br />
+Der Spielaccount selber wird nicht gelöscht, der Spieler kann also zu einem späteren Zeitpunkt wieder in VZ teilnehmen wenn er dies möchte.<br />
+<br />
+Spieler welche eine komplette Löschung ihres Account möchten können dies dem Admin mitteilen.<br />
+<br />
+Zur Info, das Spiel speichert nur die angegebene Mailadresse, wenn ihr diese ändert ist auch die zur Anmeldung verwendete Mailadresse gelöscht. Ich bitte aber alle Spieler welche eine Falsch- oder Mülladresse eintragen oder eingetragen haben auch den Mail versandt und Newsletter aus dem Spiel zu deaktivieren.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=449'>1 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>30.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Wegsuchsystem von Routen und Armeen wurde generalüberholt.<br />
+-Es sollte nun viel schneller sein.<br />
+-Es sollte in jeden Fall einen Weg finden, sofern dieser möglich ist.<br />
+-Es findet nun immer den kürzesten Weg.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=428'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>29.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Stadion wurde überarbeitet. Es gibt ein paar neue Features. Es ist leider nicht abwärtskompatibel, daher wurden alle Sportclubs und Sportarten geresetet. <br />
+Da aber noch nichts wirklich gestartet war, sollte des kein Problem sein.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=423'>3 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>24.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Bei Moralproblemen könnt ihr unter den Provinzeinstellungen den heutigen Tag zum Feiertag erklären. <br />
+Dies gibt euch einen Moralschub bis zu 20 Punkte.<br />
+Einen kleinen Nachteil hat das Ganze aber. An einem Feiertag wird nicht gearbeitet.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=412'>15 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>24.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Aufgrund von Platzmangel wurde die Karte wurde um 3 Felder Richtung Osten erweitert.<br />
+Die Löschregel für die inaktive Spieler wird bald aktiviert, dies sollte dann zusätzlich noch Platz schaffen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=406'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>15.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Per sofort ist der Kontor und die Anlegestelle nicht mehr ausschaltbar.<br />
+Es ist nicht zweckmässig diesen vor dem spulen aus und dann wieder einzuschalten.<br />
+Die Anzahl Arbeiter werden aber von 5 auf 3 reduziert.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=369'>6 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>09.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Der Spielbereich der Karte wurde um zwei Felder nach Osten vergrössert.<br />
+Bei Bedarf wird dies natürlich erneut geschehen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=336'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>08.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Newssystem ist nun neu mit dem Forum verknüpft. Ihr könnt also direkt auf Newseinträge antworten.<br />
+Ich hoffe dadurch werden die Foren müden User etwas mehr integriert. <br />
+Zusätzlich soll so auch geholfen werden, dass Newseinträge übersehen werden obwohl man regelmässig ins Forum schaut.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=331'>2 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>07.05.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Körbe können nun von Siedlern beidhändig getragen werden und erhöhen die Transportkapazität eines Siedlers auf 5.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=330'>4 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.04.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Auf gamesdynamite.de wurde heute ein Artikel zu Verbrannte Zone 3 veröffentlicht.<br />
+<br />
+Aber schaut euch das am besten gleich selber an:<br />
+<a href='http://bgs.gdynamite.de/specials_1538.html' target='_blank'>Link</a></div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=329'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>13.04.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Spieler Anmeldung ist bereits aktiv. Ihr könnt also einloggen und mit chaten. <br />
+Die Welt wird um ca. 20.00 Uhr freigegeben.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=328'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>04.04.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>An alle Verbrannte Zone Spieler.<br />
+<br />
+<br />
+Nun ist es endlich soweit. Über 10 Jahren nach dem Start von des ersten Teils, geht es nun am Freitag den 13. April 2012 um 20 Uhr endlich los mit Verbrannte Zone 3.<br />
+Alle Spieler sind herzlichst eingeladen an der neuen Version teilzunehmen. Bitte vergesst auch nicht den Usern die nicht regelmässig hier hereinschauen Bescheid zu geben. Und natürlich dürft ihr diese Info an jede andere Person weiter geben. <br />
+Je mehr Spieler beim Start dabei sind, umso besser.<br />
+<br />
+Ich will euch nicht mit zu viel Text langweilen, daher schreibe ich nur, es gibt einen Haufen Neuerungen in VZ3. <br />
+<br />
+Ich hoffe euch alle wieder zu sehen, zu einer neuen Partie in der verbrannten Zone.<br />
+<br />
+<br />
+Gruss Miphois<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=327'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>04.04.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Jeder Spieler und jede Spielerin, welche auf dem neuen Server in VZ2 bereits Member waren, bekommen von mir entsprechende Gutschriften in VZ3 geschenkt. Auch wenn die Memberschaft schon ausgelaufen ist. Dazu benötigt ihr einfach den User und das Passwort aus Verbrannte Zone 2.<br />
+<br />
+Unter Optionen / Credits verwalten findet ihr die Möglichkeit des Imports, eurer VZ2 Guthaben.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=326'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>14.03.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Credits wurden implementiert.<br />
+<br />
+Per sofort könnt ihr euch mit Credits eure Memberzeit selber aktivieren.<br />
+Ihr könnt selber bestimmen wann eure Memberzeit beginnt.<br />
+Auch kann man die Credits an andere Spieler übertragen.<br />
+100 Credits entsprechen 1 Euro.<br />
+<br />
+Ihr könnt eure Memberzeit aus VZ2 importieren. Hierfür gibt es 100 Credits für jeden ein bezahlten Euro.<br />
+Für die Übertragung benötigt ihr Username und Passwort von eurem VZ2 Account.<br />
+Ihr könnt auch die Memberzeit von mehr als einem User aus VZ2 übertragen.<br />
+Es gibt nur eine Einschränkung. Jede VZ2 User-Memberzeit ist nur einmal übertragbar.<br />
+<br />
+Beides könnt ihr unter Optionen / Credits verwalten finden.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=325'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>08.03.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Das Top Frame ist fertig. <br />
+<br />
+Der Bereich oben wurde neu entworfen. Es handelt sich dabei um ein Modulbausystem, welches jeder User für sich zusammenstellen kann.<br />
+<br />
+Neue Ideen nehme ich gerne entgegen.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=324'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>05.03.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Nun sind auch die Mindestvoraussetzung für die Verbrannte Zone 3 bekannt:<br />
+<br />
+Trident:<br />
+Minimum: IE8 (nur Framedesign)  / IE7 scheint zu gehen, ist aber ohne Gewähr<br />
+Empfohlen: IE9<br />
+Der IE6 wird damit endgültig begraben. VZ3 ist unspielbar damit.<br />
+<br />
+Gecko:<br />
+Minimum: Firefox 2.0.12 / Netscape 9<br />
+Empfohlen: Firefox 9 oder höher<br />
+<br />
+Webkit:<br />
+Minimum: Safari 5, Chrome 15<br />
+Empfohlen: Safari 5.1, Chrome 17 oder Höher<br />
+<br />
+Presto:<br />
+Minimum: Opera 11<br />
+Empfohlen: Opera 11.6 oder höher<br />
+<br />
+KHTML:<br />
+Minimum/Empfohlen: Konqueror 3.x  (nur Framedesign)<br />
+<br />
+<br />
+Generell empfehle ich allen User wenn möglich die neusten Versionen ihrer Browser einzusetzen. Da VZ3 bereits viele HTML5 Features verwendet.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=323'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>02.03.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Geschwindikeit optimiert<br />
+<br />
+Ich habe eine vorab-caching Funktion implementiert. Dadurch sollten vor allem die langsamsten Seiten deutlich schneller geladen werden.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=322'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>01.03.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Folgendes wurde erledigt:<br />
+<br />
+Sportclub ist reaktiviert.Es wurde die selbe Version implementiert wie in VZ2 verfügbar ist.<br />
+Das Diplomatiesystem wurde nochmal erweitert.<br />
+Die Spieloptionen sind nun voll editierbar, Inkl. neuen Farbeditor.<br />
+Einige Kleine Designbugs und der Bug beim löschen aller Nachrichten wurden behoben.<br />
+Die Startposition wird nun besser platziert. Das System versucht besser anderen Spielern auszuweichen.<br />
+Die Zahlenformate sind nun editierbar. Ob DE, CH oder International. Wie ihr es am liebsten habt.<br />
+Die Spielerinfo ist nun wieder aufrufbar.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=321'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>27.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Spielregeln überarbeitet<br />
+<br />
+<br />
+Die Spielregeln wurden an VZ3 angepasst. Es wurden minimale Änderungen implementiert. Die Grösste Anpassung ist die Erwähnung von den Newsletter und der Credits die bald eingeführt werden sollen.<br />
+<br />
+<br />
+Newsletter implementiert<br />
+<br />
+Per sofort verfügt die Verbrannte Zone 3 wie auch Version 1 über einen Newsletter. Mit diesem werden wichtige Informationen per Mail an die User übermittelt. Die Funktion kann unter Optionen bei den Maileinstellungen deaktiviert werden.<br />
+<br />
+<br />
+Adminbereich<br />
+<br />
+Noch eine kleine Änderung welche die Administration betrifft also nur indirekt die User.<br />
+Der Texteditor wurde an die Datenbank angepasst und ist nun flexibler. <br />
+<br />
+<br />
+Folgende Änderungen gibt es noch am Spiel.<br />
+<br />
+Per sofort ist die direkte Startortauswahl nur den Member vorbehalten. </div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=320'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>23.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Eigenschaften der Regierungsformen abgeschlossen<br />
+<br />
+Einige Eigenschaften von Regierungsformen waren noch nicht umgesetzt. Diese sind per sofort verfügbar. <br />
+<br />
+Dazu gehören:<br />
+<br />
+<b>Moralmalus Armee ausserhalb</b><br />
+Bei dieser Eigenschaft erhalten die Provinzen Moralverlust wenn eigene Armeen ausserhalb der eigenen oder verbündeten Grenzen unterwegs sind. Ausnahme ist zusätzlich der offene Ozean. Auch hier gibt es keinen Moralverlust.<br />
+<br />
+<b>Streikbereitschaft</b><br />
+Zu vorbei mit dauerhaften schlechter Moral in der Provinzen. Wenn das Volk genug davon hat ausgebeutet zu werden kann es auch mal einen Streik und damit Produktionsausfall geben. Dies kann aber erst nach dem Bau eines Steueramtes passieren.<br />
+<br />
+<b>Auswanderungs-Bereitschaft</b><br />
+Dieser Wert regelt die Höhe von Auswanderern bei unzufriedenen Verhältnissen. Gleichzeitig wurde auch ein neues Zu- und Abwandersystem entworfen. Per Sofort können Einwohner jedes Alters zu- und abwandern.<br />
+<br />
+<b>An Fremdkultur verlieren</b><br />
+Bei Regierungsformen mit diesem Wert muss man zusätzlich besonders auf den Kulturwert achten. Bei Provinzverlust durch einen Aufstand fällt die Provinz nämlich an den User der am meisten Fremdkultur in dieser Provinz hat. Auch kann die Provinz verloren gehen wenn die Fremdkultur höher ist als die eigene.<br />
+<br />
+<b>Aufstand-Bereitschaft</b><br />
+Die Startregierungsform Stamm ist gegen Volksaufstände immun. Daher ist ein Provinzverlust für einen Anfänger unwahrscheinlicher.<br />
+Zusätzlich wurde das Aufstandssystem komplett überarbeitet. Moral 0 bedeutet nicht gleich mehr Provinzverlust. Wenn es zu Aufständen kommt wird das Militär eingesetzt um Ordnung zu schaffen. Dadurch verliert aber der eigene Kulturwert in der Provinz an Stärke. Somit lehnen sich beim erneuten Aufstand bereits mehr Zivilisten auf, bis eure Armeen nicht mehr in der Lage sind, dies zu kontrollieren. Erst dann kommt es zum Provinzverlust.<br />
+<br />
+<b>Kann Kriege beginnen</b><br />
+Bei Regierungsformen mit diesem Wert kann der Spieler jeden beliebigen Spieler den Krieg erklären. Es sei den er hat ein entsprechendes Abkommen, welche das verhindert. Spieler mit einer Regierungsform ohne diesen Wert können einen Spieler, der sie nicht selbst auf Feind gestellt hat oder zuvor angegriffen hat, nicht auf Feind stellen.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=319'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>22.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Aus Vorschau und Provinz aktualisieren wird eins.<br />
+<br />
+Die Vorschau wurde etwas überarbeitet. So sind weniger relevante Informationen nun zu- und ausklappbar.<br />
+Zusätzlich ist der aktualisieren Button nun direkt über die Vorschau ausgelöst und das Ergebnis wird wie in einer Vorschau präsentiert.<br />
+Zusätzlich sind aber noch die Detailinformationen (aus aktuelles) verfügbar welche die Vorschau nicht bietet.<br />
+Die alten Links zum Spulen in der Navigation bleiben vorerst aber aktiv, verweisen aber auf die neue Seite.<br />
+<br />
+Nach dem Spulen werden aber wie gewohnt auch links in der Navigation die Provinzdaten aktualisiert.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=318'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>21.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Diplomatie-, Verträge- und Allianzsystem  reaktiviert.<br />
+<br />
+<br />
+Die drei Seiten wurden überarbeitet und kommunizieren nun miteinander. So ist es z.B. unmöglich jemanden auf Feind zu stellen mit dem man einen laufenden Nichtangriffspakt hat.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=317'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>16.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Statistiken wieder verfügbar.<br />
+<br />
+Aus VZ2 sind die langsamen Statistiken welche Teils veraltet Informationen anzeigten bekannt. Dies sind nun Geschichte. <br />
+<br />
+Der Grund dafür ist ein neuer Live-Rechner der die Statistiken immer abrufbar hält.<br />
+Es kann aber vorkommen, das nach der Umstellung in der Datenstruktur die Live-Statistik noch keine Live Daten liefern kann.<br />
+Der Grund ist folgender. Wenn wir im Admininterface z.B. die Rohstoffwerte oder Gebäudewerte überarbeiten, sind die errechneten Punkte alle hinfällig. Damit es dann nicht temporär zu falschen Zahlen kommt, wird der Statistik Cache komplett geleert und eine Neurechnung angefordert.<br />
+In dieser Zeit werden veraltet Daten angezeigt. Es wird dann ein entsprechender Hinweis angezeigt.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=316'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>14.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>Login inkl. Statusprüfung verschnellert<br />
+<br />
+Beim Login, macht das System einige Prüfungen ob Daten noch korrekt sind. So werden eventuelle eingeschlichene Fehler korrigiert.<br />
+ Auch wird der User wegen Multiaktivitäten überprüft.<br />
+<br />
+Dieser Vorgang war bis jetzt sehr träge und dauerte pro Karte an der man Teilnimmt, 2 bis 5 Sekunden. Dies konnte unter anderem sogar zu einem Scirpttimeout führen wenn mehrere User die Seite gleichzeitig aufruften.<br />
+Ich habe das, mittlerweile in die Jahre gekommene, Scirpt komplett neu geschrieben. Die ganze Prüfung erfolgt nun unabhängig von der Kartenanzahl in weniger als 0.3 Sekunden.<br />
+Auch ist nun ein Script installiert welches mitloggt wie lange das laden einer Seite gedauert hat. Ich kann so die durch. Ladezeit einer Seite ermitteln, und so die besonders langsamen ermitteln zwecks Optimierungsmöglichkeit.</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=315'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr><tr><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div style='font-size: 20px;'>14.02.12</div></td><td style='border-radius: 25px; border: 5px double; padding: 10px; vertical-align:top; font-weight: bold;'><div class='textgross justify'>News System ist wieder online.<br />
+<br />
+Liebe Betatester. Ich habe das Newssystem nun auch reaktiviert und möchte gleich auf die neusten Änderungen und Anpassungen ansprechen.<br />
+Zukünftig soll wieder über die News die Änderungen und Neuerungen informiert werden.<br />
+<br />
+<br />
+Folgendes ist nun verfügbar:<br />
+<br />
+Die Spielhilfe wurde abgeschlossen:<br />
+<br />
+Nun sind auch die Einheiten-Artikel und Einheitentypen in der Hilfe anzutreffen. Auch hier werden wie bei Rohstoffen nur die Informationen angezeigt die einem bekannt sind. Mann kann also die Stärken von Einheiten-Artikel nur erkennen wenn man entsprechende Module selbst einmal erstellt oder erhandelt hatte. Die Information über Einheiten selber werden angezeigt wenn einem alle verwendeten Module bekannt sind, auch wenn man die Einheit selbst nie produziert hat.<br />
+<br />
+<br />
+Das dynamische Preissystem ist nun wieder aktiviert:<br />
+<br />
+Wie es von der Vorgängerversion bekannt ist werden Rohstoffpreise, welche das Volk bezahlt, durch Angebot und Nachfrage automatisch errechnet.<br />
+<br />
+<br />
+Spielmissionen sind verfügbar:<br />
+<br />
+Es gibt Missionen und Ziele die im Spiel verfügbar sind. Zum einen sollen diese Neueinsteigern in der Anfangsphase helfen, wenn sie etwas wichtiges noch nicht erfüllt haben und es soll auch eine zusätzliche Abwechslung für alle Spieler bringen.<br />
+Dazu muss erwähnt werden, dass nicht alle Missionen nur positives bewirken. Bei einigen ist auch die Chance gegeben dass etwas positives oder negatives bewirkt wird.<br />
+Zusätzlich werden die gefundenen Ruinen nun auch über das Missionssystem verwaltet. So muss z.B. eine gefundene Ruine erst ausgegraben werden.<br />
+<br />
+Debuging:<br />
+<br />
+Alle der derzeit bekannten Bugs wurden entfernt.(Der Seiten die schon umgesetzt sind.) Unter anderem dass keine Rohstoffe bekannt waren nach Bunkeröffnung, auch jene nicht die im Lager sind.<br />
+</div><br><br><table width='100%'><tr><td><div class='textsmall left'><a href='forumtopic.php?topic=314'>0 Kommentar/e</a></div></td><td><div class='textsmall right'>posted by <b>Admin</b></div></td></tr></table></td></tr></table><div class='textcenter'><a href='info.php?archiv=1' target='main'>News Archiv</a></div><script type="text/javascript">
+	if (('localStorage' in window) && (window['localStorage']!= null)){
+		localStorage.setItem("lsguid", "952a82-e00c2e-6b10508b");
+	}
+</script>
+</BODY></HTML></BODY></HTML>

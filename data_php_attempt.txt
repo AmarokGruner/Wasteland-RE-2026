@@ -1,0 +1,10 @@
+<HTML><HEAD>
+<LINK REL='Stylesheet' HREF='./style/navi1.css'>
+<LINK REL='icon' HREF='favicon.png' TYPE='image/png'>
+<LINK REL='SHORTCUT ICON' HREF='favicon.ico'>
+<meta http-equiv='cache-control' content='no-cache'>
+<meta http-equiv='pragma' content='no-cache'>
+<meta http-equiv='content-language' content='de'>
+<TITLE>Verbrannte Zone 3 - Navigation</TITLE>
+</HEAD>
+<BODY><div class='text center'>Sie sind nicht eingeloggt.<br>Hier geht's zum <a href='index.php' target='_top'>Login</a>.</div></BODY></HTML></BODY></HTML>
