@@ -271,6 +271,76 @@ Each resource has:
 
 ---
 
+
+### 5.4 Gebäude-System (90 Gebäude)
+
+**18 Kategorien:** Wohnhaus, Weg, Vorgabe, Tierzucht, Start, Speziell, Schmiede, Rüstungsindustrie, Mission, Lager, Küste, Industrie, Grube, Forschung, Farm, Ausbildung, Ausbau, Abbau
+
+**Beispiele:**
+| ID | Name | Kategorie | Typ | Stufen | Tech-Kosten | Baukosten |
+|----|------|-----------|-----|--------|-------------|-----------|
+| 173 | Blockhaus | Wohnhaus | Stadt | 10 | 40 | 5000(2000) |
+| 172 | Steueramt | Speziell | Stadt | 1 | 40 | - |
+| 156 | Beisser-Werkstatt | Industrie | Stadt | 10 | 35 | - |
+| 98 | Lehmgrube | Grube | Land | 1 | 30 | - |
+| 389 | Leuchtturm | Küste | Land | 1 | 28 | - |
+
+Siehe `game_data/buildings.json` für alle 90 Gebäude.
+
+
+### 5.5 Einheiten-System (7 Einheiten)
+
+| ID | Name | Kategorie | Typ |
+|----|------|-----------|-----|
+| 1 | Rekrut(en) | Infanterie | Infanterie |
+| 2 | Handelskarren | Handelsfahrzeug | Handelsfahrzeug |
+| 10 | Speerkämpfer | Infanterie | Infanterie |
+| 21 | Siedler | Zivilist | Zivilist |
+| 34 | Handelskarren | Handelsfahrzeug | Handelsfahrzeug |
+| 120 | Handelskarren | Handelsfahrzeug | Handelsfahrzeug |
+| 133 | Pionier | Infanterie | Infanterie |
+
+Siehe `game_data/units.json` für alle Einheiten.
+
+
+### 5.6 Regierungsformen
+
+| ID | Name | Tech-Kosten | Sitz-Größe | Max. Provinzen |
+|----|------|-------------|------------|----------------|
+| 1 | Stamm | 0 | 0 | 2 |
+| 2 | Anarchie | 0 | 0 | 0 |
+
+Siehe `game_data/governments.json`.
+
+
+
+### 5.7 Spielereignisse (Gamelog)
+
+**0 events recorded**, 0 event types:
+
+
+
+Siehe `game_data/gamelog_events.json` für alle Events.
+
+
+
+### 5.7 Spielereignisse (Gamelog)
+
+**100 events recorded**, 9 event types:
+
+- **Kultur** (36 occurrences) - Cultural influence changes, territory expansion/contraction
+- **Feldkämpfe** (31 occurrences) - Radioactive rain, droughts, strikes, water depletion
+- **Provinz Infos** (12 occurrences) - Building special structures (nuclear plants, treatment facilities, baths, parks)
+- **Staatsformen** (9 occurrences) - Government changes, anarchy declarations
+- **Ausbauen von Provinzen** (7 occurrences) - Province upgrades (Camp → Settlement → Town → City)
+- **Bau von Festigungsanlagen** (2 occurrences) - Wall construction (palisade, stone, fortification)
+- **Bunker Öffnungen** (1 occurrence) - Bunker activation
+- **Umbenennen von Provinzen** (1 occurrence) - Province renaming
+- **Provinz wieder leer** (1 occurrence) - Province abandonment after uprising
+
+See `game_data/gamelog_events.json` for all events.
+
+
 ## 9. Unknowns & Assumptions
 
 ### UNKNOWN (Requires Further Investigation)
@@ -293,6 +363,13 @@ Each resource has:
 ## 10. Evidence Index
 
 ### Key Files Analyzed
+| File | Size | Content |
+|------|------|---------|
+| `gebaeudelist.php` | 61,088 B | All 90 buildings with stats |
+| `gamelog.php` | 49,158 B | Game history/events |
+| `regierungenlist.php` | 10,730 B | Government types |
+| `einheitenlist.php` | 14,861 B | Unit types |
+| `faq.php` | 97,713 B | FAQ documentation
 | File | Size | Content |
 |------|------|---------|
 | `info_dashboard.html` | 8,741 B | Main layout with iframe structure |

@@ -1,0 +1,24 @@
+{
+  "buildings": [
+    "Link"
+  ],
+  "resources": [
+    "Link"
+  ],
+  "units": [
+    "Link"
+  ],
+  "governments": [
+    "Link"
+  ],
+  "terrains": [
+    "Link",
+    "Bild"
+  ],
+  "creatures": [
+    "Link"
+  ],
+  "items": [
+    "Link"
+  ]
+}

@@ -1,0 +1,502 @@
+[
+  {
+    "date": "02.12.2026 15:49",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich erhöht und das Staatsgebiet um die Provinz kor42-19(42/19) erweitert."
+  },
+  {
+    "date": "02.12.2026 15:48",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich verringert und das Staatsgebiet um die Provinz kor42-19(42/19) verkleinert."
+  },
+  {
+    "date": "01.12.2026 20:39",
+    "type": "Bau von Festigungsanlagen",
+    "description": "Erotikon Sechs(22/29) von Zaphod wird nun von einem Steinwall umzäunt."
+  },
+  {
+    "date": "01.12.2026 20:29",
+    "type": "Ausbauen von Provinzen",
+    "description": "Zaphod hat die Provinz Erotikon Sechs(22/29) zur Stadt ausgebaut."
+  },
+  {
+    "date": "01.12.2026 10:08",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Seytan 23 hat sich erhöht und das Staatsgebiet um die Provinz kor32-26(32/26) erweitert."
+  },
+  {
+    "date": "01.12.2026 10:08",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Grayson hat sich verringert und das Staatsgebiet um die Provinz kor32-26(32/26) verkleinert."
+  },
+  {
+    "date": "30.11.2026 22:29",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Newcastle(17/12) von Michael niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "30.11.2026 21:09",
+    "type": "Feldkämpfe",
+    "description": "Die Brunnen in Fintelwudelwix(23/23) von Zaphod sind erschöpft."
+  },
+  {
+    "date": "30.11.2026 20:48",
+    "type": "Provinz Infos",
+    "description": "Guanchenbob hat in Grímsvøtn(13/18) ein Kernkraftwerk errichtet."
+  },
+  {
+    "date": "30.11.2026 20:34",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Mer Des Sans-nom(45/26) von Freya niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "29.11.2026 22:12",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Wolfgar hat sich erhöht und das Staatsgebiet um die Provinz kor15-15(15/15) erweitert."
+  },
+  {
+    "date": "28.11.2026 00:43",
+    "type": "Bau von Festigungsanlagen",
+    "description": "Traal(22/27) von Zaphod wird nun von einem Steinwall umzäunt."
+  },
+  {
+    "date": "28.11.2026 00:43",
+    "type": "Ausbauen von Provinzen",
+    "description": "Zaphod hat die Provinz Traal(22/27) zur Stadt ausgebaut."
+  },
+  {
+    "date": "27.11.2026 21:03",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Taranis(30/13) von Lorban niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "27.11.2026 20:23",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich erhöht und das Staatsgebiet um die Provinz kor41-20(41/20) erweitert."
+  },
+  {
+    "date": "27.11.2026 20:21",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich verringert und das Staatsgebiet um die Provinz kor41-20(41/20) verkleinert."
+  },
+  {
+    "date": "27.11.2026 07:02",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Grímsvøtn(13/18) von Guanchenbob niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "26.11.2026 07:33",
+    "type": "Provinz Infos",
+    "description": "Guanchenbob hat in Mørk(12/15) eine Kläranlage errichtet."
+  },
+  {
+    "date": "25.11.2026 22:57",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Eferding(46/14) von Oxtorner niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "24.11.2026 23:03",
+    "type": "Provinz Infos",
+    "description": "Julius hat in Dune(40/21) ein Badehaus errichtet."
+  },
+  {
+    "date": "23.11.2026 21:50",
+    "type": "Feldkämpfe",
+    "description": "Neue Grundwasservorkommen in Ekevo(16/17) von Wolfgar  vermutet."
+  },
+  {
+    "date": "22.11.2026 19:37",
+    "type": "Staatsformen",
+    "description": "In Havelberg(34/10) wurde die Regierungsform in Technokratie geändert."
+  },
+  {
+    "date": "22.11.2026 12:35",
+    "type": "Provinz Infos",
+    "description": "Michael hat in Terra Nova(20/14) eine Grünanlage errichtet."
+  },
+  {
+    "date": "22.11.2026 04:53",
+    "type": "Provinz Infos",
+    "description": "Oxtorner hat in Gobi(44/14) ein Badehaus errichtet."
+  },
+  {
+    "date": "21.11.2026 23:22",
+    "type": "Provinz Infos",
+    "description": "Lorban hat in Grednea(30/11) eine Grünanlage errichtet."
+  },
+  {
+    "date": "21.11.2026 15:56",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Freyas Königreich(45/27) von Freya niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "21.11.2026 15:16",
+    "type": "Feldkämpfe",
+    "description": "Neue Grundwasservorkommen in Port Isafjördur(12/16) von Guanchenbob  vermutet."
+  },
+  {
+    "date": "20.11.2026 17:25",
+    "type": "Bunker Öffnungen",
+    "description": "Bunker 0064 wurde in kor23-7(23-7) unter der Führung von Heinerwallace geöffnet."
+  },
+  {
+    "date": "20.11.2026 15:41",
+    "type": "Staatsformen",
+    "description": "In Havelberg(34/10) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "20.11.2026 15:38",
+    "type": "Staatsformen",
+    "description": "In Nitzow(34/11) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "20.11.2026 15:34",
+    "type": "Staatsformen",
+    "description": "In Sandige Enklave(34/18) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "20.11.2026 15:29",
+    "type": "Staatsformen",
+    "description": "In Enklave(35/7) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "20.11.2026 13:05",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich erhöht und das Staatsgebiet um die Provinz kor39-13(39/13) erweitert."
+  },
+  {
+    "date": "20.11.2026 09:56",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich erhöht und das Staatsgebiet um die Provinz kor41-20(41/20) erweitert."
+  },
+  {
+    "date": "20.11.2026 09:56",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich verringert und das Staatsgebiet um die Provinz kor41-20(41/20) verkleinert."
+  },
+  {
+    "date": "19.11.2026 21:18",
+    "type": "Umbenennen von Provinzen",
+    "description": "Tikefi hat Provinz Schokibrunnen(36/27) in Sweet Plains umbenannt."
+  },
+  {
+    "date": "19.11.2026 14:30",
+    "type": "Provinz Infos",
+    "description": "In Strandbar(35/30) von Seytan 23 können nun Luftschiffe landen."
+  },
+  {
+    "date": "19.11.2026 14:30",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich erhöht und das Staatsgebiet um die Provinz kor41-20(41/20) erweitert."
+  },
+  {
+    "date": "19.11.2026 08:36",
+    "type": "Staatsformen",
+    "description": "In Sandau(33/10) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "19.11.2026 08:29",
+    "type": "Staatsformen",
+    "description": "In Wöplitz(33/9) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "19.11.2026 08:22",
+    "type": "Staatsformen",
+    "description": "In Kamern(33/8) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "19.11.2026 08:16",
+    "type": "Staatsformen",
+    "description": "In kor33-7(33/7) wurde die Regierung ausgesetzt, die Provinz versinkt in Anarchie."
+  },
+  {
+    "date": "18.11.2026 21:56",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Epona(29/12) von Lorban niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "18.11.2026 08:58",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich verringert und das Staatsgebiet um die Provinz kor41-20(41/20) verkleinert."
+  },
+  {
+    "date": "17.11.2026 16:37",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich erhöht und das Staatsgebiet um die Provinz kor41-20(41/20) erweitert."
+  },
+  {
+    "date": "17.11.2026 16:36",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich verringert und das Staatsgebiet um die Provinz kor41-20(41/20) verkleinert."
+  },
+  {
+    "date": "17.11.2026 07:35",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Birkken(13/15) von Guanchenbob niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "16.11.2026 19:10",
+    "type": "Ausbauen von Provinzen",
+    "description": "Acemcmuhl hat die Provinz Kamern(33/8) zur Ortschaft ausgebaut."
+  },
+  {
+    "date": "16.11.2026 09:00",
+    "type": "Feldkämpfe",
+    "description": "Schokibrunnen(36/27) von Tikefi wurde von Grünland zu Savanne abgewertet."
+  },
+  {
+    "date": "16.11.2026 01:01",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Ekevo(16/17) von Wolfgar niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "15.11.2026 20:30",
+    "type": "Provinz Infos",
+    "description": "Julius hat in Metropolis(39/23) ein Badehaus errichtet."
+  },
+  {
+    "date": "15.11.2026 14:33",
+    "type": "Provinz wieder leer",
+    "description": "Nach einem grossen Aufstand in der freien Provinz Sweet Home(27/6) gibt es keine Überlebenden mehr."
+  },
+  {
+    "date": "15.11.2026 14:09",
+    "type": "Provinz Infos",
+    "description": "Michael hat in Solaris(18/11) ein Kernkraftwerk errichtet."
+  },
+  {
+    "date": "15.11.2026 03:37",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich erhöht und das Staatsgebiet um die Provinz kor41-20(41/20) erweitert."
+  },
+  {
+    "date": "15.11.2026 03:33",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich verringert und das Staatsgebiet um die Provinz kor41-20(41/20) verkleinert."
+  },
+  {
+    "date": "15.11.2026 03:33",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich erhöht und das Staatsgebiet um die Provinz kor42-19(42/19) erweitert."
+  },
+  {
+    "date": "15.11.2026 03:33",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Freya hat sich verringert und das Staatsgebiet um die Provinz kor42-19(42/19) verkleinert."
+  },
+  {
+    "date": "15.11.2026 03:32",
+    "type": "Feldkämpfe",
+    "description": "Ein Generalstreik in Karatas(41/19) von Pactman führt zu Produktionsausfällen."
+  },
+  {
+    "date": "14.11.2026 22:31",
+    "type": "Feldkämpfe",
+    "description": "Die anhaltende Trockenheit in Sanctum(10/22) von Myrami führt zu einer Dürre."
+  },
+  {
+    "date": "12.11.2026 13:20",
+    "type": "Feldkämpfe",
+    "description": "Neue Grundwasservorkommen in Kumluköy(41/12) von Pactman  vermutet."
+  },
+  {
+    "date": "12.11.2026 09:46",
+    "type": "Ausbauen von Provinzen",
+    "description": "Pactman hat die Provinz Steinhausener Lager(40/12) zur Stadt ausgebaut."
+  },
+  {
+    "date": "12.11.2026 09:41",
+    "type": "Feldkämpfe",
+    "description": "Ein Generalstreik in Steinhausener Lager(40/12) von Pactman führt zu Produktionsausfällen."
+  },
+  {
+    "date": "12.11.2026 08:28",
+    "type": "Feldkämpfe",
+    "description": "Die anhaltende Trockenheit in Schokibrunnen(36/27) von Tikefi führt zu einer Dürre."
+  },
+  {
+    "date": "12.11.2026 07:54",
+    "type": "Ausbauen von Provinzen",
+    "description": "Tikefi hat die Provinz Fruchtquell(35/25) zur Siedlung ausgebaut."
+  },
+  {
+    "date": "11.11.2026 22:53",
+    "type": "Ausbauen von Provinzen",
+    "description": "Pactman hat die Provinz Pilgerstätte(36/13) zur Stadt ausgebaut."
+  },
+  {
+    "date": "10.11.2026 13:07",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Initium Novum Freyae(39/26) von Freya niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "08.11.2026 21:42",
+    "type": "Feldkämpfe",
+    "description": "Die Brunnen in Ekevo(16/17) von Wolfgar sind erschöpft."
+  },
+  {
+    "date": "08.11.2026 17:06",
+    "type": "Feldkämpfe",
+    "description": "Die anhaltende Trockenheit in Stoneholm(13/17) von Guanchenbob führt zu einer Dürre."
+  },
+  {
+    "date": "06.11.2026 21:07",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Wolfgar hat sich erhöht und das Staatsgebiet um die Provinz kor16-14(16/14) erweitert."
+  },
+  {
+    "date": "05.11.2026 22:26",
+    "type": "Feldkämpfe",
+    "description": "Die anhaltende Trockenheit in Eureka(18/13) von Michael führt zu einer Dürre."
+  },
+  {
+    "date": "05.11.2026 14:06",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Kokolores hat sich erhöht und das Staatsgebiet um die Provinz kor18-24(18/24) erweitert."
+  },
+  {
+    "date": "04.11.2026 10:49",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Dargoamarok hat sich erhöht und das Staatsgebiet um die Provinz kor34-19(34/19) erweitert."
+  },
+  {
+    "date": "04.11.2026 10:49",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Dargoamarok hat sich erhöht und das Staatsgebiet um die Provinz kor35-18(35/18) erweitert."
+  },
+  {
+    "date": "04.11.2026 10:48",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Acemcmuhl hat sich verringert und das Staatsgebiet um die Provinz kor35-18(35/18) verkleinert."
+  },
+  {
+    "date": "04.11.2026 10:48",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Acemcmuhl hat sich verringert und das Staatsgebiet um die Provinz kor34-19(34/19) verkleinert."
+  },
+  {
+    "date": "04.11.2026 07:51",
+    "type": "Feldkämpfe",
+    "description": "Die Brunnen in Port Isafjördur(12/16) von Guanchenbob sind erschöpft."
+  },
+  {
+    "date": "03.11.2026 14:16",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Rebenstein(36/26) von Tikefi niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "03.11.2026 14:10",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Kokolores hat sich erhöht und das Staatsgebiet um die Provinz kor19-25(19/25) erweitert."
+  },
+  {
+    "date": "03.11.2026 14:10",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Kokolores hat sich erhöht und das Staatsgebiet um die Provinz kor20-24(20/24) erweitert."
+  },
+  {
+    "date": "03.11.2026 09:32",
+    "type": "Feldkämpfe",
+    "description": "Ein Generalstreik in Koko-piri(34/29) von Seytan 23 führt zu Produktionsausfällen."
+  },
+  {
+    "date": "02.11.2026 22:10",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Pactman hat sich erhöht und das Staatsgebiet um die Provinz kor38-12(38/12) erweitert."
+  },
+  {
+    "date": "02.11.2026 21:21",
+    "type": "Feldkämpfe",
+    "description": "Ein Generalstreik in Steinhausener Lager(40/12) von Pactman führt zu Produktionsausfällen."
+  },
+  {
+    "date": "02.11.2026 21:04",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Wolfgar hat sich erhöht und das Staatsgebiet um die Provinz kor17-15(17/15) erweitert."
+  },
+  {
+    "date": "02.11.2026 20:10",
+    "type": "Provinz Infos",
+    "description": "In kor33-7(33/7) von Acemcmuhl können nun Luftschiffe landen."
+  },
+  {
+    "date": "02.11.2026 16:32",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Radioactive(31/26) von Grayson niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "02.11.2026 00:06",
+    "type": "Provinz Infos",
+    "description": "Oxtorner hat in Gobi(44/14) ein Badehaus errichtet."
+  },
+  {
+    "date": "01.11.2026 19:09",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Acemcmuhl hat sich erhöht und das Staatsgebiet um die Provinz kor34-19(34/19) erweitert."
+  },
+  {
+    "date": "01.11.2026 19:09",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Acemcmuhl hat sich erhöht und das Staatsgebiet um die Provinz kor35-18(35/18) erweitert."
+  },
+  {
+    "date": "01.11.2026 19:09",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Dargoamarok hat sich verringert und das Staatsgebiet um die Provinz kor34-19(34/19) verkleinert."
+  },
+  {
+    "date": "01.11.2026 19:09",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Dargoamarok hat sich verringert und das Staatsgebiet um die Provinz kor35-18(35/18) verkleinert."
+  },
+  {
+    "date": "01.11.2026 12:49",
+    "type": "Provinz Infos",
+    "description": "Oxtorner hat in Oxtorn(49/15) ein Badehaus errichtet."
+  },
+  {
+    "date": "31.10.2026 19:31",
+    "type": "Ausbauen von Provinzen",
+    "description": "Lorban hat die Provinz Grednea(30/11) zur Stadt ausgebaut."
+  },
+  {
+    "date": "30.10.2026 10:25",
+    "type": "Feldkämpfe",
+    "description": "Zu viel Feuchtigkeit in Thule(41/23) von Julius in letzer Zeit haben zu Überschwemmungen in der Provinz geführt."
+  },
+  {
+    "date": "30.10.2026 08:49",
+    "type": "Feldkämpfe",
+    "description": "Ein Generalstreik in Strandbar(35/30) von Seytan 23 führt zu Produktionsausfällen."
+  },
+  {
+    "date": "28.10.2026 19:36",
+    "type": "Feldkämpfe",
+    "description": "Verstrahlter Regen in Hochkönig(49/14) von Oxtorner niedergegangen und hat den Boden verseucht."
+  },
+  {
+    "date": "28.10.2026 19:22",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Tikefi hat sich erhöht und das Staatsgebiet um die Provinz kor36-28(36/28) erweitert."
+  },
+  {
+    "date": "28.10.2026 19:22",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Seytan 23 hat sich verringert und das Staatsgebiet um die Provinz kor36-28(36/28) verkleinert."
+  },
+  {
+    "date": "28.10.2026 19:21",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Tikefi hat sich erhöht und das Staatsgebiet um die Provinz kor37-27(37/27) erweitert."
+  },
+  {
+    "date": "28.10.2026 14:53",
+    "type": "Feldkämpfe",
+    "description": "Die anhaltende Trockenheit in Schokibrunnen(36/27) von Tikefi führt zu einer Dürre."
+  },
+  {
+    "date": "28.10.2026 13:41",
+    "type": "Kultur",
+    "description": "Der kulturelle Einfluss von Dargoamarok hat sich erhöht und das Staatsgebiet um die Provinz kor35-18(35/18) erweitert."
+  }
+]

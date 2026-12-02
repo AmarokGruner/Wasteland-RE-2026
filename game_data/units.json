@@ -1,0 +1,51 @@
+[
+  {
+    "einheit_id": 1,
+    "build_id": 1,
+    "name": "Rekrut(en)",
+    "kategorie": "Infanterie",
+    "typ": "Infanterie"
+  },
+  {
+    "einheit_id": 2,
+    "build_id": 2,
+    "name": "Handelskarren",
+    "kategorie": "Handelsfahrzeug",
+    "typ": "Handelsfahrzeug"
+  },
+  {
+    "einheit_id": 10,
+    "build_id": 10,
+    "name": "Speerkämpfer",
+    "kategorie": "Infanterie",
+    "typ": "Infanterie"
+  },
+  {
+    "einheit_id": 21,
+    "build_id": 21,
+    "name": "Siedler",
+    "kategorie": "Zivilist",
+    "typ": "Zivilist"
+  },
+  {
+    "einheit_id": 34,
+    "build_id": 34,
+    "name": "Handelskarren",
+    "kategorie": "Handelsfahrzeug",
+    "typ": "Handelsfahrzeug"
+  },
+  {
+    "einheit_id": 120,
+    "build_id": 120,
+    "name": "Handelskarren",
+    "kategorie": "Handelsfahrzeug",
+    "typ": "Handelsfahrzeug"
+  },
+  {
+    "einheit_id": 133,
+    "build_id": 133,
+    "name": "Pionier",
+    "kategorie": "Infanterie",
+    "typ": "Infanterie"
+  }
+]

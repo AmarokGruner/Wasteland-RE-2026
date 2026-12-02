@@ -8,9 +8,14 @@
 <meta http-equiv='cache-control' content='no-cache'>
 <meta http-equiv='pragma' content='no-cache'>
 <meta http-equiv='content-language' content='de'>
+<script type="text/javascript">
+    function openform(URI1,F1) {
+      F1 = window.open(URI1,F1);
+    }
+</script>
 <TITLE>Verbrannte Zone 3 - Body</TITLE>
 </HEAD>
-<BODY lang='' class='  '><script type="text/javascript">
+<BODY lang='' class='  ' onLoad="openform('top.php','upper')"><script type="text/javascript">
 <!--
 function openInfoBox(URL) {
     F1 = window.open(URL+'&popup=1', "infobox", "width=800,height=600,left=150,top=50,dependent=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,status=no,toolbar=no");

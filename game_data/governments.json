@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Stamm",
+    "tech_kosten": 0,
+    "sitz_groesse": 0,
+    "max_provinzen": 2
+  },
+  {
+    "id": 2,
+    "name": "Anarchie",
+    "tech_kosten": 0,
+    "sitz_groesse": 0,
+    "max_provinzen": 0
+  }
+]
