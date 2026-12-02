@@ -8,14 +8,9 @@
 <meta http-equiv='cache-control' content='no-cache'>
 <meta http-equiv='pragma' content='no-cache'>
 <meta http-equiv='content-language' content='de'>
-<script type="text/javascript">
-    function openform(URI1,F1) {
-      F1 = window.open(URI1,F1);
-    }
-</script>
 <TITLE>Verbrannte Zone 3 - Body</TITLE>
 </HEAD>
-<BODY lang='' class='  ' onLoad="openform('top.php','upper')"><script type="text/javascript">
+<BODY lang='' class='  '><script type="text/javascript">
 <!--
 function openInfoBox(URL) {
     F1 = window.open(URL+'&popup=1', "infobox", "width=800,height=600,left=150,top=50,dependent=yes,location=no,menubar=no,resizable=yes,scrollbars=yes,status=no,toolbar=no");
@@ -249,4 +244,4 @@ function autoPosition(objname) {
 init();
 //-->
 </script>
-<table cellspacing='1' cellpadding='0' width='100%'><tr><td><div class='title'>Direkthilfe</div><div class='titlesmall'>FAQ:</div><br><div class='text'>In den FAQ werden die häufigsten Fragen die im Spiel regelmässig auftauchen niedergeschrieben. Es ensteht also eine Art Archiv für die wichtigsten Fragen. Es kann sicher nicht schaden sich diese Fragen mal durchzugehen.</div><br><br><div class='titlesmall'>Hilfelinks:</div><div class='textcenter'><a href='help.php'>Hilfe</a> | <a href='faq.php'>FAQ</a> | <a href='first.php'>erste Schritte</a> | <a href='rohstoffelist.php'>Rohstoff-Info</a> | <a href='gebaeudelist.php'>Gebäude-Info</a> | <a href='vorkommenlist.php'>Vorkommen-Info</a> | <a href='terrainlist.php'>Terrain-Info</a> | <a href='lebewesenlist.php'>Lebewesen-Info</a> | <a href='artikellist.php'>Artikel-Info</a> | <a href='einheitenlist.php'>Einheiten-Info</a> | <a href='regierungenlist.php'>Regierungsformen</a></div></td></tr></table></div></body></html></BODY></HTML>
+<table cellspacing='1' cellpadding='0' width='100%'><tr><td><div class='title'>Direkthilfe</div><div class='text'>Leider ist für diese Seite keine Direkthilfe verfügbar.</div><br><br><div class='titlesmall'>Hilfelinks:</div><div class='textcenter'><a href='help.php'>Hilfe</a> | <a href='faq.php'>FAQ</a> | <a href='first.php'>erste Schritte</a> | <a href='rohstoffelist.php'>Rohstoff-Info</a> | <a href='gebaeudelist.php'>Gebäude-Info</a> | <a href='vorkommenlist.php'>Vorkommen-Info</a> | <a href='terrainlist.php'>Terrain-Info</a> | <a href='lebewesenlist.php'>Lebewesen-Info</a> | <a href='artikellist.php'>Artikel-Info</a> | <a href='einheitenlist.php'>Einheiten-Info</a> | <a href='regierungenlist.php'>Regierungsformen</a></div></td></tr></table></div></body></html></BODY></HTML>
