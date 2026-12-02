@@ -1,1 +1,1994 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Handelskarren",
+    "properties": {
+      "Typ": "Transport",
+      "Produktionswert": "4800",
+      "Platzverbrauch Landtransport": "50",
+      "Platzverbrauch Wassertransport": "50",
+      "Platzverbrauch Lufttransport": "50"
+    },
+    "description": "FÃ¼r den Handel sind die Handelskarren das wichtigste Element.\r\nMit einem Handelskarren kann man bis zu 100 Einheiten jedes beliebigen Rohstoffes transportieren."
+  },
+  {
+    "id": 10,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 100,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 101,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 102,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 103,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 104,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 105,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 106,
+    "name": "Seile",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "1500",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Seile werden fÃ¼r Gruben benÃ¶tigt, in denen Rohstoffe abgebaut werden. AuÃerdem verwenden Hafenanlagen diese fÃ¼r ihre Fischereien."
+  },
+  {
+    "id": 107,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 108,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 109,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 11,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 110,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 111,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 112,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 113,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 114,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 115,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 116,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 117,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 118,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 119,
+    "name": "Flachs",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "560",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 12,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 120,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 121,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 122,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 123,
+    "name": "Gummi",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "650",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "2.3"
+    },
+    "description": ""
+  },
+  {
+    "id": 124,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 125,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 126,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 127,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 128,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 129,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 13,
+    "name": "Kartoffeln",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "62",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Kartoffeln sind ein beliebtes Grundnahrungsmittel, da man aus ihnen die verschiedensten Kreationen herstellen bzw. kochen kann. Eine besondere Kreation ist zweifelsohne der aus ihnen gebrannte Wodka."
+  },
+  {
+    "id": 130,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 131,
+    "name": "Orangen",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "62",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 132,
+    "name": "Honig",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "100",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 133,
+    "name": "Wachs",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "50",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 134,
+    "name": "Kerzen",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "350",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "5.7"
+    },
+    "description": ""
+  },
+  {
+    "id": 135,
+    "name": "Fell",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "305",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "4.9"
+    },
+    "description": ""
+  },
+  {
+    "id": 136,
+    "name": "Wollspinnen",
+    "properties": {
+      "Typ": "Tier",
+      "Produktionswert": "2750",
+      "Platzverbrauch Landtransport": "15",
+      "Platzverbrauch Wassertransport": "15",
+      "Platzverbrauch Lufttransport": "15",
+      "Fleisch bei Schlachtung": "0"
+    },
+    "description": ""
+  },
+  {
+    "id": 137,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 138,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 139,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 14,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 140,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 141,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 142,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 143,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 144,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 145,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 146,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 147,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 148,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 149,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 15,
+    "name": "Beeren",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "90",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Beeren sind sehr schmackhaft und liefern Nahrung fÃ¼r die BevÃ¶lkerung. Aufgrund der niedrigen ErtrÃ¤ge, sind sie meist stark begehrt. Man kann auch sehr leckern Beerensaft daraus herstellen."
+  },
+  {
+    "id": 150,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 151,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 152,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 153,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 154,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 155,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 156,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 157,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 158,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 159,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 16,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 160,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 161,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 162,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 163,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 164,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 165,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 166,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 167,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 168,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 169,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 17,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 170,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 171,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 172,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 173,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 174,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 175,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 176,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 177,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 178,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 179,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 18,
+    "name": "Getreide",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "30",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Getreide ist eine Nutzpflanze, die entweder als Futter in den Viehzuchten, als Zutat zum Bierbrauen verwendet oder zu Mehl gemahlen wird."
+  },
+  {
+    "id": 180,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 181,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 182,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 183,
+    "name": "Holzspeer",
+    "properties": {
+      "Typ": "Waffentyp",
+      "Produktionswert": "1600",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Ein Primitiver Speer aus Holz, welche in den richtigen HÃ¤nden sehr effektiv sein kann. Er ist gleichermaÃen geeignet zur Verteidigung und Jagd wilder Tiere."
+  },
+  {
+    "id": 184,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 185,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 186,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 187,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 188,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 189,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 19,
+    "name": "Datteln",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "80",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Ein exotisches und von regelmÃ¤Ãiger Nachfrage betroffenes Nahrungsmittel, welches sich langsam wieder in der Verbrannten Zone angesiedelt hat."
+  },
+  {
+    "id": 190,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 191,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 192,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 193,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 194,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 195,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 196,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 197,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 198,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 199,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 2,
+    "name": "Wasser",
+    "properties": {
+      "Typ": "GetrÃ¤nk",
+      "Produktionswert": "21",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Wasser ist das HauptgetrÃ¤nk des Volkes, wird fÃ¼r diverse Zuchten und Industriezweige genutzt.\r\nAuÃerdem kann man mit Wasser Provinzen aufwerten bzw. vor dem Abwerten bewahren.\r\n\r\nTrotz seines gerin"
+  },
+  {
+    "id": 20,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 200,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 201,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 202,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 203,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 204,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 205,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 206,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 207,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 208,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 209,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 21,
+    "name": "Reis",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "40",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Reis ist ein bekÃ¶mmliches Nahrungsmittel, welches gut zu allen mÃ¶glichen anderen Nahrungsmitteln passt. AuÃerdem kann man daraus einen leckeren Sake destillieren."
+  },
+  {
+    "id": 210,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 211,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 212,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 213,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 214,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 215,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 216,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 217,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 218,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 219,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 22,
+    "name": "Ãpfel",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "70",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Ãpfel sind eine gute ErgÃ¤nzung zu anderen Nahrungsmitteln. Die Biologen sind sehr stolz auf ihre neuen ApfelbÃ¤ume, die sich den herrschenden VerhÃ¤ltnissen gut angepasst haben. Vielleicht auf Grund"
+  },
+  {
+    "id": 220,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 221,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 222,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 223,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 224,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 225,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 226,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 227,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 228,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 229,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 23,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 230,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 231,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 232,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 233,
+    "name": "Stroh",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "75",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 234,
+    "name": "Schilf",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "88",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 235,
+    "name": "Tee",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "100",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "15"
+    },
+    "description": ""
+  },
+  {
+    "id": 236,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 237,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 238,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 239,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 24,
+    "name": "Mais",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "45",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Mais ist ein weiteres Nahrungsmittel, welches man spÃ¤ter anbauen kann. Schnell werden da Erinnerungen wach an goldgelbe Maiskolben mit Butter oder frisches Popcorn. Ein Hit auf jedem Kindergeburtstag"
+  },
+  {
+    "id": 240,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 241,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 242,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 243,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 244,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 245,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 246,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 247,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 248,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 249,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 25,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 250,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 251,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 252,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 253,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 254,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 255,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 256,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 257,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 258,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 259,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 26,
+    "name": "ZuckerrÃ¼ben",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "100",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "ZuckerrÃ¼ben dienen der Gewinnung von Zucker, damit man seinen Kaffee sÃ¼Ãen oder aber in der Konditorei Kuchen backen kann."
+  },
+  {
+    "id": 260,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 261,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 262,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 263,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 264,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 265,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 266,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 267,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 268,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 269,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 27,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 270,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 271,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 272,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 273,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 274,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 275,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 276,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 277,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 278,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 279,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 28,
+    "name": "Weintrauben",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "60",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Die besonders intensiv schmeckenden Weintrauben der Verbrannten Zone eignen sich einigermaÃen zum essen, und um so mehr fÃ¼r herrlich aromatische Weine. An einem lauen Sommerabend in gemÃ¼tlicher Run"
+  },
+  {
+    "id": 280,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 281,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 282,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 283,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 284,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 285,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 286,
+    "name": "Rattanfasern",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "210",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": ""
+  },
+  {
+    "id": 29,
+    "name": "Tabak",
+    "properties": {
+      "Typ": "Genussgut",
+      "Produktionswert": "580",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "4.31"
+    },
+    "description": "Inzwischen haben sich die Pflanzen den Bedingungen angepasst und gedeihen prÃ¤chtig. Das abendliche genÃ¼ssliche Pfeifenrauchen ist nahezu schon Tradition."
+  },
+  {
+    "id": 3,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 30,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 31,
+    "name": "KrÃ¤uter",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "125",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "12"
+    },
+    "description": "KrÃ¤uter werden in mÃ¼hevoller Arbeit gezogen, damit sie dem Essen etwas mehr Geschmack und WÃ¼rze verleihen. Jedes Volk kauft sie gerne als Verbrauchsgut ein."
+  },
+  {
+    "id": 32,
+    "name": "Hanf",
+    "properties": {
+      "Typ": "Genussgut",
+      "Produktionswert": "440",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "5.68"
+    },
+    "description": "Hanf wird zum einen genutzt, um Seile zu produzieren. Zum anderen ist Hanf auch als Genussgut bei der BevÃ¶lkerung sehr gefragt."
+  },
+  {
+    "id": 33,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 34,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 35,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 36,
+    "name": "Wolle",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "230",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Wolle kann man durch Schaffarmen oder -zuchten erhalten. Sie wird genutzt um Stoffe herzustellen. Die Wolle der Verbrannten Zone ist von einer leicht gelben FÃ¤rbung und erweist sich als sehr robust. "
+  },
+  {
+    "id": 37,
+    "name": "HÃ¤ute",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "200",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "HÃ¤ute gewinnt man durch das jagen von Wildtieren und das Schlachten von Nutztieren. Sie ergeben ein gutes Leder, welches je nach Bearbeitung der HÃ¤ute fÃ¼r Waffen oder BÃ¼cher genutzt wird."
+  },
+  {
+    "id": 38,
+    "name": "Fleisch",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "100",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Fleisch erhÃ¤lt man durch das Shlachten sÃ¤mtlicher zÃ¼chtbarer Tiere oder aber durch Mutantenangriffe. Fleisch ist fÃ¼r die BevÃ¶lkerung sehr wichtig, da sie dadurch mit wichtigen Vitaminen, Eisen un"
+  },
+  {
+    "id": 39,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 4,
+    "name": "Stein",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "290",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Steine sind lange Zeit ein wichtiger Baustoff. Sie werden von Steinmetzen geschlagen oder in SteinbrÃ¼chen abgebaut. Die Form der Steine kann dadurch sehr unterschiedlich sein. Daher mÃ¼ssen sie oft v"
+  },
+  {
+    "id": 40,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 41,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 42,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 43,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 44,
+    "name": "Stoffe",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "480",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "4.16"
+    },
+    "description": "Stoffe werden aus Schafswolle gewonnen. Sie dienen zur Herstellung von MÃ¶beln und Kissen oder zum Bauen von Zelten. Stoffe sind jedoch auch bei der BevÃ¶lkerung als Verbrauchsgut gefragt, schlieÃlic"
+  },
+  {
+    "id": 45,
+    "name": "Leder",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "550",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "3.63"
+    },
+    "description": "Leder wird aus den HÃ¤uten gewonnen und dient zur Herstellung von Waffen und BÃ¼chern. Aber auch die BevÃ¶lkerung nutzt Leder als Verbauchsgut."
+  },
+  {
+    "id": 46,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 47,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 48,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 49,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 5,
+    "name": "Eisen",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "940",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Eisen ist neben seiner Bedeutung als Industriegut auch ein wichtiger Baustoff. Es kann in Form gegossener oder geschmiedeter Teile vorliegen, aber auch als Barren oder Rohling.\r\nGewonnen wird Eisen au"
+  },
+  {
+    "id": 50,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 51,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 52,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 53,
+    "name": "Notrationen",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "125",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Notrationen sind fertig abgepackte kleine Lebensmittelrationen, die zu Beginn noch im Bunker zu finden sind. So hat die BevÃ¶lkerung noch ausreichend Nahrung, bevor die Ernten auf den Feldern beginnen"
+  },
+  {
+    "id": 54,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 55,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 56,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 57,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 58,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 59,
+    "name": "Kies",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "290",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Kies ist ein recht wichtiger Baustoff, der in allen Bereichen des Provinzausbaus benÃ¶tigt wird. Als Vorkommen muss man nach ihm suchen, jedoch sind die Chancen auf Erfolg recht gut, besonders auf den"
+  },
+  {
+    "id": 6,
+    "name": "HandelsgÃ¼ter",
+    "properties": {
+      "Typ": "Verbrauchsgut",
+      "Produktionswert": "300",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Verbrauch 1000 Leute pro Tag": "3.33"
+    },
+    "description": "Wenn das Volk nach VerbrauchsgÃ¼tern schreit, kann man ihnen HandelsgÃ¼ter verkaufen. Diese gibt es allerdings nur in begrenzter Anzahl in einem Bunker."
+  },
+  {
+    "id": 60,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 61,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 62,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 63,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 64,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 65,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 66,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 67,
+    "name": "Bauholz",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "140",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Bauholz ist ein sehr vielseitiger Rohstoff, da es nicht nur als Baustoff, sondern auch als Grundlage fÃ¼r viele weitere Rohstoffproduktionen Verwendung findet.\r\nDie BÃ¤ume der Verbrannten Zone sind du"
+  },
+  {
+    "id": 68,
+    "name": "Edelholz",
+    "properties": {
+      "Typ": "Industriegut",
+      "Produktionswert": "170",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Die EdelhÃ¶lzer der Verbrannten Zone sind nachgezÃ¼chtete BÃ¤ume alter EdelhÃ¶lzer. Durch Genmanipulation wurde ihr Wachstum beschleunigt, damit man nicht mehr in die Gefahr aussterbender Arten gerÃ¤t"
+  },
+  {
+    "id": 69,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 7,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 70,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 71,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 72,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 73,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 74,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 75,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 76,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 77,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 78,
+    "name": "Nuggrets",
+    "properties": {
+      "Typ": "Tier",
+      "Produktionswert": "250",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1",
+      "Fleisch bei Schlachtung": "0"
+    },
+    "description": "Nuggrets sind kleine Nagetiere, die im Wald leben und sich von NÃ¼ssen und Beeren ernÃ¤hren. Sie werden von Fallenstellern gejagt, da sie fÃ¼r die Zucht benÃ¶tigt werden. Sobald sie das Kindesalter ve"
+  },
+  {
+    "id": 79,
+    "name": "Werkzeug",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "2400",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Werzeug sind ein wichtiger Bestandteil fortschrittlicher Handwerkskunst und werden ebenfalls oft bei Bau neuer GebÃ¤ude genutzt. Sie werden anfÃ¤nglich in der Werkzeugwerkstatt aus Bauholz und Leder h"
+  },
+  {
+    "id": 8,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 80,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 81,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 82,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 83,
+    "name": "Kupfer",
+    "properties": {
+      "Typ": "Baurohstoff",
+      "Produktionswert": "1200",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Kupfer wird aus Kufererz geschmolzen und ist ein Baustoff, der fÃ¼r nahezu alle GebÃ¤ude und Fabriken mit hÃ¶herem Techlevel benÃ¶tigt wird."
+  },
+  {
+    "id": 84,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 85,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 86,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 87,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 88,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 89,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 9,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 90,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 91,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 92,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 93,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 94,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 95,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 96,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 97,
+    "name": "Fisch",
+    "properties": {
+      "Typ": "Nahrung",
+      "Produktionswert": "140",
+      "Platzverbrauch Landtransport": "1",
+      "Platzverbrauch Wassertransport": "1",
+      "Platzverbrauch Lufttransport": "1"
+    },
+    "description": "Fisch ist ein sehr gesundes Nahrungsmittel, das aus kleinen, im Wasser lebenden Tieren gewonnen wird. Vor der Katastrophe gab es viele, deren Hobby es war, den ganzen Tag lang mit der Angel im Wasser "
+  },
+  {
+    "id": 98,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  },
+  {
+    "id": 99,
+    "name": "unbekannt",
+    "properties": {},
+    "description": ""
+  }
+]
