@@ -249,37 +249,4 @@ function autoPosition(objname) {
 init();
 //-->
 </script>
-<table cellspacing='1' cellpadding='0' width='100%'><tr><td><div class='title'>Direkthilfe</div><div class='titlesmall'>Kartenlegende:</div><br><div class='text'>Die Symbole auf der Karte haben folgende Bedeutung:<br />
-<br />
-Mauern:<br />
-(P) = Palisade<br />
-(S) = Steinmauer<br />
-(F) = Befestigungsmauer<br />
-<br />
-Armee = Militärische Bodeneinheit:<br />
-(H) = Händler / Zivile Boden Route<br />
-(S) = Schiff<br />
-(F) = Flugeinheit<br />
-(U) = Unterseeboot<br />
-<br />
-Farben = wie in Diplo<br />
-<br />
-(B) = Bunkerprovinz<br />
-(R) = Ruine (in dieser verlassenen Provinz stehen Gebäude)<br />
-(1) = Provinz ohne Camp<br />
-(2) = Provinz mit Camp<br />
-(3) = Provinz mit Camp<br />
-usw.<br />
-<br />
-(FH) = Provinz besitzt Flughafen<br />
-(H1) = Provinz besitzt Hafen für Boote<br />
-(H2) = Provinz besitzt Grosshafen für Schiffe<br />
-(FH) = Provinz besitzt Flughafen<br />
-(K) gelb = Provinz besitzt Kontor<br />
-(R) grün = Provinz besitzt Regierungssitz und ist dadurch Hauptstadt<br />
-<br />
-gekreuzte Schwerter(unten Rechts) = die Provinz wird gerade belagert(Landweg)<br />
-gekreuztes Schwert mit Pistole(unten Links) = die Provinz wird gerade belagert(Seeweg)<br />
-gekreuzte kleine Schwerter(oben Mitte) = Hier läuft ein Feldkampf<br />
-<br />
-Armeen werden als Phalanx Kämpfer(Einheit mit Schild und Speer) auf der Karte dargestellt. Eine weiße Einheit bedeutet, dass sich mindestens eine eigene Armee auf dem Provinzfeld befindet. Rot sind alle Spieler, die in der Diplomatie auf Feind gestellt sind. Orange die unerwünschten, Gelb die neutralen oder nicht in der Diplomatieliste aufgeführten, Grün sind die auf Freund gestellten und Blau sind die verbündeten Spieler.</div><br><br><div class='titlesmall'>Hilfelinks:</div><div class='textcenter'><a href='help.php'>Hilfe</a> | <a href='faq.php'>FAQ</a> | <a href='first.php'>erste Schritte</a> | <a href='rohstoffelist.php'>Rohstoff-Info</a> | <a href='gebaeudelist.php'>Gebäude-Info</a> | <a href='vorkommenlist.php'>Vorkommen-Info</a> | <a href='terrainlist.php'>Terrain-Info</a> | <a href='lebewesenlist.php'>Lebewesen-Info</a> | <a href='artikellist.php'>Artikel-Info</a> | <a href='einheitenlist.php'>Einheiten-Info</a> | <a href='regierungenlist.php'>Regierungsformen</a></div></td></tr></table></div></body></html></BODY></HTML>
+<table cellspacing='1' cellpadding='0' width='100%'><tr><td><div class='title'>Direkthilfe</div><div class='text'>Leider ist für diese Seite keine Direkthilfe verfügbar.</div><br><br><div class='titlesmall'>Hilfelinks:</div><div class='textcenter'><a href='help.php'>Hilfe</a> | <a href='faq.php'>FAQ</a> | <a href='first.php'>erste Schritte</a> | <a href='rohstoffelist.php'>Rohstoff-Info</a> | <a href='gebaeudelist.php'>Gebäude-Info</a> | <a href='vorkommenlist.php'>Vorkommen-Info</a> | <a href='terrainlist.php'>Terrain-Info</a> | <a href='lebewesenlist.php'>Lebewesen-Info</a> | <a href='artikellist.php'>Artikel-Info</a> | <a href='einheitenlist.php'>Einheiten-Info</a> | <a href='regierungenlist.php'>Regierungsformen</a></div></td></tr></table></div></body></html></BODY></HTML>

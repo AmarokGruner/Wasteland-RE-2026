@@ -1,0 +1,372 @@
+{
+  "total_questions": 71,
+  "categories": [
+    "1 Grundfragen",
+    "2 HauptmenÃ¼ und allgemeine Fragen",
+    "3 Provinzmanagent",
+    "4 Handel und MÃ¤rkte",
+    "5 Krieg und MilitÃ¤r",
+    "6 Expansion",
+    "7 GebÃ¤ude mit besonderen Auswirkungen",
+    "8 Tierwelt",
+    "9 Member, Nonmeber, bezahlen, werben",
+    "10 Spielclubs"
+  ],
+  "questions": [
+    {
+      "id": "1.1",
+      "question": "Wie wÃ¤hle ich meinen Startort?",
+      "answer": "top---"
+    },
+    {
+      "id": "1.2",
+      "question": "Was muss ich nach dem Start beachten?",
+      "answer": "topZunÃ¤chst: \r\nVZ ist ein Echtzeitspiel. Das bedeutet, dass in deiner Provinz die Zeit genauso verlÃ¤uft wie in der RealitÃ¤t.\r\nIn FAQ 1.6 wird das sog. Spulen erlÃ¤utert, also das Verstreichenlassen von 24 Stunden in deiner Provinz, womit diese\r\naktualisiert wird und in dieser Zeit wieder Waren produziert wurden und Ereignisse stattfanden. \r\nZu Beginn startest du mit ein paar Tagen Zeitguthaben in deiner Provinz. Sobald dieses durch das Spulen\r\naufgebraucht ist, heiÃt es warten und vorausplanen. Denn erst wenn in der RealitÃ¤t 24h verstrichen sind, sind\r\nauf deinem Zeitkonto auch wieder 24h zum Spulen verfÃ¼gbar. \r\nSelbstverstÃ¤ndlich kann eine Provinz aber auch frÃ¼her bereits wieder gespult/aktualisiert werden, wie in 1.6 erklÃ¤rt.\r\nDie in 24h produzierten Waren werden dementsprechend"
+    },
+    {
+      "id": "1.3",
+      "question": "Wie navigiere ich durch das Provinz-Menu?",
+      "answer": "topKlicke dazu zunÃ¤chst im MenÃ¼fenster links im Bild auf \"Provinzliste\".\r\nHier wird dir deine erste Provinz angezeigt, die sich in deinem Besitz befindet.\r\nWenn du diese anklickst, werden dir die folgenden MenÃ¼punkte deiner Provinz in der angezeigt:\r\n- Provinzdaten\r\n- Zivil\r\n- GebÃ¤ude\r\n- Arbeit\r\n- Handel\r\n- MilitÃ¤r\r\n- Provinzansicht\r\nAusgewÃ¤hlt wird nach dem anklicken der Provinz automatisch die Provinzansicht,\r\ndeshalb erscheint auch zeitgleich die Ansicht deiner Provinz im groÃen Spielfenster.\r\n\r\nMit einem Klick auf \"Provinzdaten\" findest du die Provinzinfo, Aktuelles, Vorschau, \r\nProvinzlager sowie die GebÃ¤udeliste.\r\nDie Provinzinfo und die Vorschau sind besonders wichtig, dazu spÃ¤ter.\r\n\r\nUnter \"Zivil\" erscheinen dir folgende Punkte:\r\n- Einstellungen (Hier kannst du fÃ¼r diese "
+    },
+    {
+      "id": "1.4",
+      "question": "Wie baue ich einen Weg?",
+      "answer": "topDies kann Ã¼ber die MenÃ¼fÃ¼hrung automatisch geschehen, unter\r\nArbeit -&gt; Wegsystem.\r\nDort kannst du festlegen, welche Wege gebaut werden sollen.\r\nAllerdings werden bei dieser Variante all deine Arbeitspunkte verbraucht.\r\nAlternativ kann man auch Ã¼ber die Provinzansicht seine Provinz\r\nim Spielfenster ansehen, um dort auf ein freies Wegfeld zu klicken.\r\nDann erscheint dir links in der MenÃ¼leiste der Punkt \"Bauen\".\r\nDurch einen Klick darauf kannst du dieses einzelne angeklickte Feld\r\nnun mit einem Weg bestÃ¼cken.\r\nWichtig ist, dass Wege nicht frei irgendwo gebaut werden kÃ¶nnen, sondern\r\nnur an eine bestehende Kreuzung, also bestehendes Wegsystem\r\nangeschlossen werden kÃ¶nnen."
+    },
+    {
+      "id": "1.5",
+      "question": "Wie baue ich ein GebÃ¤ude?",
+      "answer": "topHierzu Ã¶ffnest du einfach deine Provinzansicht.\r\nDabei muss beachtet werden, dass GebÃ¤ude nur auf Feldern errichtet werden kÃ¶nnen,\r\ndie an das Wegesystem angeschlossen sind.\r\nIst ein Land- oder Stadtfeld also an einem Feldweg gelegen,\r\nklickst du dieses Feld einfach an und anschlieÃend links im MenÃ¼fenster auf \"Bauen\".\r\nDaraufhin Ã¶ffnet sich im Spielfenster eine Liste mit allen GebÃ¤uden, die du jetzt dort\r\nerrichten kannst. Hier kannst du ein GebÃ¤ude deiner Wahl nun bauen."
+    },
+    {
+      "id": "1.6",
+      "question": "Wie aktualisiere ich meine Provinz und lasse die Zeit voranschreiten?",
+      "answer": "topAn dieser Stelle kommen wir wieder auf die \"Provinzvorschau\" zurÃ¼ck, von der im Punkt 1.3 die Rede war.\r\nÃber die MenÃ¼fÃ¼hrung\r\nProvinzdaten -&gt; Vorschau\r\ngelangst du in die Vorschau deiner Provinz.\r\nGanz oben wird dir auf dieser Seite dein Zeitguthaben angezeigt.\r\nMit einem Klick auf den Button \"NÃ¤chster Tag\" lÃ¤sst du fÃ¼r deine BÃ¼rger und die Provinz\r\n24 Stunden verstreichen. \r\nWas in diesen 24h passiert, wie sich Moral und Gesundheit entwickeln,\r\nwie viele BÃ¼rger geboren werden, zu Arbeitern heranwachsen, wie viel Waren produziert werden,\r\ndas alles zeigt dir diese Vorschau an. Auf dem Arbeiten und Kalkulieren mit dieser Vorschau\r\nmuss das Hauptaugenmerk liegen."
+    },
+    {
+      "id": "1.7",
+      "question": "Wie komme ich an Stadtfelder?",
+      "answer": "topMehr Stadtfelder erlangt eine Provinz durch den Ausbau, der sie vergrÃ¶Ãert.\r\nUm eine Provinz auszubauen, mÃ¼ssen bestimmte Waren herangeschafft werden.\r\nDiese werden dir angezeigt unter \r\nArbeit -&gt; Spezielle Bauten"
+    },
+    {
+      "id": "2.1",
+      "question": "Gibt es eine MÃ¶glichkeit noch einmal von vorne mit dem Spiel anzufangen?",
+      "answer": "topSolltest du dich einmal Ã¼bernommen oder in der Anfangsphase grundlegende Fehler begangen haben, gibt es die MÃ¶glichkeit deinen Account zu resetten. Die Option dazu befindet sich im HauptmenÃ¼ oder im Design-Rahmen (meist unten links) unter \"Optionen\" - \"Welt resetten\".\r\nNach der Zustimmung und AusfÃ¼hrung des Resets wird der ursprÃ¼ngliche Zustand deines Accounts wieder hergestellt. Dadurch verlierst du deinen gesamten Besitz, deine Provinzen und dein Techlevel. Allerdings ist der Reset nur einmal innerhalb 24 Stunden mÃ¶glich."
+    },
+    {
+      "id": "2.2",
+      "question": "Was haben die Symbole auf der Karte fÃ¼r eine Bedeutung?",
+      "answer": "topMauern:\r\n(P) = Palisade\r\n(S) = Steinmauer\r\n(F) = Befestigungsmauer\r\n\r\nArmee = MilitÃ¤rische Bodeneinheit:\r\n(H) = HÃ¤ndler / Zivile Boden Route\r\n(S) = Schiff\r\n(F) = Flugeinheit\r\n(U) = Unterseeboot\r\n\r\nFarben = wie in Diplo\r\n\r\n(B) = Bunkerprovinz\r\n(R) = Ruine (in dieser verlassenen Provinz stehen GebÃ¤ude)\r\n(1) = Provinz ohne Camp\r\n(2) = Provinz mit Camp\r\n(3) = Provinz mit Siedlung\r\nusw.\r\n\r\n(FH) = Provinz besitzt Flughafen\r\n(H1) = Provinz besitzt Hafen fÃ¼r Boote\r\n(H2) = Provinz besitzt Grosshafen fÃ¼r Schiffe\r\n(FH) = Provinz besitzt Flughafen\r\n(K) gelb = Provinz besitzt Kontor\r\n(R) grÃ¼n = Provinz besitzt Regierungssitz und ist dadurch Hauptstadt\r\n\r\ngekreuzte Schwerter(unten Rechts) = die Provinz wird gerade belagert(Landweg)\r\ngekreuztes Schwert mit Pistole(unten Links) = die Provinz wird"
+    },
+    {
+      "id": "2.3",
+      "question": "Was hat es mit dem Techlevel auf sich?",
+      "answer": "topDer Techlevel gibt den Stand deiner Technologie und somit die Vielfalt der GebÃ¤ude wieder, welche du bauen kannst.\r\nUnter dem Punkt \"Hilfe\" / \"Spielhilfe\" - \"GebÃ¤ude-Info\" kannst du dir ansehen, welche GebÃ¤ude mit deinem jetzigen Wert mÃ¶glich sind und welche in naher Zukunft gebaut werden kÃ¶nnen.\r\nDein Bunker selbst besitzt eine Techproduktion von 2 und um diese zu erweitern, sind GebÃ¤ude (z.B. Feuerstelle) nÃ¶tig, die dir zusÃ¤tzliche Punkte bieten.\r\nBeispiel: \r\nDu besitzt 1 Bunker und 2 Feuerstellen, wodurch du 4 Techpunkte pro 24 Stunden bekommst."
+    },
+    {
+      "id": "2.4",
+      "question": "Was hat es mit dem Gamelog auf sich?",
+      "answer": "topDas Gamelog zeigt die letzten wichtigen Ereignisse der Karte an. Dies kÃ¶nnen spielerspezifische EintrÃ¤ge sein, wie Ausbau oder Befestigung einer Provinz, politische Nachrichten wie Revolutionen oder Angriffsmeldungen, aber es kÃ¶nnen auch Systemnachrichten sein, wie z.B. \"Niederlassung durch LÃ¶schregel entfernt\". Man kann mittels des MenÃ¼punkts \"Spielerdaten\" - \"Spieleinstellungen\" auswÃ¤hlen, welche Meldungen man sehen will und wie viele davon angezeigt werden sollen. Member besitzen hier eine Suchfunktion, welche es ihnen ermÃ¶glicht direkt nach EintrÃ¤gen von Spielern und Ereignissen nach Worten zu suchen."
+    },
+    {
+      "id": "2.5",
+      "question": "Warum gibt es so viele Konten und wofÃ¼r sind die?",
+      "answer": "topEs gibt vier Konten, namentlich:\r\n- Provinzkonto\r\n- Volkskonto\r\n- Handelskonto\r\n- Staatskonto\r\n\r\ndie im Folgenden genauer erklÃ¤rt werden.\r\n\r\nProvinzkonto: \r\nDies ist das Konto in dem sich das Geld dieser Provinz befindet. Hiermit kannst du GebÃ¤ude bauen aber auch Lohn und Sold bezahlen.\r\nAlle Ausgaben von dem Konto einer Provinz werden dem Volk dieser Provinz wieder als VermÃ¶gen zugefÃ¼hrt.\r\nDer Provinzkontostand einer Provinz wird dir immer links im Bild unter \"Geld:\" angezeigt, wenn du eine deiner Provinzen Ã¼ber die Provinzliste ausgewÃ¤hlt hast.\r\n\r\n\r\nVolkskonto: \r\nDieses Konto gibt das VermÃ¶gen deines Volkes an. Jede Provinz hat ein eigenes Volkskonto. Alle Ausgaben die in dieser Provinz getÃ¤tigt werden gehen auf das Volkskonto. Dies sind zum Bsp. Kosten fÃ¼r GebÃ¤ude, Lohn, So"
+    },
+    {
+      "id": "2.6",
+      "question": "FÃ¼r was steht Diplomatie?",
+      "answer": "topHier kann man festlegen, in welcher Gesinnung man zum gewÃ¼nschten Partner steht. Als erstes muss man den Spieler mittels des Eingabefeldes in die Liste holen. Bis jetzt sind Freund/VerbÃ¼ndet bzw. Krieg/UnerwÃ¼nscht synonym, der Spieler steht also auf Neutral.\r\nWenn ihr jemanden als Freund/VerbÃ¼ndeten deklariert, kann er bei euch die unter Verkauf \"nur fÃ¼r Freunde\" eingerichteten Waren kaufen (siehe Punkt 3.9). Steht er aber bei euch auf Krieg oder UnerwÃ¼nscht, so ist das Handeln fÃ¼r ihn bei euch ganz untersagt. StandardmÃ¤Ãig bekÃ¤mpfen Eure Armeen alle Armeen von Spielern, die auf Feind stehen automatisch, wenn sie ihnen auf einer Provinz begegnen. AuÃerdem werden alle Spieler, die nicht auf VerbÃ¼ndet stehen automatisch angegriffen, wenn sie eure Grenzen verletzen."
+    },
+    {
+      "id": "2.7",
+      "question": "Was genau sind Credits?",
+      "answer": "top"
+    },
+    {
+      "id": "2.8",
+      "question": "Was hat es mit der Bildung auf sich?",
+      "answer": "topDie Bildung gibt Bonus auf die Techproduktion. Je hÃ¶her die Bildung des Volkes je hÃ¶her der produzierte tech.\r\nZusÃ¤tzlich beeinflusst die Bildung auch das BevÃ¶lkerungswachstum. Je hÃ¶her die Bildung ist umso niedriger wird die Geburtenrate.\r\n\r\nUm eine hÃ¶here Bildung zu erreichen muss man das Durchschnittsalter der BevÃ¶lkerung erhÃ¶hen und/oder GebÃ¤ude betreiben welche Bildungspunkte produzieren."
+    },
+    {
+      "id": "2.9",
+      "question": "Was bringen mir Kulturpunkte und wie bekomme ich diese?",
+      "answer": "topDie Kulturbildung ist abhÃ¤ngig von deiner Regierungsform, der Ausbaustufe der Provinz, sowie bestimmter GebÃ¤ude (z.B.: der Glockenturm).\r\nDu erhÃ¤ltst 1 Kulturpunkt pro Ausbaustufe der Provinz und die durch GebÃ¤ude generierten Kulturpunkte.\r\nDeine Regierungsform verÃ¤ndert den Wert um einen gewissen Prozentsatz.\r\nBeispiel:\r\nMit einer Provinz auf Ausbaustufe 2 (Camp) generierst du 1 Kulturpunkte pro Tag.\r\nMit einem Glockenturm zusÃ¤tzlich wÃ¤ren es dann schon 3 Kulturpunkte pro Tag.\r\n\r\nDurch die Kulturbildung erweitert sich der Einfluss deiner Provinz, wodurch dein Machtbereich sich mit der Zeit vergrÃ¶Ãert.\r\nHat dein kultureller Einfluss einen bestimmten Wert erreicht, werden freie Felder auf der Karte ringsum deine Provinz annektiert. \r\nDiese tragen dann deine Flagge und kÃ¶nnen ei"
+    },
+    {
+      "id": "2.10",
+      "question": "Was bedeutet &quot;unbekannter Rohstoff&quot;?",
+      "answer": "topDies bedeutet, dass es sich um eine Rohstoff handelt, der dir und deinem Volk noch nicht bekannt ist.\r\nDie unbekannten Rohstoffe lassen sich durch das Sammeln, Jagen, Produzieren und Handeln mit anderen Spielern entdecken und sind dann fortan bekannt.\r\nBeim Handel mit anderen Spielern findest du oft Waren, die du mÃ¶glicherweise nicht kennst. Sobald du einen Blick in ihren Handelsbereich wirfst, werden dir die neuen Rohstoffe angezeigt.\r\nDas Gleiche geschieht umgekehrt, wenn ein Spieler mit unbekannten Rohstoffen deine Provinz betritt und dich mit diesen Rohstoffen vertraut macht."
+    },
+    {
+      "id": "2.11",
+      "question": "In meiner neu erworbenen Provinz habe ich einen niedrigeren Techlevel als in meinen anderen Provinzen?",
+      "answer": "topDas ist so gewollt. Wenn man eine Provinz von einem Spieler bekommt der einen niedrigeren Techlevel als man selber hat bleibt das Techlevel dieser Provinz erstmal auf dem Stand dieses Spielers. Erst im Laufe der Zeit, wenn ihr die Provinz aktualisiert findet diese den Anschluss am Techlevel der anderen Provinzen."
+    },
+    {
+      "id": "4.1",
+      "question": "Wie betreibe ich Handel?",
+      "answer": "topGrundsÃ¤tzlich wird zwischen dem Handel mit dem Volk und dem Handel mit Mitspielern unterschieden. So gibt es mehrere MÃ¶glichkeiten, Handel zu betreiben:\r\n\r\n    * Handel mit dem Volk\r\n          o Ã¼ber MarktstÃ¤nde nach dem bau eines Marktplatzes\r\n    * Handel mit Mitspielern\r\n          o man schickt seine(n) Handelskarre(n) zu einem Mitspieler und verkauft/kauft Waren, die dieser handeln mÃ¶chte \r\n          o man stellt in seiner Provinz im HandelsmenÃ¼ Waren in den Ein- und Verkauf. Dies ist erst nach dem bau eines Kontors mÃ¶glich.\r\n\r\nIm ProvinzmenÃ¼ hat man unter anderem den MenÃ¼punkt \"Handel\". Ãber ihn gelangt man zu einem neuen MenÃ¼, wo einem folgende Punkte zur VerfÃ¼gung stehen:\r\n    * Preise festlegen (ab Kontor)\r\n    * Handelskonto (ab Kontor)\r\n    * Transport\r\n    * Markt"
+    },
+    {
+      "id": "4.2",
+      "question": "Wie verkaufe ich Waren an mein Volk?",
+      "answer": "topUm Waren an das Volk verkaufen zu kÃ¶nnen, benÃ¶tigt man einen Marktplatz. Bis dahin versorgt sich das Volk kostenfrei aus dem Lager des Bunkers. Pro Marktpunkt kann man dem Volk eine Ware anbieten. Im ProvinzmenÃ¼punkt \"Handel\" unter \"MarktstÃ¤nde\" kann man die Waren einstellen, die man an das Volk verkaufen mÃ¶chte. Bei \"Rohstoff wÃ¤hlen\" gibt man die Ware an, die man seinem Volk neu zur VerfÃ¼gung stellen will. Wenn man dies bestÃ¤tigt, wird die Ware in der Liste der verkauften Waren angezeigt.\r\nBeim nÃ¤chsten Vorspulen kauft der neu eingerichtete Markstand, soweit mÃ¶glich, fÃ¼r 5 Tage auf Vorrat zum 1,5fachen Warenwert. Diese Waren werden dann nach und nach an die BevÃ¶lkerung vom Marktstand verkauft. Die verbrauchten Waren werden dann vom Marktstand wieder aus dem Provinzlager auf"
+    },
+    {
+      "id": "4.3",
+      "question": "Wie kaufe/ verkaufe ich Waren an einen Mitspieler?",
+      "answer": "topZu Beginn hat jeder Spieler zwei Handelskarren. SpÃ¤ter kann man durch Handel oder durch Produktion beim Karrenbauer weitere erhalten. \r\nZuerst muss eine Zivile Einheit erstellt werden. Dies kann ein Siedler oder ein Siedler mit Handelskarre sein. SpÃ¤ter kÃ¶nnen die Handelskarren noch mit Pferden ausgerÃ¼stet werden um sie schneller zu macher. Ein Siedler mit Handelskarren ohne Pferd ist die langsammste mÃ¶glichkeit des Handels.\r\nAnschlieÃend kÃ¶nnen beliebig viele Routen mit dieser erstellten Einheit ausgerÃ¼stet werden.\r\nIst die Handelsroute benannt und ausgerÃ¼stet ist kann sie beladen werden und die Provinz verlassen. Nach dem verlassen der Provinz kann der weg der Handelsroute bestimmt werden.\r\nBeim erstellen der Route darf die maximale anzahl der verfÃ¼gbaren Handelskarren nicht"
+    },
+    {
+      "id": "4.4",
+      "question": "Wie kaufe/ verkaufe ich Waren in einer Provinz?",
+      "answer": "topDer Kontor ist voraussetzung um mit anderen Spielern in der gewÃ¼nschten Provinz handeln zu kÃ¶nnen. \r\nIm ProvinzmenÃ¼punkt \"Handel\" gelangt man Ã¼ber \"Preise festlegen\" zu einer Ãbersicht, wo man alle Waren eintragen kann, die man kaufen bzw. verkaufen will. Man sieht in dieser Tabelle, wieviel die jeweilige Ware beim eigenen Volk wert ist und wieviel man davon auf Lager hat.\r\nZusÃ¤tzlich kann man diese Ware(n) nur an/von Freunde(n) und/oder VerbÃ¼ndete(n) (ver)kaufen.\r\nMan kann eine Ware auch mehrfach eintragen, um ein gestaffeltes Preissystem zu erzeugen. So kann man unterschiedliche Preise fÃ¼r seine Freunde, VerbÃ¼ndeten und die Ã¼brigen Mitspieler einstellen.\r\nWenn man Waren ankaufen will, muss man dann noch unter \"Handel\" das \"Handelskonto\" mit Mips fÃ¼llen, da man ansonsten nat"
+    },
+    {
+      "id": "4.5",
+      "question": "Was bedeutet der Staatswert von Waren?",
+      "answer": "topDer Staatswert von Rohstoffen gibt Auskunft darÃ¼ber, wieviel das eigene Volk fÃ¼r die jeweilige Ware bezahlt. In der Ãbersicht unter \"Preise festlegen\" kann man sich am Staatswert orientieren, wenn man die Waren zum Einkauf einrichtet. Allerdings ist es sehr sinnvoll einen Betrag in dieser HÃ¶he einzustellen, da das eigene Volk immer 50% mehr bereit ist dafÃ¼r zu zahlen als der eigene Staatswert.  Dann macht man beim Einkauf fremder Waren 50% gewinn. Zuerst sollte man allerdings immer sein eigenes Volk mit der Ware versorgen, erst die ÃberschÃ¼sse kann man dann verkaufen.  Aber achtung, die anderen Mitspieler werden die Ware nur dann kaufen, wenn sie damit auch Gewinn beim eignen Volk erzielen kÃ¶nnen.\r\nKauft man eine Ware billiger ein, als man es anschlieÃend ans Volk weiterverkauf"
+    },
+    {
+      "id": "4.6",
+      "question": "Wie transportiere ich Waren zwischen zwei eigenen Provinzen?",
+      "answer": "topEbenso wie der Handel zwischen zwei Spielern lÃ¤uft auch der Transport von Waren zwischen zwei eigenen Provinzen ab. So ist es auch mÃ¶glich Geld von einer Provinz in eine andere zu verschieben, bevor man eine Bank gebaut hat.\r\nEs besteht auÃerdem eine weitere MÃ¶glichkeit bei direkt nebeneinander liegenden eigenen Provinzen. In dem ProvinzmenÃ¼punkt \"Handel\" gibt es einen Unterpunkt \"Transfer\". Wenn angrenzende eigene Provinzen existieren, kÃ¶nnen hier Waren direkt verschoben werden. Man beachte dabei, dass in beiden Provinzen ausreichend Wegpunkte vorliegen mÃ¼ssen. Die Wegpunkte werden beim Vorspulen der Provinz erhÃ¶ht. Es kommen jedes Mal Wegpunkte entsprechend der GÃ¼te des Wegenetzes hinzu und es kann hÃ¶chstens der dreifache Wert angespart werden. Mit einem negativen Vorzeichen"
+    },
+    {
+      "id": "4.7",
+      "question": "Was bringt mir ein Markt in der eigenen Provinz?",
+      "answer": "topMit einem Markt ist es mÃ¶glich Waren an das eigene Volk zu verkaufen."
+    },
+    {
+      "id": "4.8",
+      "question": "Wie kann ich Seehandel betreiben?",
+      "answer": "topErste Voraussetzung ist, dass Du Ã¼ber Boote oder Schiffe verfÃ¼gst. Kannst du kÃ¤uflich keine Erwerben, hast Du die MÃ¶glichkeit, diese selbst mit dem\r\nBootbauer (vgl. GebÃ¤ude-info) zu produzieren.\r\nWeiter wird eine Anlegestelle (vgl. GebÃ¤ude-info) benÃ¶tigt, sozusagen das Kontor fÃ¼r den Seehandel.\r\nViel wichtiger ist allerdings, dass auch andere Spieler Ã¼ber eine Anlegestelle in ihrer KÃ¼stenprovinz verfÃ¼gen, da Du sonst keinerlei MÃ¶glichkeit\r\nzum anlegen und handeln hast.\r\nEs ist also ratsam, vor dem Aufbau der eigenen notwendigen GebÃ¤ude zu prÃ¼fen, ob auch andere Mitspieler bereits Anlegestellen besitzen."
+    },
+    {
+      "id": "4.9",
+      "question": "Was bringt Handeln nur fÃ¼r Freunde?",
+      "answer": "topWenn man Waren anbietet und dieses KÃ¤stchen aktiviert, so stehen die Waren nur fÃ¼r Freunde/VerbÃ¼ndete zum Kauf frei. So kann man eben speziell niedrige Verkaufs- und Einkaufspreise erstellen."
+    },
+    {
+      "id": "4.10",
+      "question": "Wie funktioniert der Provinzmarkt?",
+      "answer": "topAuf dem Provinzmarkt kann man manuell Waren an den Markt verkaufen (z.B. wenn man dringend Geld benÃ¶tigt) bzw. Waren vom Markt ankaufen (z.B. um dem Volk Geld zukommen zu lassen, wenn es stark verschuldet ist)."
+    },
+    {
+      "id": "5.1",
+      "question": "Wie baue ich eine Armee auf?",
+      "answer": "topZu Beginn hat man 20 Soldaten in der Provinz. Diese kann man nicht entlassen, um mehr Einwohner/ Arbeiter zu bekommen, da sonst der Schutz der Provinz nicht mehr ausreichend gewÃ¤hrleistet ist. Daher hat der Bunker eine Mindestbesatzung von 20 Einheiten.\r\nUm seine Armee zu vergrÃ¶Ãern kann man Einwohner einer eigenen Provinz zu Soldaten ausbilden. Dazu ist ein Ausbildungscamp oder eine Kaserne notwendig. Im ProvinzmenÃ¼punkt \"MilitÃ¤r\" kann man nach dem Bau eines dieser GebÃ¤ude unter \"Einheiten ausbilden\" MilitÃ¤reinheiten ausbilden. Diese stehen jedoch nicht sofort zur VerfÃ¼gung, sondern erst nach dem nÃ¤chsten Vorspulen. Wenn zum Beispiel nur ein Ausbildungscamp zur VerfÃ¼gung steht, werden fortan 2 der BÃ¼rger zu Soldaten, bis die gewÃ¼nschte Anzahl Einheiten ausgebildet wurde. We"
+    },
+    {
+      "id": "5.2",
+      "question": "Wie greife ich einen anderen Spieler an?",
+      "answer": "topVorraussetzung fÃ¼r einen Angriff auf einen Spieler ist eine KriegserklÃ¤rung. KriegserklÃ¤rungen sind erst im spÃ¤teren Spielverlauf mÃ¶glich. Man benÃ¶tigt eine Staatsform die Kriege erlaubt.\r\nMilitÃ¤rische Einheiten werden genauso wie Ziviele Handelsrouten gesteuert."
+    },
+    {
+      "id": "5.3",
+      "question": "Wie stark kÃ¤mpfen meine Einheiten?",
+      "answer": "topBei den militÃ¤rischen Einheiten kommt es nicht nur auf die Anzahl an, sondern auch ihre Ausbildung, ihre Bewaffnung und ihre Fitness bestimmen ihre Kampfkraft.\r\n\r\nHat eine Einheit eine Fitness oder ein Training von 0 bzw. 50, sinkt ihr Angriff und ihre Nahkampf-Verteidigung auf 50 bzw. 75% ab."
+    },
+    {
+      "id": "5.4",
+      "question": "Wie stark sind Waffen und wie berechnet sich der Bewaffnungswert?",
+      "answer": "topBeim erstellen einer Einheit kann man vergleichen wie stark oder wie schnell die Einheit im Spielverlauf sein wird.\r\nUm eine Einheit erstellen zu kÃ¶nnen mÃ¼ssen Waffen und/oder RÃ¼stungsteile im Lager vorrÃ¤tisch sein. Ohne ein Schwert im Lager ist es nicht mÃ¶glich die Einheit SchwertkÃ¤mpfer zu erschaffen."
+    },
+    {
+      "id": "5.5",
+      "question": "Wie trainiere ich meine Einheiten?",
+      "answer": "topWenn die Ausbildungseinrichtungen (Ausbildungslager und Kaserne) gerade keine neue Einheiten auszubilden haben, dann trainieren sie die schon vorhandenen. Dadurch steigt der Trainingswert der Soldaten bis zu einem Maximum von 100."
+    },
+    {
+      "id": "5.6",
+      "question": "Warum geht das Training viel langsamer als die Ausbildung neuer Einheiten?",
+      "answer": "topJede Person, und sei sie noch so ungebildet, hat eine gewisse Kampfkraft. Damit die besser wird, muss viel Zeit investiert werden. AuÃerdem hÃ¤ngt die Geschwindigkeit, wie sich der Trainingswert erhÃ¶ht auch von der Einheitenanzahl ab. Wenn man also doppelt soviele Einheiten hat, dann dauert das auch doppelt so lange mit gleich vielen Trainingsanlagen."
+    },
+    {
+      "id": "5.7",
+      "question": "Wie beeinflusst ein Bunker meine KÃ¤mpfe?",
+      "answer": "topDer Bunker schÃ¼tzt nur gegen Angriffe in der Provinz, in der er steht. Ein Angriff von einer Bunkerprovinz aus erhÃ¤lt keinen Bonus, ist also so effektiv wie jeder andere auch. Siehe auch Punkt 4.3.\r\nBei 100% Bunkerbonus ist der Verlust um 80%, also 4/5, kleiner. Anstelle 10 Einheiten verliert man als Verteidiger nur 2.\r\nDer Bunkerbonus bezieht sich auf die Leute, die im Bunker wohnen kÃ¶nnen, also 100. Wenn man Ã¼ber 100 Einwohner + Soldaten hat, sagen wir z.B. mal 200, dann berechnet sich der Bunkerbonus wie folgt:\r\n80% / (150{Einwohner}+50{Einheiten}) * 100{Bunkerplatz} = 40%\r\nDas heiÃt also, dass in diesem Fall die Verlustrate um 40% kleiner ist.\r\nHat man weniger als 100 (Einwohner + Armee) wird der Bonus aber nicht hÃ¶her als 80%."
+    },
+    {
+      "id": "5.8",
+      "question": "Wie kommt man an Gefangene und was macht man mit ihnen?",
+      "answer": "topWenn man eine bewohnte Provinz, in der ein Mitspieler seinen Wohnsitz hat, erfolgreich angegriffen hat, wird dieser Spieler zum Gefangenen. Unter dem MenÃ¼punkt \"Gefangener\" kann man diesen:\r\n\r\nzu Verwalter ernennen:\r\nWenn man einen Spieler zum Verwalter ernennt, lÃ¤sst man ihn nicht nur frei sondern Ã¼bergibt ihm auch gleich die Provinz in der er gefangen ist. Das ist dann sinnvoll wenn ein Freund von euch von einem anderen Spieler geschlagen wurde. So kannst du seine Provinz fÃ¼r ihn zurÃ¼ckerobern.\r\n\r\nfrei lassen:\r\nWenn du den Spieler freilÃ¤sst dann verbleibt er zwar in deiner Provinz ist aber kein gefangener mehr. Das heisst der Spieler selbst kann sich mit einer Armee bei dir abholen. Beim Freilassen des Spielers wandert dessen Staatskonto als Freikaufsumme auf dein eigenes Staats"
+    },
+    {
+      "id": "6.1",
+      "question": "Wie besiedle ich erfolgreich eine 2. Provinz?",
+      "answer": "top1.Im laufe des Spiels wird dein Kultureller Einfluss auf die NachbarlÃ¤nder steigen und dein Reich vergrÃ¶Ãern. Mit ausreichend Tech fÃ¼r ein GrÃ¼ndunsgebÃ¤ude kann eines dieser neu erworbenen Gebiete besiedelt werden.\r\n2.Siedler per Handelsroute auf das neue Feld schicken (siehe das Versenden  Handelskarren)\r\n3.Rohstoffe auf die selbe Handelsroute packen\r\n- Die Rohstoffe mÃ¼ssen fÃ¼r ein GrÃ¼ndungsgebÃ¤ude reichen.\r\n- Unter Spielhilfe/GebÃ¤udeliste finden ihr alle GrÃ¼ndungsgebÃ¤ude\r\n4. Unter Handelskarren besiedeln anklicken in der Route mit den Rohstoffen und den Siedlern"
+    },
+    {
+      "id": "6.2",
+      "question": "Was hat es mit den freien Provinzen auf sich?",
+      "answer": "topDies sind Provinzen, in denen eine Revolution stattgefunden hat oder die von ihrem Herrscher aufgegeben worden sind. Sie gehÃ¶ren niemanden, es sind jedoch weiterhin militÃ¤rische Einheiten vorhanden, die sich gegen jeden Eindringling verteidigen! Das heiÃt, dass freie Provinzen nur fÃ¼r einen Neustart \"frei\" sind. In jeder anderen Hinsicht verhalten sich freie Provinzen wie Spielerprovinzen und mÃ¼ssen angegriffen werden."
+    },
+    {
+      "id": "6.3",
+      "question": "Wie funktioniert das Ãbergeben einer Provinz?",
+      "answer": "topEine Provinz zu Ã¼bergeben ist die einzige erlaubte Methode die ProvinzÃ¼bergebefunktion. Der Spieler ist selbst dafÃ¼r verantwortlich zu prÃ¼fen ob die Ãbergabe legal ist.\r\nDie folgenden Punkte mÃ¼ssen alle erfÃ¼llt sein, damit eine Ãbergabe erst mÃ¶glich ist:\r\n\r\n1. Beide Spieler mÃ¼ssen miteinander verbÃ¼ndet sein. BÃ¼ndnisse stellt man im DiplomatiemenÃ¼ ein.\r\n2. Beide Spieler mÃ¼ssen auf der selben Insel sein.\r\n3. Das Spiel hat eine Funktion die prÃ¼ft ob die Ãbergabe in irgend einer Form die SpielstÃ¤rke zu stark beeinflusst. Bei der Ãbergabe steht dann eine Meldung warum diese Ãbergabe verweigert wird. Diese Provinz darf dann nicht Ã¼bergeben werden. Wird versucht eine solche Provinz via MilitÃ¤rfunktion zu Ã¼bergeben, wird die betroffene Provinz als Strafe von den Admins gel"
+    },
+    {
+      "id": "6.4",
+      "question": "WofÃ¼r darf ich Provinzen Ã¼bergeben?",
+      "answer": "topEine ProvinzÃ¼bergabe mit anschlieÃendem GebÃ¤udebau im hÃ¶heren Tech fÃ¼r andere Spieler ist ganz klar verboten.\r\nDie Ãbergaberegeln im einzelnen:\r\n\r\n    * Provinztausch und/oder Provinzverkauf, solange keiner der Spieler total Ã¼bervorteilt wird.\r\n    * Das Verschenken von Provinzen von Spieler X an Spieler Y ist nur dann erlaubt:\r\n          o wenn Spieler X nicht resettet oder das Spiel verlÃ¤sst.\r\n          o wenn es sich nicht ein zu groÃer Teil des Reiches ist.  (Scriptkontrolle)\r\n          o wenn nicht GebÃ¤ude gebaut oder nach Rohstoffen gesucht wird, welche Spieler X noch nicht bauen bzw. verwenden kann, Spieler Y aber schon.\r\n          o wenn nicht der Status \"Entwicklungsstaat\" dafÃ¼r missbraucht wird, das Volk schneller wachsen zu lassen.\r\n    * Das temporÃ¤ren Ã¼bergeben"
+    },
+    {
+      "id": "6.5",
+      "question": "Wieviel Provinzen kann ich besiedeln?",
+      "answer": "topEs gibt kein maximum an Provinzen die du besiedeln darfst. AbhÃ¤ngig von deiner Staatsform senkt jede zusÃ¤tzliche Provinz die Moral aller deiner Provinzen. \r\n\r\nWie viele Provinzen man ohne Malus mit deiner momentanen Regierungsform halten kann, ist in der Liste der Regierungsformen nachlesbar. Deine eigene Regierungsform findest du in deiner eigenen Spielerinfo unter Diplomatie oder in der Vorschau deiner Provinzen."
+    },
+    {
+      "id": "6.6",
+      "question": "Wie besiedel ich eine Provinz/Insel von einem Schiff/Boten aus?",
+      "answer": "topDas Prinzip ist im Grunde das gleiche wie an Land, nur dass es hier ein paar Besonderheiten\r\nzu beachten gilt. Die einzelnen Schritte sind im Folgenden aufgelistet:\r\n\r\n- Schiff/Boote beladen mit ausreichend Material, Geld UND (ganz wichtig) auch Siedler\r\nin der Route erstellen via \"Einheiten erstellen\". Diese mÃ¼ssen in der Route mit\r\nenthalten sein, da die Route, die die Besiedelung durchfÃ¼hrt, ausnahmsweise\r\nohne Anlegestelle oder Hafen \"die Provinz betreten kann\" zwecks der Besiedelung.\r\n\r\n- Schiff direkt zur gewÃ¼nschten Provinz entsenden\r\n- Nach Ankunft die Route auswÃ¤hlen und wie bekannt auf \"Provinz besiedeln\" klicken\r\n- AuÃenposten bauen\r\n- Material entladen\r\n- sofort nach dem Entladen des Materials \"zurÃ¼ck zur Route\" klicken\r\n- jetzt auf \"Einheiten erstellen\" klicken und di"
+    },
+    {
+      "id": "7.1",
+      "question": "Wozu brauche ich einen Marktplatz?",
+      "answer": "topEin Marktplatz bringt dir MarktstÃ¤nde mit denen du Waren an dein Volk verkaufen kannst. Der Verkauf von Waren an dein Volk bietet eine der grÃ¶Ãten Einnahmequellen fÃ¼r dich.\r\nDas Volk kauft Nahrung, GetrÃ¤nke, Medikamente, Verbauchs-, Luxus- und GenussgÃ¼ter."
+    },
+    {
+      "id": "7.2",
+      "question": "Was bringt die Bank?",
+      "answer": "topNeben einem Bonus von 20% in den Steuereinnahmen kann man in Provinzen mit Bank, Geld direkt auf das Staatskonto Ã¼berweisen. Im ProvinzmenÃ¼ kann man unter \"Zivil\" - \"Geldtransfer\" einstellen, wie viel in die Staatskasse wandern soll.\r\nDas ZusÃ¤tzliche Geld stammt allerdings auch aus dem VolksvermÃ¶gen."
+    },
+    {
+      "id": "7.3",
+      "question": "Wie funktioniert das Schlachthaus?",
+      "answer": "topNach dem Bau des Schlachthauses findet man unter dem ProvinzmenÃ¼punkt \"Arbeit\" den Link \"Schlachthof\". Hier sieht man die verschiedenen vorhandenen Tiere, ihre Anzahl und die Fleischmenge, die man pro Tier erhÃ¤lt. In der Spalte \"Menge\" gibt man nun ein, wie viele Tiere man schlachten mÃ¶chte und nach einem Klick auf \"ausfÃ¼hren\" bekommt man die Information, wieviel Fleisch man dadurch erhalten hat. Der Schlachthof ist nicht vom Vorspulen abhÃ¤ngig. Sobald man also Tiere geschlachtet hat, hat man das daraus gewonnene Fleisch sofort im Lager zur VerfÃ¼gung. \r\nDesweiteren geben einige Tiere weitere Rohstoffe. Z.B. HÃ¤ute, Felle, Federn oder Pelze"
+    },
+    {
+      "id": "7.4",
+      "question": "Wozu brauche ich ein Steueramt?",
+      "answer": "topNach dem bau eines Steueramtes bezahlt dein Volk an dich Steuern. Es ist mÃ¶glich das Rentenalter festzulegen oder in den Laboren zusÃ¤tzliches Geld herzustellen.\r\nAllerdings kommen nun auch Kosten auf dich zu. Das Volk fordert Lohn, Sold und Rentenzahlungen.\r\nZusÃ¤tzlich ermÃ¶glicht dir das Steueramt die sog. Bankfunktion (Geld direkt ins Staatskonto transferieren) und bildet Gewerbepunkte (Produktion von \"frischem Kapital\").\r\nDas Steueramt kann nach dem Bau wieder abgerissen werden. Die Steuern und LÃ¶hne als Funktion bleiben erhalten, nicht aber die Gewerbepunkte und Bankfunktion."
+    },
+    {
+      "id": "7.5",
+      "question": "Was bringt der Kontor?",
+      "answer": "topNach dem Bau eines Kontors kann in der eigenen Provinz der Handel mit anderen Spielern aufgenommen werden.\r\nIm ProvinzmenÃ¼ Handel erscheinen die Links Handelsinfo, Handelskonto und Preise festlegen."
+    },
+    {
+      "id": "7.6",
+      "question": "Was bringt mir der Regierungssitz?",
+      "answer": "topIm Regierungssitz kann man die Staatsform der aktuellen Regierung auswÃ¤hlen. Jede Staatsform hat Vor- und Nachteile (vgl. Hilfe -&gt; Regierungsformen). Der Regierungssitz kann nur einmal gebaut werden. Dort wo er steht ist auch die Hauptstadt des Staates. Fortgeschrittenere Regierungsformen erfordern dann auch eine gewisse Mindestausbaustufe des Regierungssitzes."
+    },
+    {
+      "id": "7.7",
+      "question": "Wozu ein Spielfeld bauen?",
+      "answer": "topDer Bau eines Spielfeldes ermÃ¶glicht die Teilnahme an Sportarten sowie die NeugrÃ¼ndung von Sportarten.\r\nSo kann eine Provinz eine Mannschaft aufstellen und sich an dem weltweiten Sport beteiligen.\r\n\r\nNÃ¤heres hierzu unter den Punkten 10.1 - 10.9 -&gt; Spielclubs"
+    },
+    {
+      "id": "8.1",
+      "question": "Wieso werde ich von Tieren angegriffen?",
+      "answer": "topTier greifen einem nur aus Hunger in der eigenen Provinz an. Die Fleischfresser attackieren also Provinzen nur wenn sie kurz vor dem Verhungern sind. Planzenfresser dagegen werden nicht die Provinz attackieren sondern nur die Felder fressen. Einige sehr scheue Tiere werden allerdings eher verhungern, als dass sie sich der Siedlung nÃ¤hern."
+    },
+    {
+      "id": "8.2",
+      "question": "Welche Tierarten gibt es und wie stark sind die?",
+      "answer": "topDie Tierarten sind ein Geheimniss in der Verbrannten Zone, erst wenn man eine Tierart gefunden hat bekommt man auch die Daten Ã¼ber diese."
+    },
+    {
+      "id": "8.3",
+      "question": "Was bringt ein Kampf gegen Tiere?",
+      "answer": "topDie meisten Tierarten kann man jagen um Fleisch aus ihnen zu gewinnen. Bei einigen Tieren dagegen ist das Fleisch ungenissbar und man erhÃ¤llt einen anderen Rohstoff wenn man sie erlegt.\r\nEs gibt auch noch andere GrÃ¼nde die Tiere zu bekÃ¤mpfen. Wenn sie z.B. zur Plage werden und immer wieder eure Felder fressen sollte man sich auch ihrer annehmen, da die ErnteausfÃ¤lle ganz schÃ¶n enorm sein kÃ¶nnen."
+    },
+    {
+      "id": "8.4",
+      "question": "Kann man Tiere auch einfangen?",
+      "answer": "topJa man kann. Einige der Tierarten kann man zÃ¤men und zur Zuchthaltung einfangen. Die Tiere einzufangen ist allerdings um einiges schwerer als sie zu erlegen. Es sind aber bei weitem nicht alle Tiere einfangbar."
+    },
+    {
+      "id": "8.5",
+      "question": "Wie kann ich Tiere einfangen oder jagen?",
+      "answer": "topUm Tiere einzufangen oder zu jagen musst du deine Arbeitslosen jagen schicken. NatÃ¼rlich kÃ¶nnen sie dann an diesem Tag nicht sammeln gehen. Achte also vor dem jagen ob genug Nahrungsmittel im lager liegen. Um sie jagen zu schicken gehe auf Ziviel / Einstellungen und wÃ¤hle jagen. Bis dies wieder geÃ¤ndert wird gehen deine Arbeitslosen jagen."
+    },
+    {
+      "id": "9.1",
+      "question": "Kann ich als Nonmeber auch spielen?",
+      "answer": "topJa klar, kann man, die allermeisten Funktionen sind fÃ¼r Nonmember unbegrenzt nutzbar. Welche Funktionen eingeschrÃ¤nkt sind siehe unter Punkt 9.2."
+    },
+    {
+      "id": "9.2",
+      "question": "Welche Vorteile hat ein Member?",
+      "answer": "topAn den Membervorteilen wird derzeit noch gearbeitet.\r\n\r\n\r\n1. Als Member ist man befreit von jeder lÃ¤stigen Werbung im Spiel.\r\n2. Ein Memberaccount wird nicht gelÃ¶scht, solange der Account bezahlt ist.\r\n3. FÃ¼r die Member steht im Gamelog eine spezielle Suchfunktion zur VerfÃ¼gung, welche es ermÃ¶glicht, gezielt nach Aktionen von Spielern zu suchen.\r\n4. FÃ¼r die Member steht ein Hilfsrechner beim Handel bereit.\r\n5. Member kÃ¶nnen den Startort frei wÃ¤hlen sofern dieser noch frei und im Spielbereich liegt.\r\n\r\nBei Bedarf kÃ¶nnen und werden weitere Vorteile eingebaut."
+    },
+    {
+      "id": "9.3",
+      "question": "Wie bezahle ich?",
+      "answer": "topBetragsbegleichung erfolgt in der EU Ã¼ber ein Bankkonto in Deutschland und Ã¼ber ein Postkonto in der Schweiz oder einfach per Post."
+    },
+    {
+      "id": "9.4",
+      "question": "Wie lauten die Bankverbindung/ Postanschrift?",
+      "answer": "topNachzulesen hier."
+    },
+    {
+      "id": "9.5",
+      "question": "Was passiert mit dem Geld?",
+      "answer": "topMit dem Geld werden die Serverleitung und der Server selbst bezahlt."
+    },
+    {
+      "id": "9.6",
+      "question": "Wie werde ich als Werber fÃ¼r neue Spieler eingetragen?",
+      "answer": "topUm mit seinem Nick fÃ¼r VZ zu werben ist es wichtig, an die geworbenen Spieler einen Link mit dem Parameter worb=Spielername zu Ã¼bergeben. Fertige Linksysteme und Banner gibt es hier."
+    },
+    {
+      "id": "9.7",
+      "question": "Was bringt es mir neue Spieler zu werben?",
+      "answer": "topDer Spieler, den jemand zu VZ gebracht hat, nennen wir dann Worbspieler. Wenn dieser Spieler fÃ¼r seinen Account bezahlt, profitiert man zusÃ¤tzlich. FÃ¼r jeden Worbspieler bekommt man 25% von der Zeit gut geschrieben, die der Worbspieler gutgeschrieben bekam. Also wer 4 Worbspieler geworben hat, die fÃ¼r 1 Jahr bezahlt haben, kann man 1 Jahr Memberschaft umsonst geniessen."
+    },
+    {
+      "id": "9.8",
+      "question": "Was kostet VZ fÃ¼r Member?",
+      "answer": "topNachzulesen hier."
+    },
+    {
+      "id": "10.1",
+      "question": "Was bringt ein Stadion/Spielfeld",
+      "answer": "topMit dem Bau des Spielfeldes wird das Sportmanagement freigeschaltet \r\nund die Teilnahme an Sportarten ermÃ¶glicht. Sozusagen das Spiel im Spiel."
+    },
+    {
+      "id": "10.2",
+      "question": "Welche Vorraussetzungen braucht es fÃ¼r eine Manschaft?",
+      "answer": "topDu brauchst ausreichend MilitÃ¤r, da die Spieler aus dem MilitÃ¤r rekrutiert werden.\r\nDu brauchst ein Spielfeld/Stadion."
+    },
+    {
+      "id": "10.3",
+      "question": "Welche Manschaften kann ich herausfordern?",
+      "answer": "topIm Prinzip alle Mannschaften deiner Klasse, bis auf die Manschaften die gerade nicht herausgefordert werden dÃ¼rfen.\r\nGrÃ¼nde dafÃ¼r, das Mannschaften nicht herausgefordert werden dÃ¼rfen:\r\n-Die Manschaft hat vor weniger als drei Stunden bereits ein AuswÃ¤rtsspiel bestritten\r\n-Eine der Manageroptionen greift, wie der Urlaub"
+    },
+    {
+      "id": "10.4",
+      "question": "Wodurch verbessert sich die ClubstÃ¤rke meines Teams?",
+      "answer": "topDie ClubstÃ¤rke hÃ¤ngt von einigen Faktoren ab:\r\n-Das Training der Soldaten in deiner Provinz\r\n-Das Budget, das du fÃ¼r Training zur VerfÃ¼gung stellst\r\n-Die StadiongrÃ¶sse\r\n-Manageroptionen, die greifen, wie das Trainingsspiel"
+    },
+    {
+      "id": "10.5",
+      "question": "Wozu soll ich mein Stadion ausbauen?",
+      "answer": "top-Ein grÃ¶Ãeres Stadion fasst mehr Zuschauer (100 pro Stufe)\r\n-Die Anzahl Managementotionen die zur VerfÃ¼gung stehen hÃ¤ngt mit der GrÃ¶Ãe des Stadions zusammen"
+    },
+    {
+      "id": "10.6",
+      "question": "Was macht das Publikum",
+      "answer": "topDas Publikum zahlt Eintritt. Dieses Geld flieÃt dann in die Kasse deines Vereins.\r\nBeachte, dass die Einnahmen des Stadions durch die Zuschauer, \r\ndie Stadionkosten, die Trainingskosten sowie die GebÃ¼hr fÃ¼r die Teilnahme\r\nan der Liga decken mÃ¼ssen (GebÃ¼hr wandert in den Preisgeldtopf)\r\nWenn der Eintrittspreis zu hoch ist, kommt niemand mehr.\r\n\r\nGenerell finden sich jedoch in grÃ¶Ãeren Provinzen immer mehr Leute, \r\nwelche bereit sind die Eintrittspreise zu zahlen."
+    },
+    {
+      "id": "10.7",
+      "question": "Wozu gibt es unterschiedliche Sportarten?",
+      "answer": "topWeil jeder halt ein anderes Hobby Pflegt.\r\nWas es genau mit welcher Sportart auf sich hat, seht ihr in der Ligainfo."
+    },
+    {
+      "id": "10.8",
+      "question": "Woraus ergibt sich die SpielstÃ¤rke meines Clubs",
+      "answer": "topDie SpielstÃ¤rke hÃ¤ngt von der ClubstÃ¤rke, Clubmoral und Clubfitness ab. Wobei jeder dieser 3 Teile sich gleich stark auswirkt."
+    },
+    {
+      "id": "10.9",
+      "question": "Was hat es mit den verschiedenen Spieltaktiken auf sich?",
+      "answer": "topEinsatz: \r\nMehr Einsatz erhÃ¶ht die TeamstÃ¤rke allerdings wird pro Spiel mehr Fitness benÃ¶tigt.\r\n\r\nAggressivitÃ¤t:\r\nGrÃ¶ssere AggressivitÃ¤t erhÃ¶ht auch die TeamstÃ¤rke. Allerdings ist die Chance viel hÃ¶her, dass sich ein Spieler verletzt. Man kann damit auch Spieler des gegnerischen Clubs verletzen.\r\n\r\nTaktiken::\r\nStandard (vÃ¶llig neutral)\r\nPassspiel (Bonus Angriff und Verteidigung, Malus im Mittelfeld)\r\nKonterspiel (Defensivspiel aber mit erhÃ¶hter Torwahrscheinlichkeit)\r\nOffensiv (Bonus Angriff, Malus Verteidigung)\r\nsehr Offensiv (Doppelbonus Angriff, Malus Mittelfeld und Verteidigung)\r\nDefensiv (Bonus Verteidigung, Malus Angriff)\r\nsehr Defensiv (Doppelbonus Verteidigung, Malus Mittelfeld und Angriff)\r\nPositionsspiel (Starkes Mittelfeld, Malus Verteidigung und Angriff)"
+    }
+  ]
+}

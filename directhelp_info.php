@@ -249,14 +249,4 @@ function autoPosition(objname) {
 init();
 //-->
 </script>
-<table cellspacing='1' cellpadding='0' width='100%'><tr><td><div class='title'>Direkthilfe</div><div class='titlesmall'>Infoseite:</div><br><div class='text'>Die Infoseite wird dir bei jedem Login ins Spiel angezeigt oder wenn du auf der Hauptnavigation auf Info klickst.<br />
-Hier wirst du über alle wichtigen Spielereignise informiert.<br />
-Ob du angegriffen wurdest, eine neue Nachricht bekommen hast oder ob ein Händler zu besuch war.<br />
-Über Vertragsvorschläge von anderen Spielern an dich wirst du hier zusätzlich informiert.<br />
-Auch werden hier Polls(Spielabstimmungen) durchgeführt, sie werden also hier angezeigt.<br />
-Zusätzlich siehst du die 5 letzten Newseinträge.<br />
-Nonmeber sehen hier auch ihr Löschlevel wogegen Member über ihre verbleibende Memberzeit informiert werden.<br />
-Auch sieht man hier den aktuellen Aufenthaltshort des eigenen Spielers.<br />
-<br />
-Diese Seite macht allerdings mehr als dich nur zu informieren, sie korrigiert auch kleinere Fehler welche enstanden sind.<br />
-Z.B. wird die aktuelle Spielerposition geprüft und wenn man z.B. in einem Gefängis sitz wo die Provinz mittlerweile geleert oder gelöscht wurde weil der Spieler vielleicht aufgehört hat, wird man so wieder freigegeben.</div><br><br><div class='titlesmall'>Hilfelinks:</div><div class='textcenter'><a href='help.php'>Hilfe</a> | <a href='faq.php'>FAQ</a> | <a href='first.php'>erste Schritte</a> | <a href='rohstoffelist.php'>Rohstoff-Info</a> | <a href='gebaeudelist.php'>Gebäude-Info</a> | <a href='vorkommenlist.php'>Vorkommen-Info</a> | <a href='terrainlist.php'>Terrain-Info</a> | <a href='lebewesenlist.php'>Lebewesen-Info</a> | <a href='artikellist.php'>Artikel-Info</a> | <a href='einheitenlist.php'>Einheiten-Info</a> | <a href='regierungenlist.php'>Regierungsformen</a></div></td></tr></table></div></body></html></BODY></HTML>
+<table cellspacing='1' cellpadding='0' width='100%'><tr><td><div class='title'>Direkthilfe</div><div class='text'>Leider ist für diese Seite keine Direkthilfe verfügbar.</div><br><br><div class='titlesmall'>Hilfelinks:</div><div class='textcenter'><a href='help.php'>Hilfe</a> | <a href='faq.php'>FAQ</a> | <a href='first.php'>erste Schritte</a> | <a href='rohstoffelist.php'>Rohstoff-Info</a> | <a href='gebaeudelist.php'>Gebäude-Info</a> | <a href='vorkommenlist.php'>Vorkommen-Info</a> | <a href='terrainlist.php'>Terrain-Info</a> | <a href='lebewesenlist.php'>Lebewesen-Info</a> | <a href='artikellist.php'>Artikel-Info</a> | <a href='einheitenlist.php'>Einheiten-Info</a> | <a href='regierungenlist.php'>Regierungsformen</a></div></td></tr></table></div></body></html></BODY></HTML>
