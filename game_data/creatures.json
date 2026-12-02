@@ -1,1 +1,26 @@
-[]
+{
+  "status": "Partial - requires browser JavaScript execution",
+  "table_structure": {
+    "columns": [
+      "ID",
+      "Name",
+      "Nahrung",
+      "Gr\u00f6\u00dfe",
+      "Herdengr\u00f6\u00dfe",
+      "Agressivit\u00e4t %",
+      "Wachstum %",
+      "Ertrag"
+    ],
+    "sort_options": [
+      "id2",
+      "name1",
+      "nahrung1",
+      "gross1",
+      "herden1",
+      "agressiv1",
+      "wachstum1"
+    ]
+  },
+  "extraction_method": "Requires Playwright/Selenium browser automation",
+  "note": "Data loaded via AJAX after page load - not available in static HTML"
+}
