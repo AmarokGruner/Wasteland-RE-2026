@@ -1,0 +1,354 @@
+[
+  {
+    "kategorie": "Baustoff",
+    "name": "Bauholz",
+    "karte_durchschnitt": 135,
+    "karte_staatspreise": 96,
+    "eigene_staatspreise": 91,
+    "eigene_prozent": 65
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Beeren",
+    "karte_durchschnitt": 132,
+    "karte_staatspreise": 147,
+    "eigene_staatspreise": 99,
+    "eigene_prozent": 110
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Datteln",
+    "karte_durchschnitt": 121,
+    "karte_staatspreise": 151,
+    "eigene_staatspreise": 152,
+    "eigene_prozent": 190
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Edelholz",
+    "karte_durchschnitt": 177,
+    "karte_staatspreise": 104,
+    "eigene_staatspreise": 221,
+    "eigene_prozent": 130
+  },
+  {
+    "kategorie": "Baustoff",
+    "name": "Eisen",
+    "karte_durchschnitt": 925,
+    "karte_staatspreise": 98,
+    "eigene_staatspreise": 1057,
+    "eigene_prozent": 112
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Fell",
+    "karte_durchschnitt": 281,
+    "karte_staatspreise": 92,
+    "eigene_staatspreise": 351,
+    "eigene_prozent": 115
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Fisch",
+    "karte_durchschnitt": 212,
+    "karte_staatspreise": 151,
+    "eigene_staatspreise": 265,
+    "eigene_prozent": 189
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Flachs",
+    "karte_durchschnitt": 560,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 700,
+    "eigene_prozent": 125
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Fleisch",
+    "karte_durchschnitt": 140,
+    "karte_staatspreise": 140,
+    "eigene_staatspreise": 175,
+    "eigene_prozent": 175
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Getreide",
+    "karte_durchschnitt": 30,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 38,
+    "eigene_prozent": 127
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Gummi",
+    "karte_durchschnitt": 528,
+    "karte_staatspreise": 81,
+    "eigene_staatspreise": 660,
+    "eigene_prozent": 102
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Handelsgüter",
+    "karte_durchschnitt": 292,
+    "karte_staatspreise": 97,
+    "eigene_staatspreise": 191,
+    "eigene_prozent": 64
+  },
+  {
+    "kategorie": "Transport",
+    "name": "Handelskarren",
+    "karte_durchschnitt": 4915,
+    "karte_staatspreise": 102,
+    "eigene_staatspreise": 3179,
+    "eigene_prozent": 66
+  },
+  {
+    "kategorie": "Genussgut",
+    "name": "Hanf",
+    "karte_durchschnitt": 376,
+    "karte_staatspreise": 85,
+    "eigene_staatspreise": 470,
+    "eigene_prozent": 107
+  },
+  {
+    "kategorie": "Waffe",
+    "name": "Holzspeer",
+    "karte_durchschnitt": 1606,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 2007,
+    "eigene_prozent": 125
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Honig",
+    "karte_durchschnitt": 145,
+    "karte_staatspreise": 145,
+    "eigene_staatspreise": 181,
+    "eigene_prozent": 181
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Häute",
+    "karte_durchschnitt": 192,
+    "karte_staatspreise": 96,
+    "eigene_staatspreise": 240,
+    "eigene_prozent": 120
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Kartoffeln",
+    "karte_durchschnitt": 86,
+    "karte_staatspreise": 139,
+    "eigene_staatspreise": 74,
+    "eigene_prozent": 119
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Kerzen",
+    "karte_durchschnitt": 305,
+    "karte_staatspreise": 87,
+    "eigene_staatspreise": 381,
+    "eigene_prozent": 109
+  },
+  {
+    "kategorie": "Baustoff",
+    "name": "Kies",
+    "karte_durchschnitt": 288,
+    "karte_staatspreise": 99,
+    "eigene_staatspreise": 361,
+    "eigene_prozent": 124
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Kräuter",
+    "karte_durchschnitt": 108,
+    "karte_staatspreise": 86,
+    "eigene_staatspreise": 80,
+    "eigene_prozent": 64
+  },
+  {
+    "kategorie": "Baustoff",
+    "name": "Kupfer",
+    "karte_durchschnitt": 1100,
+    "karte_staatspreise": 92,
+    "eigene_staatspreise": 1375,
+    "eigene_prozent": 115
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Leder",
+    "karte_durchschnitt": 434,
+    "karte_staatspreise": 79,
+    "eigene_staatspreise": 542,
+    "eigene_prozent": 99
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Mais",
+    "karte_durchschnitt": 40,
+    "karte_staatspreise": 89,
+    "eigene_staatspreise": 44,
+    "eigene_prozent": 98
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Notrationen",
+    "karte_durchschnitt": 193,
+    "karte_staatspreise": 154,
+    "eigene_staatspreise": 104,
+    "eigene_prozent": 83
+  },
+  {
+    "kategorie": "Tier",
+    "name": "Nuggrets",
+    "karte_durchschnitt": 258,
+    "karte_staatspreise": 103,
+    "eigene_staatspreise": 323,
+    "eigene_prozent": 129
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Orangen",
+    "karte_durchschnitt": 86,
+    "karte_staatspreise": 139,
+    "eigene_staatspreise": 108,
+    "eigene_prozent": 174
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Rattanfasern",
+    "karte_durchschnitt": 210,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 263,
+    "eigene_prozent": 125
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Reis",
+    "karte_durchschnitt": 43,
+    "karte_staatspreise": 108,
+    "eigene_staatspreise": 54,
+    "eigene_prozent": 135
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Schilf",
+    "karte_durchschnitt": 60,
+    "karte_staatspreise": 68,
+    "eigene_staatspreise": 75,
+    "eigene_prozent": 85
+  },
+  {
+    "kategorie": "Baustoff",
+    "name": "Seile",
+    "karte_durchschnitt": 1406,
+    "karte_staatspreise": 94,
+    "eigene_staatspreise": 1757,
+    "eigene_prozent": 117
+  },
+  {
+    "kategorie": "Baustoff",
+    "name": "Stein",
+    "karte_durchschnitt": 298,
+    "karte_staatspreise": 103,
+    "eigene_staatspreise": 219,
+    "eigene_prozent": 76
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Stoffe",
+    "karte_durchschnitt": 376,
+    "karte_staatspreise": 78,
+    "eigene_staatspreise": 469,
+    "eigene_prozent": 98
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Stroh",
+    "karte_durchschnitt": 75,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 94,
+    "eigene_prozent": 125
+  },
+  {
+    "kategorie": "Genussgut",
+    "name": "Tabak",
+    "karte_durchschnitt": 471,
+    "karte_staatspreise": 81,
+    "eigene_staatspreise": 589,
+    "eigene_prozent": 102
+  },
+  {
+    "kategorie": "Verbrauchsgut",
+    "name": "Tee",
+    "karte_durchschnitt": 99,
+    "karte_staatspreise": 99,
+    "eigene_staatspreise": 124,
+    "eigene_prozent": 124
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Wachs",
+    "karte_durchschnitt": 28,
+    "karte_staatspreise": 56,
+    "eigene_staatspreise": 35,
+    "eigene_prozent": 70
+  },
+  {
+    "kategorie": "Getränk",
+    "name": "Wasser",
+    "karte_durchschnitt": 25,
+    "karte_staatspreise": 119,
+    "eigene_staatspreise": 25,
+    "eigene_prozent": 119
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Weintrauben",
+    "karte_durchschnitt": 92,
+    "karte_staatspreise": 153,
+    "eigene_staatspreise": 114,
+    "eigene_prozent": 190
+  },
+  {
+    "kategorie": "Baustoff",
+    "name": "Werkzeug",
+    "karte_durchschnitt": 2396,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 2995,
+    "eigene_prozent": 125
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Wolle",
+    "karte_durchschnitt": 230,
+    "karte_staatspreise": 100,
+    "eigene_staatspreise": 288,
+    "eigene_prozent": 125
+  },
+  {
+    "kategorie": "Tier",
+    "name": "Wollspinnen",
+    "karte_durchschnitt": 2900,
+    "karte_staatspreise": 105,
+    "eigene_staatspreise": 3625,
+    "eigene_prozent": 132
+  },
+  {
+    "kategorie": "Industriegut",
+    "name": "Zuckerrüben",
+    "karte_durchschnitt": 80,
+    "karte_staatspreise": 80,
+    "eigene_staatspreise": 100,
+    "eigene_prozent": 100
+  },
+  {
+    "kategorie": "Nahrung",
+    "name": "Äpfel",
+    "karte_durchschnitt": 95,
+    "karte_staatspreise": 136,
+    "eigene_staatspreise": 99,
+    "eigene_prozent": 141
+  }
+]
