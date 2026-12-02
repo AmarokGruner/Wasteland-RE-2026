@@ -1,0 +1,270 @@
+[
+  {
+    "gebaeude_id": 173,
+    "name": "Blockhaus",
+    "kategorie": "Wohnhaus",
+    "bautyp": "Stadt",
+    "ausbaubar": "JA",
+    "unique": "NEIN",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 40,
+    "baukosten_mips": 5000,
+    "ausbaugrundkosten_mips": 2000,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/1/bretterhuette.png",
+    "bild_ausbaustufe_0": "/geb/1/g173_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g173-10_0r.png"
+  },
+  {
+    "gebaeude_id": 172,
+    "name": "Steueramt",
+    "kategorie": "Speziell",
+    "bautyp": "Stadt",
+    "ausbaubar": "NEIN",
+    "unique": "JA (einmal pro Provinz)",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 40,
+    "baukosten_mips": 15000,
+    "ausbaugrundkosten_mips": 0,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/1/",
+    "bild_ausbaustufe_0": "/geb/1/g172_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g172-10_0r.png"
+  },
+  {
+    "gebaeude_id": 156,
+    "name": "Beisser-Werkstatt",
+    "kategorie": "Industrie",
+    "bautyp": "Stadt",
+    "ausbaubar": "JA",
+    "unique": "NEIN",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 35,
+    "baukosten_mips": 2000,
+    "ausbaugrundkosten_mips": 2000,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "amount": 0
+      },
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "amount": 0
+      },
+      {
+        "resource_id": 37,
+        "name": "Häute",
+        "amount": 0
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/1/",
+    "bild_ausbaustufe_0": "/geb/1/g156_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g156-10_0r.png"
+  },
+  {
+    "gebaeude_id": 98,
+    "name": "Lehmgrube",
+    "kategorie": "Grube",
+    "bautyp": "Land",
+    "ausbaubar": "NEIN",
+    "unique": "NEIN",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 30,
+    "baukosten_mips": 0,
+    "ausbaugrundkosten_mips": 0,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "amount": 0
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 106,
+        "name": "Seile",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/0/",
+    "bild_ausbaustufe_0": "/geb/1/g98_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g98-10_0r.png"
+  },
+  {
+    "gebaeude_id": 389,
+    "name": "Leuchtturm",
+    "kategorie": "Küste",
+    "bautyp": "Land",
+    "ausbaubar": "NEIN",
+    "unique": "JA (einmal pro Provinz)",
+    "nur_an_kueste": "JA",
+    "ist_feld": "NEIN",
+    "techlevel": 28,
+    "baukosten_mips": 3000,
+    "ausbaugrundkosten_mips": 0,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 5,
+        "name": "Eisen",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/3/",
+    "bild_ausbaustufe_0": "/geb/1/g389_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g389-10_0r.png"
+  },
+  {
+    "gebaeude_id": 150,
+    "name": "Hanfseilerei",
+    "kategorie": "Industrie",
+    "bautyp": "Stadt",
+    "ausbaubar": "JA",
+    "unique": "NEIN",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 25,
+    "baukosten_mips": 2000,
+    "ausbaugrundkosten_mips": 2000,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 4,
+        "name": "Stein",
+        "amount": 0
+      },
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 32,
+        "name": "Hanf",
+        "amount": 0
+      },
+      {
+        "resource_id": 106,
+        "name": "Seile",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/1/",
+    "bild_ausbaustufe_0": "/geb/1/g150_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g150-10_0r.png"
+  },
+  {
+    "gebaeude_id": 174,
+    "name": "Lehmhaus",
+    "kategorie": "Wohnhaus",
+    "bautyp": "Stadt",
+    "ausbaubar": "JA",
+    "unique": "NEIN",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 30,
+    "baukosten_mips": 3000,
+    "ausbaugrundkosten_mips": 1000,
+    "rohstoff_bedarf": [],
+    "bild_icon": "./gebpics/1/",
+    "bild_ausbaustufe_0": "/geb/1/g174_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g174-10_0r.png"
+  },
+  {
+    "gebaeude_id": 271,
+    "name": "Sägegrube",
+    "kategorie": "Industrie",
+    "bautyp": "Land",
+    "ausbaubar": "NEIN",
+    "unique": "JA (einmal pro Provinz)",
+    "nur_an_kueste": "NEIN",
+    "ist_feld": "NEIN",
+    "techlevel": 30,
+    "baukosten_mips": 2500,
+    "ausbaugrundkosten_mips": 0,
+    "rohstoff_bedarf": [
+      {
+        "resource_id": 67,
+        "name": "Bauholz",
+        "amount": 0
+      },
+      {
+        "resource_id": 79,
+        "name": "Werkzeug",
+        "amount": 0
+      }
+    ],
+    "bild_icon": "./gebpics/2/",
+    "bild_ausbaustufe_0": "/geb/1/g271_0r.png",
+    "bild_ausbaustufe_10": "/geb/1/g271-10_0r.png"
+  }
+]
